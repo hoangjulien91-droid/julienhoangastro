@@ -2587,34 +2587,34 @@ Distinction cardinale d’examen : Acte locutoire (le fait matériel et syntaxiq
     },
     consignesOralesProf: [
       {
-        titre: "Activité Distante (AD) : Lire Axel Honneth, « L'invisibilité effective »",
+        titre: "Activité Distante du 24/11/2026 — Lecture obligatoire : Axel Honneth (2005, 20 p.)",
         typeTravail: "lecture",
         consigneExacte:
-          "Lire le texte consacré aux processus d'invisibilisation sociale et à l'absence de reconnaissance au travail selon Axel Honneth (« L'invisibilité effective ») et répondre aux questions déposées sur Moodle.",
+          "Lire l'article intégral d'Axel Honneth, « Invisibilité : sur l'épistémologie de la 'reconnaissance' » (Réseaux, 2005/1, n° 129-130, p. 39–57) et traiter au choix l'un des 5 exercices déposés sur Moodle (Ex. 1 : expliquer les caractères figuratifs et effectifs de l'invisibilité sociale chez Honneth).",
         echeance: "Avant la webconférence du mercredi 9 décembre 2026",
         modaliteRendu: "Dépôt / Forum sur Moodle",
         recommandationsProf:
-          "Repérer comment le déni de reconnaissance juridique, sociale et langagière détruit l'existence sociale du travailleur bien au-delà du seul sens des mots.",
+          "Bien distinguer l'invisibilité effective/littérale (non-identification cognitive) de l'invisibilité figurative/sociale (« regarder à travers » un sujet présent, privation active des gestes expressifs de reconnaissance).",
       },
       {
-        titre: "Ciblage Vanderveken (pp. 12, 16, 17) & Émission Philosophie (R. Enthoven)",
-        typeTravail: "lecture",
-        consigneExacte:
-          "Relire précisément les pages 12 (catégories de Searle), 16 (directions d'ajustement et accomplissement) et 17 (sincérité et degré de puissance) du texte de Daniel Vanderveken, consulter le support enrichi avec Elizabeth Anscombe, et regarder l'épisode de l'émission Philosophie (Arte, Raphaël Enthoven) sur le langage.",
-        echeance: "Avant le 9 décembre 2026",
-        modaliteRendu: "Appropriation personnelle & fiches d'outils conceptuels",
-        recommandationsProf:
-          "S'appuyer sur Vanderveken pour ne pas confondre satisfaction pragmatique de l'acte et ressenti émotionnel de l'allocutaire.",
-      },
-      {
-        titre: "Terrain clinique : Apporter une situation ou un document professionnel réel",
+        titre: "Exercices au choix de l'AD du 24/11/2026 (Ex. 2, 4, 5 et 6) + Tableau standard & Cécile",
         typeTravail: "exercice_ad",
         consigneExacte:
-          "Identifier une situation professionnelle vécue ou un document d'organisation (ex. charte de bonne conduite envoyée par un manager, note de service, extrait d'entretien) et en proposer une analyse pragmatique/sociologique pour discussion collégiale.",
+          "Au choix : Ex. 2 (analyser « Brochure » remise au personnel et/ou « Verbatim d'entretien professionnel » entre le directeur M. Z et Mme C sur une proposition de rupture conventionnelle après mi-temps thérapeutique) ; Ex. 4 (analyser le « Rapport éducatif de Jérémy » en ESAT/SAVS selon Austin/Searle, les 4 actes d'Habermas et les 3 sphères d'Honneth) ; Ex. 5 (classer les « Phrases célèbres » à l'aide du tableau standard des conditions illocutoires de M. Lucy ou de celui de Cécile) ; Ex. 6 (proposer sa propre situation professionnelle).",
         echeance: "Webconférence du mercredi 9 décembre 2026 (puis 2 dernières visios jusqu'au 13 janvier 2027)",
         modaliteRendu: "Proposition écrite sur Moodle et discussion orale en séance",
         recommandationsProf:
-          "Ne pas hésiter à croiser Searle/Vanderveken, Cassin, Habermas, Honneth et Bourdieu pour mettre en lumière les rapports de pouvoir et de reconnaissance.",
+          "Croiser librement Searle/Vanderveken, Cassin, Habermas (Duchamp & Koëhl 2008), Honneth (2005) et Bourdieu (1977) pour mettre en lumière les rapports de pouvoir et de reconnaissance.",
+      },
+      {
+        titre: "Ciblage Vanderveken (pp. 12, 16, 17), Textes Ressources (Bourdieu 1977, Duchamp-Koëhl 2008) & Arte",
+        typeTravail: "lecture",
+        consigneExacte:
+          "Relire Daniel Vanderveken (pp. 12, 16, 17), consulter les articles ressources déposés (Pierre Bourdieu, L'économie des échanges linguistiques, Langue française 1977 n° 34 ; David Duchamp & Jacky Koëhl, L'éthique de la discussion au service de la performance organisationnelle, RIP 2008), et visionner Philosophie (Arte, Raphaël Enthoven) sur le langage.",
+        echeance: "Avant le 9 décembre 2026",
+        modaliteRendu: "Appropriation personnelle & fiches d'outils conceptuels",
+        recommandationsProf:
+          "S'appuyer sur le tableau standard de M. Lucy et Vanderveken pour ne pas confondre satisfaction pragmatique de l'acte et ressenti émotionnel de l'allocutaire.",
       },
     ],
     syntheseSections: [
@@ -2694,6 +2694,13 @@ Distinction cardinale d’examen : Acte locutoire (le fait matériel et syntaxiq
               "1) Axel Honneth objecte à son maître Habermas que dans un monde babélisé (boutade sur les singes qui se taisent face au désordre verbal), l'être humain cherche avant tout la reconnaissance sociale (sociale, juridique, affective — héritage de Kant et Hegel) pour échapper à l'invisibilité effective. 2) Pierre Bourdieu (Ce que parler veut dire) inscrit les échanges sur un marché linguistique régi par l'équation (Disposition + Capital) × Champ = Habitus : le parler fort paysan béarnais vaut capital à la campagne mais non ailleurs, tandis que le jargon savant disqualifie sur un chantier. Comme les adolescents cités par Cassin, on parle pour se distinguer, et assister aux réunions manifeste l'illusio par l'obsequium, toute force illocutoire reposant sur une délégation institutionnelle.",
             auteurs: ["Axel Honneth", "Kant & Hegel", "Pierre Bourdieu"],
             conceptsCles: ["Reconnaissance vs invisibilité effective", "(Disposition + Capital) × Champ = Habitus", "Illusio & Obsequium", "Délégation institutionnelle"],
+          },
+          {
+            titre: "Approfondissement des 3 articles ressources (Honneth 2005 · Duchamp & Koëhl 2008 · Bourdieu 1977)",
+            contenu:
+              "1) Axel Honneth (Réseaux, 2005, n° 129-130, p. 39–57) part du prologue de L'Homme invisible (Ralph Ellison) pour distinguer l'invisibilité effective/littérale (non-identification cognitive) de l'invisibilité figurative/sociale : « regarder à travers quelqu'un » est un acte performatif public qui suppose l'identification primaire accomplie (connaître / Erkennen) mais refuse activement les gestes expressifs de reconnaissance (reconnaître / Anerkennen, fondés dès la première année selon René Spitz et Daniel Stern) — d'où la thèse finale : « la reconnaissance précède la connaissance ». 2) David Duchamp & Jacky Koëhl (RIP, 2008, n° 34, p. 189–206) opérationnalisent Habermas en organisation : distinction entre agir communicationnel fort (entente consensuelle régulée par les 4 critères de Forester 1985 : compréhensibilité, sincérité, véracité, légitimité), agir faible (compromis partiellement stratégique) et communication systématiquement déformée (simulacre de consensus et hypocrisie organisationnelle), ouvrant sur le design communicationnel (Eriksen & Weigard 2003), les pré-conditions de White (1988) et le profil du manager délibératif. 3) Pierre Bourdieu (Langue française, 1977, n° 34, p. 17–34, exergue de Proust sur M. de Norpois) prolonge la critique du philologisme (Bakhtine-Volochinov) et opère un triple déplacement contre la linguistique chomskyenne : grammaticalité → acceptabilité/langue légitime ; rapports de communication (sens) → rapports de force symbolique (valeur et pouvoir) ; compétence linguistique → capital symbolique (« une langue vaut ce que valent ceux qui la parlent »).",
+            auteurs: ["Axel Honneth (2005)", "Ralph Ellison", "Daniel Stern & René Spitz", "David Duchamp & Jacky Koëhl (2008)", "Pierre Bourdieu (1977)", "Bakhtine-Volochinov"],
+            conceptsCles: ["Invisibilité figurative vs effective", "Connaître (Erkennen) vs Reconnaître (Anerkennen)", "Agir communicationnel fort/faible & Manager délibératif", "Triple déplacement linguistique (Bourdieu 1977)"],
           },
         ],
       },
@@ -2841,6 +2848,24 @@ Distinction cardinale d’examen : Acte locutoire (le fait matériel et syntaxiq
         auteur: "Pierre Bourdieu",
         annee: "1982 (Fayard) / 1979 (Minuit)",
         remarque: "Marché linguistique, formule dictée en cours (Disposition + Capital) × Champ = Habitus [cf. La Distinction p. 112 : [(Habitus)(Capital)] + Champ = Pratique], obsequium, illusio et délégation.",
+      },
+      {
+        titre: "Invisibilité : sur l'épistémologie de la « reconnaissance »",
+        auteur: "Axel Honneth",
+        annee: "2005 (La Découverte · Réseaux, n° 129-130, p. 39–57)",
+        remarque: "Texte obligatoire de l'AD du 24/11/2026 (Exercice 1) : Ralph Ellison, invisibilité figurative vs effective, Erkennen vs Anerkennen, gestes expressifs (Spitz, Stern) et antériorité de la reconnaissance.",
+      },
+      {
+        titre: "L'économie des échanges linguistiques",
+        auteur: "Pierre Bourdieu",
+        annee: "1977 (Langue française, n° 34, p. 17–34 — Persée)",
+        remarque: "Article matrice de Ce que parler veut dire (1982) : critique du philologisme (Bakhtine-Volochinov), triple déplacement (acceptabilité/langue légitime, rapports de force symbolique, capital symbolique) et compétence à parler à propos.",
+      },
+      {
+        titre: "L'éthique de la discussion au service de la performance organisationnelle : pour l'avènement de la compétence délibérative dans le profil managérial",
+        auteur: "David Duchamp & Jacky Koëhl",
+        annee: "2008 (ESKA · Revue internationale de psychosociologie, vol. XIV, n° 34, p. 189–206)",
+        remarque: "Opérationnalisation managériale d'Habermas : agir communicationnel fort vs faible, communication systématiquement déformée, grille Forester / Eriksen & Weigard / White et profil du manager délibératif.",
       },
       {
         titre: "Le Langage, cet inconnu & Dictionnaire encyclopédique des sciences du langage",
