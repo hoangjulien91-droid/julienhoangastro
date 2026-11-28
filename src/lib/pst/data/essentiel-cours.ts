@@ -1912,6 +1912,78 @@ export const ESSENTIEL_COURS_DATA: EssentielCoursCard[] = [
     piegeExamen:
       "Erreurs éliminatoires en copie PST123 / PST116 / PST124 : 1) Parler de « comportements », de « neutralité parfaite » ou de « recrutement des travailleurs » au lieu d'activité, d'intrus assumé et de critères sur volontariat ; 2) Traduire littéralement Vermersch comme un contrôle sur le sujet au lieu de « maîtriser le concept de subjectivité d'autrui » ; 3) Exiger les documents RH avant de problématiser la demande ou prendre un taux d'absentéisme RSU pour une explication causale ; 4) Mélanger travailleurs et ligne hiérarchique (N+1) en entretien collectif ou importer une critique SIC/cognitiviste contre l'autoconfrontation sans situer son paradigme.",
   },
+  {
+    id: "pst123-s8",
+    unitId: "pst123",
+    seanceId: "pst123-s8",
+    coursNum: 8,
+    badge: "PST123 · Cours 8 (28/11/2026 · É. Lucy)",
+    titre: "Paradoxes de l'identité & architecture conceptuelle de Claude Dubar (Vade-mecum)",
+    filConducteur:
+      "Sans théorie générale unique de l'identité, Claude Dubar assemble 5 piliers des sciences humaines (Piaget/Simondon/Vergnaud, Durkheim/Rousseau, Anthropologie/Weber/Glissant, Bourdieu et Habermas/Honneth) pour outiller l'analyse clinique des transactions identitaires au travail.",
+    ceQuIlFautSavoir: [
+      "Reprise AD (Élise Marrou) & constantes transversales : l'identité est un effort permanent (« souci de soi » de Foucault, gnôthi seauton), un équilibre dans le déséquilibre (Héraclite/Parménide, potentiel de repos ≠ ataraxie), une frontière moi/non-moi (Winnicott, vrai/faux self, stade du miroir de Lacan), adossée à la mémoire (Dark City, I'm Your Man, Alzheimer — jamais de tabula rasa) et menacée par l'essentialisation ou la contre-identité communautaire enfermante.",
+      "Pilier 1 — Jean Piaget, Technique (Simondon) & Geste (Vergnaud) : contre le seul déterminisme institutionnel durkheimien, Dubar mobilise Piaget (assimilation, accommodation, équilibration majorante, stades cognitifs et remédiation cognitive via la narration/Fort-Da). L'objet technique (Simondon, Anne Sauvagnargues, IA) et l'intelligence proprioceptive de la main (cas de la pompe de Vergnaud ; balayeuse de l'Opéra) prouvent que l'identité professionnelle excède toujours la fiche de poste.",
+      "Piliers 2 & 3 — Durkheim, Rousseau (Céline Spector), Éducation (Arendt/Wittorski) & Autorité (Weber/Glissant) : entre loi et esprit des lois (Montesquieu), ce qui fait groupe relève de la croyance (« accepter sans démontrer » = illusio de Bourdieu). L'éducation (Durkheim, école-sas d'Arendt, formation hors-travail chez Wittorski), les 3 types purs de domination légitime toujours mixtes (Weber croisé à Sainsaulieu/Dubar) et la créolisation (Glissant) montrent que toute identité est hybride.",
+      "Identités mémorielles, Processus d'État & Piliers 4–5 (Bourdieu, Habermas/Honneth) : les rites mémoriaux (Soldat inconnu, mémoire d'un drame en entreprise) font tenir intelligible et sensible, verbalisent le trauma (Freud) et réinstituent le protocole de pouvoir ; enfin, Bourdieu (champs, capital, habitus, hexis) et Habermas/Honneth (agir communicationnel, espaces de reconnaissance) ferment la boîte à outils du Vade-mecum.",
+    ],
+    ceQuIlFautRetenir: [
+      "Les 3 étages de la « fusée Dubar » : 1) Identité pour autrui vs pour soi ; 2) Actes d'attribution (identité sociale virtuelle) vs actes d'appartenance ; 3) Transaction objective (externe) vs transaction subjective (identités héritées vs visées : continuité-reproduction vs rupture-production).",
+      "Formules d'or de M. Lucy : « On numérote des cas, on nomme des personnes » (critique des ETP et des cartes de Josette) ; « Il n'y a pas de tabula rasa : \"je tourne la page\", c'est un mythe » ; « Le potentiel de repos n'est pas l'ataraxie : l'ataraxie, c'est la mort ! ».",
+      "Croisement Weber × Sainsaulieu/Dubar : le salarié en Retrait n'attend que l'autorité bureaucratique/administrative, tandis que le Négociateur investit les registres traditionnel et charismatique (expertise du geste manuel vs capitaine dans la tempête).",
+      "Consigne webconférence (1h00) : écouter l'épisode de 27 min de Les Pieds sur terre (France Culture) sur un cadre avant/après le Covid et poster son analyse avec le Vade-mecum de Dubar sur le forum Moodle (en parallèle du test IA Claude).",
+    ],
+    auteursCles: [
+      {
+        nom: "Claude Dubar & Renaud Sainsaulieu",
+        apport: "La socialisation (Vade-mecum, 3 étages de la fusée, identité sociale virtuelle, rupture-suture) et modèles d'accès au pouvoir au travail.",
+      },
+      {
+        nom: "Jean Piaget, Gilbert Simondon & Gérard Vergnaud",
+        apport: "Assimilation, accommodation, équilibration majorante, stades cognitifs et remédiation ; intégration identitaire des objets techniques (avec Anne Sauvagnargues) ; intelligence proprioceptive de la main (pompe à eau).",
+      },
+      {
+        nom: "Émile Durkheim, Céline Spector (Rousseau) & Hannah Arendt",
+        apport: "Contraintes, croyance (accepter sans démontrer), Éducation et sociologie ; l'indicible du contrat social (Spector) ; école-sas et autorité (augere ≠ force ni persuasion chez Arendt) ; formation hors-travail (Richard Wittorski).",
+      },
+      {
+        nom: "Max Weber & Édouard Glissant",
+        apport: "Les 3 types purs de domination légitime (bureaucratique, traditionnelle, charismatique — idéaux-types toujours mixtes) ; créolisation et hybridité structurelle de toute identité (Glissant).",
+      },
+      {
+        nom: "Michel Foucault, Donald Winnicott & Jacques Lacan",
+        apport: "Souci de soi (gnôthi seauton), Herculine Barbin et parrêsia ; limites moi/non-moi, vrai/faux self et espace potentiel ; stade du miroir et rôle nommant du tiers.",
+      },
+      {
+        nom: "Pierre Bourdieu, Jürgen Habermas & Axel Honneth",
+        apport: "Processus d'État, illusio, champs, dispositions, capital, habitus et hexis corporelle ; agir communicationnel (normes, présentation de soi, finalité) et espaces de reconnaissance.",
+      },
+    ],
+    conceptsCles: [
+      {
+        terme: "3 étages de la fusée Dubar",
+        definitionCourte: "Dualité pour autrui/pour soi → actes d'attribution (identité virtuelle)/d'appartenance → transactions objective (externe) et subjective (héritée/visée).",
+      },
+      {
+        terme: "Assimilation / Accommodation / Équilibration majorante",
+        definitionCourte: "Traduction piagétienne par Dubar des transactions identitaires : intégrer les contraintes du milieu, produire du neuf et dépasser l'équilibre initial.",
+      },
+      {
+        terme: "Croyance (Durkheim) & Illusio (Bourdieu)",
+        definitionCourte: "Accepter une catégorie légitime ou un statut sans avoir à le démontrer constamment ; consentir à « entrer dans le jeu » social et identitaire.",
+      },
+      {
+        terme: "Créolisation (Glissant) & Identités mémorielles",
+        definitionCourte: "Hybridité intrinsèque de toute identité (jamais pure) ; rites d'État ou d'entreprise faisant tenir l'intelligible et le sensible face au trauma.",
+      },
+      {
+        terme: "Faux self adaptatif (Winnicott)",
+        definitionCourte: "Réservoir de masques sociaux protecteurs (savoir « mentir » socialement) permettant de préserver le vrai self — clé de lecture du Retrait au travail.",
+      },
+    ],
+    piegeExamen:
+      "Erreurs éliminatoires en copie PST123 (M. Éric Lucy) : 1) Croire à une théorie générale unique de l'identité ou à une « tabula rasa » lors d'une reconversion (l'identité ne tient que par sa trajectoire et sa mémoire) ; 2) Interpréter la « crise » chez Dubar comme une pathologie (c'est une rupture-suture normale) ou le faux self de Winnicott comme de la simple hypocrisie ; 3) Traiter les 3 dominations légitimes de Weber comme des cases pures séparées alors que ce sont des idéaux-types toujours mixtes au travail ; 4) Croire qu'une fiche de poste exhaustive épuise l'identité professionnelle en ignorant le geste proprioceptif (Vergnaud) et l'hybridation technique (Simondon).",
+  },
 
   // ══════════════════════════════════════════════════════════════════════════
   // PST120 — SYNTHÈSE GLOBALE UE

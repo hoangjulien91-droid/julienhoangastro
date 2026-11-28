@@ -2258,4 +2258,334 @@ export const SEANCES_PST123: SeanceCoursItem[] = [
       },
     ],
   },
+  // ══════════════════════════════════════════════════════════════════════════
+  // PST123 — SÉANCE 8 : PARADOXES DE L'IDENTITÉ & BOÎTE À OUTILS DE CLAUDE DUBAR
+  // ══════════════════════════════════════════════════════════════════════════
+  {
+    id: "pst123-s8",
+    moduleKey: "pst123",
+    moduleLabel: "PST123",
+    numeroSeance: 8,
+    titre: "Séance 8 — Paradoxes de l'Identité & Architecture Conceptuelle de Claude Dubar (Vade-mecum)",
+    sousTitre: "Reprise AD (Élise Marrou), 3 étages de la fusée Dubar, Piaget/Simondon/Vergnaud, Durkheim/Rousseau/Arendt, Weber, Glissant, Identités mémorielles, Bourdieu & Habermas",
+    enseignant: "M. Éric LUCY (Enseignant PST123 & PST108, Cnam Nouvelle-Aquitaine)",
+    dateSeance: "28 novembre 2026",
+    format: "presentiel",
+    dureeEnregistrement: "2 h 55 min (Regroupement présentiel — Salle 5 Michel Valton · 327 § parlés)",
+    resumeExecutif: [
+      "Pas de théorie générale unique de l'identité, mais une boîte à outils pluridisciplinaire : M. Éric Lucy suit pas à pas l'ordre logique de La socialisation de Claude Dubar (condensé dans le Vade-mecum) en partant des constantes dégagées lors de la reprise de l'Activité Distante (émission philosophique avec Élise Marrou et contributions forum de Christine, Céline, Maria, Sarah et Mansour).",
+      "Constantes & paradoxes de l'identité : un effort permanent (« souci de soi » de Foucault, gnôthi seauton), un « équilibre dans le déséquilibre » comme la marche (Héraclite vs Parménide, potentiel de repos ≠ ataraxie = la mort), une frontière moi/non-moi (Winnicott, vrai/faux self, stade du miroir de Lacan), une identité quantifiable instituée par l'État (« les cartes de Josette », ETP, processus d'État chez Bourdieu), une trajectoire mémorielle sans tabula rasa (Dark City, I'm Your Man, Alzheimer) et le risque d'enfermement dans la contre-identité communautaire.",
+      "Les 3 étages de la « fusée Dubar » : 1) Dualité identité pour autrui / identité pour soi ; 2) Actes d'attribution (identité sociale virtuelle : ce que permet un diplôme) vs actes d'appartenance ; 3) Transaction objective (externe) vs transaction subjective (identités héritées vs visées : continuité-reproduction vs rupture-production).",
+      "Pilier 1 — Jean Piaget, Technique (Simondon) & Geste (Vergnaud) : contre une lecture purement soumise aux institutions (Durkheim), Dubar mobilise l'assimilation, l'accommodation, l'équilibration majorante et les stades cognitifs (jusqu'à la remédiation cognitive des identités via la symbolisation/Fort-Da). Gilbert Simondon (et Anne Sauvagnargues) montre que l'objet technique et l'IA reconfigurent nos « allures de vie », tandis que Gérard Vergnaud (cas de la pompe à eau) et la balayeuse de l'Opéra (Les Pieds sur terre) prouvent la limite du prescrit face au geste proprioceptif.",
+      "Piliers 2 & 3 — Durkheim, Rousseau (Céline Spector), Croyance/Illusio & Culture/Éducation : entre loi et esprit de la loi (Montesquieu), l'indicible de ce qui fait « peuple » ou groupe (Spector sur Du contrat social) conduit Durkheim à la croyance (« accepter sans avoir à démontrer »), directement reliée à l'illusio de Bourdieu (accepter d'entrer dans le jeu). L'éducation (Durkheim à Bordeaux, école-sas et autorité augere d'Hannah Arendt) et la formation hors-travail (Richard Wittorski) organisent ces transactions.",
+      "Autorité (Max Weber), Créolisation (Édouard Glissant) & Identités mémorielles : les 3 types purs de domination légitime (bureaucratique, traditionnelle, charismatique — idéaux-types toujours mixtes) éclairent les modèles de Sainsaulieu/Dubar (le Retrait attend l'administratif ; le Négociateur investit traditionnel et charismatique) et les figures d'expert. Glissant pose l'hybridité structurelle de toute identité, tandis que les rites mémoriaux (Soldat inconnu, mémoire d'un drame en entreprise) font tenir intelligible et sensible, verbalisent le trauma (Freud) et réinstituent le protocole de pouvoir.",
+      "Piliers 4 & 5 — Bourdieu & Habermas/Honneth + Consigne Webconf : socialisation comme lutte de distinction dans un champ (dispositions, capital, habitus, hexis corporelle) et identité comme narration raisonnable (agir communicationnel d'Habermas : stratégie, normes, présentation de soi, finalité) tendue vers des espaces de reconnaissance (Honneth). Travail à préparer pour la webconférence d'1h00 : écouter l'épisode de 27 min de Les Pieds sur terre (cadre avant/après Covid) et déposer son analyse Dubar sur le forum.",
+    ],
+    modalitesExamen: {
+      session1Date: "Février 2027 (Session 1 Cnam)",
+      session2Date: "Avril 2027 (Rattrapage)",
+      duree: "2 heures",
+      format: "Épreuve sur table sans documents — Choix entre Option A (Dissertation) et Option B (Étude de cas)",
+      optionsAuChoix: [
+        "Option A (Dissertation) : Mobiliser l'architecture pluridisciplinaire de Claude Dubar (Vade-mecum) pour problématiser une tension identitaire au travail (singulier/commun, héritage/rupture, croyance/illusio, autorité wébérienne, technique/geste).",
+        "Option B (Étude de cas clinique) : Analyser un récit de déconstruction/reconstruction identitaire (sur le modèle de l'exercice Les Pieds sur terre — cadre avant/après Covid) en articulant les 3 étages de la fusée Dubar, Piaget (assimilation/accommodation), Weber, Sainsaulieu, Bourdieu et Habermas.",
+      ],
+      recommandationsNotation:
+        "M. Éric Lucy attend l'usage souple et rigoureux d'une boîte à outils conceptuelle (et jamais d'un plaquage rigide ou d'une « théorie générale unique »). Seront sanctionnés : la confusion entre crise-rupture et pathologie, le mythe de la tabula rasa, la confusion entre faux self adaptatif et hypocrisie, ou l'oubli du caractère mixte des idéaux-types de Weber et de la dimension corporelle/technique du métier (Vergnaud, Simondon).",
+    },
+    consignesOralesProf: [
+      {
+        titre: "Écoute & Analyse Dubar — Les Pieds sur terre (Cadre avant/après Covid)",
+        typeTravail: "exercice_ad",
+        consigneExacte:
+          "Écouter l'épisode de 27 minutes de France Culture (Les Pieds sur terre) retraçant le parcours d'un cadre avant et après le Covid (narration, déconstruction et reconstruction identitaire). Appliquer la boîte à outils du Vade-mecum de Claude Dubar (identité pour soi/pour autrui, attribution/appartenance, transactions objective/subjective, assimilation/accommodation, croyance/illusio, autorité) et partager ses premières pistes d'analyse sur le forum Moodle.",
+        echeance: "Avant la prochaine webconférence d'1h00 (1er décembre 2026)",
+        modaliteRendu: "Post sur le forum Moodle afin de démarrer directement les échanges collectifs sans consommer les 27 minutes d'écoute en séance.",
+        recommandationsProf:
+          "L'exercice sera mis en regard d'un test comparatif réalisé par une collègue du groupe A ayant soumis le Vade-mecum de Dubar et l'épisode à l'IA Claude : l'objectif est d'exercer votre propre jugement critique de clinicien.",
+      },
+      {
+        titre: "Lectures complémentaires déposées sur Moodle (Prolongements du cours)",
+        typeTravail: "lecture",
+        consigneExacte:
+          "Consulter au fil des révisions les textes PDF d'approfondissement mis en ligne par M. Lucy : Gilbert Simondon (Du mode d'existence des objets techniques, 1958) et Anne Sauvagnargues ; Jean Piaget (Épistémologie et psychologie génétique / remédiation cognitive) ; Céline Spector (Durkheim lecteur du Contrat social de Rousseau) ; Max Weber (Les trois types purs de la domination légitime, ~15 p.) ; textes sur la créolisation (Édouard Glissant) et les tensions/identités mémorielles ; Milan Kundera (L'Identité).",
+        echeance: "Continu jusqu'à l'examen de février 2027",
+        modaliteRendu: "Appropriation personnelle pour étayer la copie d'examen (Option A ou B).",
+        recommandationsProf:
+          "Le texte de Max Weber fait une quinzaine de pages mais « c'est comme l'équation d'Einstein » : un incontournable absolu pour décoder le rapport à l'autorité au travail.",
+      },
+    ],
+    syntheseSections: [
+      {
+        numero: "1",
+        titre: "Reprise de l'AD (Élise Marrou) : Constantes & Paradoxes Fondateurs de l'Identité",
+        points: [
+          {
+            titre: "Travail identitaire, Souci de soi (Foucault), Limites (Winnicott) & Stigmate (Goffman)",
+            contenu:
+              "Revenant sur les contributions forum (Christine, Céline, Maria), M. Lucy dégage les constantes de l'identité : un effort permanent de remise en cause que Michel Foucault éclaire par le gnôthi seauton (« connais-toi toi-même ») et le souci de soi antique (préalable à la reconnaissance d'autrui, jamais simple hédonisme) ; l'impossibilité d'une identité pour soi sans identité pour autrui (2e étage de la fusée Dubar, où la crise est une rupture-suture non pathologique) ; la construction des frontières moi/non-moi (Winnicott, corps social vs psychose) ; et la négociation du stigmate (Erving Goffman, retournement du stigmate, refus du raccourci essentialiste et des stéréotypes, tandis que rejeter tout regard d'autrui conduit au délire ou au dandysme d'Oscar Wilde). Comme la marche (Héraclite vs Parménide) ou le potentiel de repos nerveux (homéostasie ≠ ataraxie = la mort), l'identité est un équilibre instable fragilisé par les réorganisations incessantes.",
+            auteurs: ["Élise Marrou", "Michel Foucault", "Donald Winnicott", "Erving Goffman", "Héraclite & Parménide"],
+            conceptsCles: ["Souci de soi (gnôthi seauton)", "Rupture-suture", "Stigmate & essentialisation", "Équilibre dans le déséquilibre (homéostasie ≠ ataraxie)"],
+          },
+          {
+            titre: "Conscience de soi, Droit, « Cartes de Josette », État (Bourdieu) & Dialectique Maître-Esclave",
+            contenu:
+              "Avec les contributions de Sarah et Mansour, M. Lucy relie conscience de soi proprioceptive (test de la tache dans le miroir) et catégories juridiques légitimes : le statut de « personne » est historique (rivières jugées au Moyen Âge, inscription récente des enfants mort-nés à l'état civil). L'identité quantifiable (« les cartes de Josette » : permis, carte vitale, ou les ETP en ressources humaines — « on numérote des cas, on nomme des personnes ») relève du processus d'État (Pierre Bourdieu) qui nous institue tout en offrant une anonymisation protectrice de la vie privée. Enfin, de la dialectique du maître et de l'esclave (Hegel) à La Leçon d'Ionesco et au Ménon de Platon, toute contrainte prescrite échoue sans autocontrainte ni engagement de l'identité revendiquée.",
+            auteurs: ["Pierre Bourdieu", "G.W.F. Hegel", "Eugène Ionesco", "Platon"],
+            conceptsCles: ["Catégories légitimes (personne)", "Identité quantifiable (ETP / cartes de Josette)", "Processus d'État", "Contrainte → autocontrainte"],
+          },
+        ],
+      },
+      {
+        numero: "2",
+        titre: "Trajectoire, Mémoire, Identification, Faux-Self & Enjeu Communautaire",
+        points: [
+          {
+            titre: "Eccéité, 3e Étage Dubar, Identification, Faux-Self (Winnicott) & Stade du Miroir (Lacan)",
+            contenu:
+              "Autour des constantes singulier/commun (eccéité, idiosyncrasie) et changement/immuabilité (morceau de cire de Descartes), le 3e étage de la fusée Dubar articule identités héritées et identités visées selon deux dynamiques : continuité-reproduction ou rupture-production. En psychanalyse, on parle d'identification (incorporation œdipienne) plutôt que d'identité ; Milan Kundera (L'Identité) et Michel Foucault (Herculine Barbin, parrêsia) explorent la fragilité des masques. Donald Winnicott montre que le faux self adaptatif (savoir « mentir » socialement) est un réservoir protecteur du vrai self — clé de lecture du modèle du Retrait (Sainsaulieu) — tandis que Jacques Lacan (stade du miroir) rappelle le rôle instituant du tiers qui nomme l'image (« c'est toi »).",
+            auteurs: ["Claude Dubar", "René Descartes", "Milan Kundera", "Michel Foucault", "Donald Winnicott", "Jacques Lacan"],
+            conceptsCles: ["Continuité-reproduction vs rupture-production", "Eccéité / idiosyncrasie", "Vrai self / faux self", "Stade du miroir & rôle du tiers"],
+          },
+          {
+            titre: "Fonction Vitale de la Mémoire & Ambiguïté de la Revendication Communautaire",
+            contenu:
+              "La trajectoire ne tient que par la mémoire : les films Dark City et I'm Your Man (la chercheuse amoureuse du robot porteur de ses souvenirs d'enfance), le cas clinique de la mère atteinte d'Alzheimer (sa fille contrainte de « jouer la mère » pour ne pas la heurter) et la clinique des addictions et traumas prouvent qu'il n'y a pas de tabula rasa (« je tourne la page, c'est un mythe »). Parallèlement, la réduction des grands groupes (Durkheim) et l'instabilité moderne renforcent l'enjeu communautaire comme rempart de narration et rapport de force dominant/dominé — mais avec le piège d'une contre-identité enfermante dont le sujet peine à sortir (femmes victimes de violences conjugales, handicap).",
+            auteurs: ["Émile Durkheim"],
+            conceptsCles: ["Fonction structurante de la mémoire", "Mythe de la tabula rasa", "Enjeu communautaire", "Contre-identité enfermante"],
+          },
+        ],
+      },
+      {
+        numero: "3",
+        titre: "Pilier 1 de Dubar : Jean Piaget, Technique (Simondon) & Geste Incorporé (Vergnaud)",
+        points: [
+          {
+            titre: "Piaget chez Dubar : Assimilation, Accommodation, Équilibration Majorante & Remédiation Cognitive",
+            contenu:
+              "Pour dépasser le seul primat de la soumission aux institutions chez Durkheim (socialisation primaire/secondaire, solidarités mécanique/organique, typologie du suicide), Claude Dubar ouvre son ouvrage par Jean Piaget car le sujet vivant construit activement son identité par assimilation (des attributions du milieu) et accommodation (production de neuf), jusqu'à l'équilibration majorante (gain créatif comparable à l'espace potentiel de Winnicott). Les transactions mobilisent les fonctions cognitives et les stades piagétiens (sensori-moteur → préopératoire → opératoire → hypothético-déductif permettant la narration spéculative), avec régressions possibles au sensori-moteur en cas de fatigue, dépression, outil nouveau ou discipline rigide (exemple du CRS). Les 3 temps de Piaget (1. symbolisation freudienne du Fort-Da ; 2. stades cognitifs ; 3. assimilation/accommodation) fondent la remédiation cognitive des identités.",
+            auteurs: ["Claude Dubar", "Jean Piaget", "Sigmund Freud", "Donald Winnicott", "Renaud Sainsaulieu"],
+            conceptsCles: ["Assimilation & accommodation", "Équilibration majorante", "Stades cognitifs & régression sensori-motrice", "Symbolisation (Fort-Da) & remédiation cognitive"],
+          },
+          {
+            titre: "Objet Technique (Simondon), Intelligence de la Main (Vergnaud) & Style Singulier",
+            contenu:
+              "Prolongeant le geste et la proprioception, Gilbert Simondon (Du mode d'existence des objets techniques, 1958, commenté par Anne Sauvagnargues) montre que la technique (outil, imprimerie, machine, IA et intelligence distribuée) ne s'ajoute pas à un humain préexistant : elle transforme de l'intérieur nos « allures de vie » (Canguilhem) et notre identité au travail. Le cas du technicien de pompes à eau hospitalisé (Gérard Vergnaud) prouve qu'on ne peut tout transmettre par écrit tant le métier engage l'intelligence corporelle de la main (limite absolue de l'interchangeabilité). L'épisode de Les Pieds sur terre sur la balayeuse devant l'Opéra de Paris (« comme une princesse ») face aux QCM d'embauche confirme qu'il subsiste toujours du style singulier dans le prescrit.",
+            auteurs: ["Gilbert Simondon", "Anne Sauvagnargues", "Gérard Vergnaud", "Georges Canguilhem"],
+            conceptsCles: ["Mode d'existence des objets techniques", "Intelligence distribuée & IA", "Geste proprioceptif (intelligence de la main)", "Limite du prescrit & style singulier"],
+          },
+        ],
+      },
+      {
+        numero: "4",
+        titre: "Piliers 2 à 5 : Durkheim/Rousseau, Éducation (Arendt/Wittorski), Weber, Glissant, Bourdieu & Habermas",
+        points: [
+          {
+            titre: "Durkheim, Montesquieu, Céline Spector (Rousseau), Croyance / Illusio & Éducation (Arendt, Wittorski)",
+            contenu:
+              "De sa thèse sur La division du travail social à sa thèse latine sur Montesquieu (loi prescrite vs esprit de la loi), Durkheim interroge ce qui fait contrainte. La lecture de Rousseau (Du contrat social, ch. V) par Céline Spector met en lumière l'indicible de ce qui fait « peuple » ou groupe, conduisant Durkheim à étudier la religion et la croyance : croire, c'est accepter une attribution ou une institution sans être obligé de la démontrer — mécanisme exact de l'illusio de Pierre Bourdieu (ludo : consentir à entrer dans le jeu identitaire). Côté anthropologie et culture, l'éducation vise chez Durkheim (Éducation et sociologie, Bordeaux) à transmettre les valeurs de l'ancienne génération sans écraser les singularités ; Hannah Arendt (La Crise de la culture) fait de l'école un sas protégé et définit l'autorité (augere) ni comme force ni comme persuasion argumentée ; Richard Wittorski rappelle que la formation des identités se joue aussi à la machine à café et dans les sociabilités hors-travail.",
+            auteurs: ["Émile Durkheim", "Céline Spector", "Jean-Jacques Rousseau", "Montesquieu", "Hannah Arendt", "Richard Wittorski"],
+            conceptsCles: ["Croyance (accepter sans démontrer)", "Illusio (entrer dans le jeu)", "École-sas & autorité (augere)", "Formation formelle et hors-travail"],
+          },
+          {
+            titre: "Domination (Weber), Créolisation (Glissant), Identités Mémorielles, Bourdieu & Habermas/Honneth",
+            contenu:
+              "Max Weber distingue 3 idéaux-types purs de domination légitime — bureaucratique/administrative (règles du jeu, Wittgenstein), traditionnelle et charismatique (attribuée par croyance, symétrique du bouc émissaire) — toujours mixtes au travail. Le rapport à l'autorité révèle l'identité professionnelle (le Retrait n'attend que l'administratif ; le Négociateur investit le traditionnel et le charismatique ; l'expert manuel incarne le traditionnel, le « capitaine dans la tempête » le charismatique ; l'ubérisation soumet au client et à la performance). Avec Édouard Glissant, toute culture et toute identité est créolisée/hybride. Les rites mémoriaux (Soldat inconnu, mémoire d'un suicide ou de pompiers morts en entreprise) articulent intelligible et sensible, verbalisent le trauma (Freud), clivent victimes/bourreaux et réinstituent l'ordre protocolaire d'État (Bourdieu). Enfin, Bourdieu (champs, capital, habitus, hexis corporelle) et Habermas/Honneth (agir communicationnel, normes langagières, présentation de soi, finalité, espaces de reconnaissance) bouclent l'édifice de Dubar.",
+            auteurs: ["Max Weber", "Ludwig Wittgenstein", "Édouard Glissant", "Pierre Bourdieu", "Jürgen Habermas", "Axel Honneth"],
+            conceptsCles: ["3 types purs de domination légitime", "Créolisation / hybridité identitaire", "Identités mémorielles (intelligible vs sensible)", "Champs, habitus & hexis corporelle", "Agir communicationnel & reconnaissance"],
+          },
+        ],
+      },
+    ],
+    tableauxComparatifs: [
+      {
+        titre: "Les 3 Étages de la « Fusée » de Claude Dubar (Vade-mecum)",
+        description: "Modèle structural d'analyse des transactions identitaires au travail présenté et appliqué par M. Éric Lucy",
+        colonnes: ["Étage", "Axe Relationnel (Synchronique · Pour autrui)", "Axe Biographique (Diachronique · Pour soi)"],
+        lignes: [
+          {
+            axe: "1er étage (Dualité)",
+            valeurs: [
+              "Identité pour autrui : catégories légitimes, statuts, fiche de poste, jugement des pairs et de l'institution",
+              "Identité pour soi : narration subjective, valeurs revendiquées, perception intime de son parcours",
+            ],
+          },
+          {
+            axe: "2e étage (Actes)",
+            valeurs: [
+              "Actes d'attribution : assignation institutionnelle et identité sociale virtuelle (ce qu'un diplôme permet virtuellement)",
+              "Actes d'appartenance : revendication active d'un groupe, d'un métier ou d'une trajectoire choisie",
+            ],
+          },
+          {
+            axe: "3e étage (Transactions)",
+            valeurs: [
+              "Transaction objective (externe) : négociation entre identités attribuées et revendiquées dans les rapports de force",
+              "Transaction subjective (interne) : arbitrage entre identités héritées et visées (continuité-reproduction vs rupture-production)",
+            ],
+          },
+        ],
+      },
+      {
+        titre: "Les 5 Piliers de la Boîte à Outils de Claude Dubar (Synthèse PST123 C8)",
+        description: "Tableau opératoire reliant chaque discipline mobilisée par Dubar et M. Lucy à son usage clinique sur une étude de cas",
+        colonnes: ["Pilier", "Auteurs clés", "Concepts pivots", "Usage clinique en étude de cas"],
+        lignes: [
+          {
+            axe: "1. Psychologie cognitive & technique",
+            valeurs: [
+              "Piaget, Freud, Winnicott, Simondon, Vergnaud",
+              "Assimilation, accommodation, équilibration majorante, Fort-Da, objet technique, geste proprioceptif",
+              "Lire une adaptation/reconversion ou une régression sensori-motrice ; pratiquer la remédiation cognitive des identités ; ne jamais réduire le métier à la fiche de poste.",
+            ],
+          },
+          {
+            axe: "2. Sociologie des institutions",
+            valeurs: [
+              "Durkheim, Montesquieu, Rousseau (C. Spector)",
+              "Contraintes institutionnelles, solidarités, contrat social, croyance (accepter sans démontrer)",
+              "Repérer l'effritement de la croyance organisationnelle (perte d'illusio) et l'écart entre la lettre de la règle et son esprit.",
+            ],
+          },
+          {
+            axe: "3. Anthropologie, culture & autorité",
+            valeurs: [
+              "Weber, Arendt, Wittorski, Glissant, Goffman",
+              "3 dominations légitimes (idéaux-types), école-sas, formation hors-travail, créolisation, identités mémorielles",
+              "Diagnostiquer l'identité professionnelle par le type d'autorité acceptée (retrait vs négociateur), les rites mémoriaux et l'hybridité biographique.",
+            ],
+          },
+          {
+            axe: "4. Sociologie des champs",
+            valeurs: [
+              "Pierre Bourdieu, Renaud Sainsaulieu",
+              "Processus d'État, champ, dispositions, capital, habitus, hexis corporelle, illusio",
+              "Situer les transactions dans les rapports dominant/dominé et identifier quelles dispositions font capital dans l'entreprise.",
+            ],
+          },
+          {
+            axe: "5. Philosophie du langage & reconnaissance",
+            valeurs: [
+              "Jürgen Habermas, Axel Honneth, Michel Foucault",
+              "Agir communicationnel, normes langagières, présentation de soi, finalité, espaces de reconnaissance, souci de soi",
+              "Analyser le discours identitaire (narration pour soi / pour autrui) comme une quête raisonnable de reconnaissance sociale située.",
+            ],
+          },
+        ],
+      },
+    ],
+    rectificationsExamen: [
+      {
+        titre: "Chercher une « théorie générale » figée ou croire à une tabula rasa",
+        erreurCourante:
+          "Présenter l'identité comme un trait de personnalité stable ou affirmer qu'un salarié en reconversion « repart de zéro » en tournant la page de son passé.",
+        rectificationAttendue:
+          "Il n'existe pas de théorie générale de l'identité mais une boîte à outils pluridisciplinaire (Dubar). L'identité est un équilibre instable dans le déséquilibre, qui ne tient que par la trajectoire et la mémoire (héritages + visées : pas de tabula rasa).",
+        contexte: "PST123 Cours 8 — Constantes identitaires & Mémoire (M. Lucy)",
+      },
+      {
+        titre: "Pathologiser la « crise » chez Dubar ou moraliser le « faux self » chez Winnicott",
+        erreurCourante:
+          "Définir la crise identitaire comme une maladie psychiatrique ou réduire le faux self de Winnicott à de l'hypocrisie condamnable.",
+        rectificationAttendue:
+          "Chez Dubar, la crise est une rupture-suture normale inhérente aux transactions ; chez Winnicott, disposer d'un faux self (réservoir de masques sociaux, savoir « mentir » socialement) est un signe de santé psychique protégeant le vrai self (cf. modèle du Retrait).",
+        contexte: "PST123 Cours 8 — Reprise AD, Winnicott & Dubar (M. Lucy)",
+      },
+      {
+        titre: "Isoler les 3 types de domination de Weber comme des catégories pures réelles",
+        erreurCourante:
+          "Classer un manager comme « purement bureaucratique » ou « purement charismatique » en oubliant le statut d'idéal-type.",
+        rectificationAttendue:
+          "Les 3 types purs de domination légitime de Max Weber (bureaucratique, traditionnel, charismatique) sont des idéaux-types théoriques toujours combinés au travail ; c'est le dosage attendu par le salarié (ex. Retrait vs Négociateur) qui éclaire son identité professionnelle.",
+        contexte: "PST123 Cours 8 — Max Weber & Sainsaulieu/Dubar (M. Lucy)",
+      },
+      {
+        titre: "Croire que le travail prescrit épuise le métier et rend les travailleurs interchangeables",
+        erreurCourante:
+          "Supposer qu'une fiche de poste détaillée ou une passation orale suffit à transférer intégralement une compétence technique.",
+        rectificationAttendue:
+          "Comme le prouvent Gérard Vergnaud (cas du réparateur de pompe à eau) et Gilbert Simondon (intégration de l'objet technique), l'identité professionnelle comporte toujours une part corporelle proprioceptive (« intelligence de la main ») et un style singulier irréductibles au prescrit.",
+        contexte: "PST123 Cours 8 — Simondon, Vergnaud & Balayeuse de l'Opéra (M. Lucy)",
+      },
+    ],
+    transcriptionIntegraleVerbatim: `— TRANSCRIPTION SÉLECTIVE DES VERBATIMS D'OR & REPÈRES HORODATÉS (2h55 · 327 § parlés) —
+
+[1. Effort Identitaire, Déséquilibre Dynamique & Quantification RH]
+[00:26:24] M. ÉRIC LUCY : « Mais c'est constamment du déséquilibre ce machin ! C'est comme la marche, c'est un équilibre dans le déséquilibre. Le système nerveux revient toujours à un potentiel de repos — mais le potentiel de repos, ce n'est pas l'ataraxie : l'ataraxie, c'est la mort ! »
+[00:39:05] M. ÉRIC LUCY : « On dit toujours qu'on numérote des cas, on nomme des personnes. Dans les organisations au travail, en ressources humaines, on passe son temps à quantifier : j'en ai 2 ETP, j'en ai 15… Certes, Josette a un permis de conduire et une carte vitale, mais on ne peut jamais réduire Josette à ses cartes. »
+
+[2. Faux-Self, Mémoire & Rejet de la Tabula Rasa]
+[01:06:19] M. ÉRIC LUCY : « En psychiatrie, un enfant ou un ado qui ne sait pas mentir, c'est un signe de mauvaise santé ! Chez Winnicott, le faux self est un réservoir de masques sociaux indispensables pour protéger des espaces de vrai self — c'est ce qui éclaire aussi le modèle du Retrait au travail. »
+[01:18:48] M. ÉRIC LUCY : « L'identité ne tient que par la trajectoire et donc la mémoire de l'identité. Les violences, les traumatismes, si on les nie, si on n'en fait pas mémoire, on a des problèmes d'identité. Il n'y a pas de tabula rasa : "je tourne la page", c'est un mythe. »
+
+[3. Piaget, Simondon & Vergnaud : Constructivisme, Technique & Intelligence de la Main]
+[01:33:11] M. ÉRIC LUCY : « Chez Piaget, il y a cette idée que l'individu construit quelque chose — ce qu'il n'y a pas chez Durkheim. Dubar traduit ses transactions identitaires par l'assimilation, l'accommodation et l'équilibration majorante : comme du vivant qui fait quelque chose des lois du milieu et produit du neuf. »
+[01:50:50] M. ÉRIC LUCY : « Gilbert Simondon nous aide à penser ça : on n'a pas une identité humaine d'un côté et des outils qu'on rajoute de l'autre. De la préhistoire à l'imprimerie, de la machine à l'IA, chaque objet technique reconfigure complètement nos allures de vie et nos identités au travail. »
+[01:55:21] M. ÉRIC LUCY : « Dans l'exemple du réparateur de pompe à eau de Gérard Vergnaud, le collègue note toutes les consignes à l'hôpital, revient, et ça ne marche pas : parce qu'on ne peut pas tout mettre dans un discours ni dans une fiche de poste. Il y a du corporel, du proprioceptif, l'intelligence de la main — et donc une limite absolue à l'interchangeabilité. »
+
+[4. Durkheim, Croyance / Illusio, Weber, Glissant & Identités Mémorielles]
+[02:14:00] M. ÉRIC LUCY : « Le propre de la croyance chez Durkheim, c'est d'accepter quelque chose sans être obligé de devoir le démontrer. Bourdieu dira entrer dans l'illusio — de ludo, le jeu : il y a toujours dans la transaction identitaire le fait d'accepter d'entrer dans le jeu. »
+[02:28:00] M. ÉRIC LUCY : « Les trois types purs de la domination légitime de Max Weber, c'est 15 pages, c'est comme l'équation d'Einstein ! Bureaucratique, traditionnel, charismatique : dans la vie au travail, ce sont des idéaux-types toujours mixtes. Ce qu'un salarié raconte du chef à qui il accepte de se soumettre dit directement quelque chose de son identité professionnelle. »
+[02:40:09] M. ÉRIC LUCY : « Dans la lignée d'Édouard Glissant, il n'y a pas de culture ni d'identité pure ou fermée : toute identité est toujours créolisée, toujours hybride. Et les identités mémorielles (comme la tombe du Soldat inconnu ou la mémoire d'un drame en entreprise) servent à verbaliser l'ineffable du trauma pour faire tenir ensemble l'intelligible et le sensible tout en réinstituant le protocole de pouvoir. »`,
+    bibliographieCitee: [
+      {
+        titre: "Synthèse Académique Bento — PST123 Cours 8 (M. Éric Lucy)",
+        auteur: "M. Éric Lucy (Plateforme PST)",
+        annee: "28 novembre 2026",
+        remarque:
+          "Document PDF Bento complet en 4 pages : reprise AD (Élise Marrou), 3 étages de la fusée Dubar, Piaget/Simondon/Vergnaud, Durkheim/Spector/Arendt/Wittorski, Weber, Glissant, identités mémorielles, Bourdieu, Habermas, matrices et verbatims.",
+        url: "/docs/PST123_Cours_8_Synthese_Lucy.pdf",
+      },
+      {
+        titre: "Transcription Intégrale Nettoyée & Horodatée — PST123 Cours 8 (M. Éric Lucy)",
+        auteur: "M. Éric Lucy",
+        annee: "28 novembre 2026",
+        remarque:
+          "Retranscription intégrale épurée des 327 séquences parlées (2 h 55, 26 pages) structurée en 6 chapitres chronologiques.",
+        url: "/docs/PST123_Cours_8_Transcription_Complete_Nettoyee.pdf",
+      },
+      {
+        titre: "La socialisation : construction des identités sociales et professionnelles (et Vade-mecum)",
+        auteur: "Claude Dubar",
+        annee: "1991 / 2015 (Armand Colin)",
+        remarque:
+          "Ouvrage pilier structurant l'ensemble de la séance : 3 étages de la fusée, transactions objective et subjective, dialogue entre Piaget, Durkheim, anthropologie, Bourdieu et Habermas.",
+      },
+      {
+        titre: "Du mode d'existence des objets techniques",
+        auteur: "Gilbert Simondon (commenté par Anne Sauvagnargues)",
+        annee: "1958 (Aubier)",
+        remarque:
+          "Texte PDF proposé sur Moodle pour penser l'intégration de la technique (outil, machine, IA) dans la constitution même de l'identité au travail.",
+      },
+      {
+        titre: "Les trois types purs de la domination légitime",
+        auteur: "Max Weber",
+        annee: "1922 (Trad. fr. Sociologie, 15 pages)",
+        remarque:
+          "Texte fondateur comparé à « l'équation d'Einstein » par M. Lucy : idéaux-types bureaucratique, traditionnel et charismatique croisés aux formes identitaires de Sainsaulieu/Dubar.",
+      },
+      {
+        titre: "Rousseau : les paradoxes de l'autonomie démocratique / Durkheim lecteur du Contrat social",
+        auteur: "Céline Spector",
+        annee: "Travaux philosophiques (Texte Moodle)",
+        remarque:
+          "Analyse du passage de Rousseau (ce qui fait « peuple » / groupe) à la sociologie durkheimienne de la croyance.",
+      },
+      {
+        titre: "Éducation et sociologie & La Crise de la culture (Qu'est-ce que l'autorité ?)",
+        auteur: "Émile Durkheim / Hannah Arendt",
+        annee: "1922 / 1961",
+        remarque:
+          "Tension entre transmission culturelle et singularité ; école-sas protégée et définition de l'autorité (augere ≠ force ni persuasion).",
+      },
+      {
+        titre: "L'Identité (roman) & Les Pieds sur terre (France Culture)",
+        auteur: "Milan Kundera / Sonia Kronlund (France Culture)",
+        annee: "1997 / Émissions radio",
+        remarque:
+          "Illustration littéraire des masques identitaires (Kundera) et récits radiophoniques mobilisés en cours (balayeuse de l'Opéra) et en exercice webconf (cadre avant/après Covid).",
+      },
+    ],
+  },
 ];
