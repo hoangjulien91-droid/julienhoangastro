@@ -843,4 +843,84 @@ export const PST123_OFFICIAL_RESOURCES: Pst123OfficialResource[] = [
       "Lutumba, P. (2026). Retranscription intégrale épurée de la webconférence du 19 novembre 2026 (PST123). Cnam Nouvelle-Aquitaine.",
     tags: ["Transcription", "Horodatage", "Classe inversée", "Lutumba", "Vermersch", "Autoconfrontation", "PDF"],
   },
+  {
+    id: "res-pst123-s6-synthese-pdf",
+    category: "cours_lucy",
+    categoryLabel: "Synthèse Académique Bento",
+    authorFilter: "E. Lucy (Cnam)",
+    title: "Synthèse Académique Bento — Séance 6 (14/11/2026) : Domination, Habitus (Bourdieu), Weber & Homme Pluriel",
+    authors: "M. Éric Lucy (Cnam Nouvelle-Aquitaine)",
+    year: "2026",
+    sourceOrPublisher: "Regroupement présentiel PST123",
+    localFile: "public/docs/PST123_Cours_6_Synthese_Lucy.pdf",
+    url: "/docs/PST123_Cours_6_Synthese_Lucy.pdf",
+    seanceNumber: "Séance 6",
+    description:
+      "Synthèse académique Bento de la séance présentielle du 14 novembre 2026 animée par M. Éric Lucy : L'homme pluriel (Bernard Lahire), les 3 dominations légitimes (Max Weber), anomie et solidarités (Durkheim), théorie des champs, habitus, capitaux et double vérité du travail (Pierre Bourdieu), étiquetage (Howard Becker) et double transaction identitaire.",
+    keyTakeaway:
+      "Articule les grands cadres sociologiques (Durkheim, Weber, Bourdieu, Lahire, Becker) à l'analyse des identités professionnelles au travail.",
+    apa7Citation:
+      "Lucy, É. (2026). Cours 6 PST123 : Domination, habitus et construction sociologique des identités (Synthèse Bento). Cnam Nouvelle-Aquitaine.",
+    tags: ["Lucy", "Cours 6", "Bourdieu", "Weber", "Durkheim", "Lahire", "Becker", "Synthèse PDF"],
+  },
+  {
+    id: "res-pst123-s6-transcription-pdf",
+    category: "cours_lucy",
+    categoryLabel: "Retranscription Intégrale Épurée",
+    authorFilter: "E. Lucy (Cnam)",
+    title: "Retranscription Intégrale Épurée — Séance 6 (14 novembre 2026)",
+    authors: "M. Éric Lucy & Auditeurs Cnam",
+    year: "2026",
+    sourceOrPublisher: "Regroupement présentiel PST123",
+    localFile: "public/docs/PST123_Cours_6_Transcription_Complete_Nettoyee.pdf",
+    url: "/docs/PST123_Cours_6_Transcription_Complete_Nettoyee.pdf",
+    seanceNumber: "Séance 6",
+    description:
+      "Retranscription complète, nettoyée et horodatée du regroupement présentiel du 14 novembre 2026 animé par M. Éric Lucy sur la domination, l'habitus et les formes identitaires.",
+    keyTakeaway:
+      "Restitue l'ensemble des illustrations cliniques et échanges en salle avec M. Éric Lucy.",
+    apa7Citation:
+      "Lucy, É. (2026). Retranscription intégrale épurée du Cours 6 de PST123 (14 novembre 2026). Cnam Nouvelle-Aquitaine.",
+    tags: ["Transcription", "Horodatage", "Lucy", "Cours 6", "Bourdieu", "PDF"],
+  },
+  {
+    id: "res-pst123-s8-synthese-pdf",
+    category: "cours_lucy",
+    categoryLabel: "Synthèse Académique Bento (5 pages)",
+    authorFilter: "E. Lucy (Cnam)",
+    title: "Synthèse Académique Bento — Séance 8 (28/11/2026) : Paradoxes de l'Identité, Vade-mecum Dubar, Piaget, Simondon, Durkheim & Weber",
+    authors: "M. Éric Lucy (Cnam Nouvelle-Aquitaine)",
+    year: "2026",
+    sourceOrPublisher: "Regroupement présentiel PST123 (Salle 5 Michel Valton)",
+    localFile: "public/docs/PST123_Cours_8_Synthese_Lucy.pdf",
+    url: "/docs/PST123_Cours_8_Synthese_Lucy.pdf",
+    seanceNumber: "Séance 8",
+    description:
+      "Synthèse académique Bento complète en 5 pages du Cours 8 du 28 novembre 2026 (2h55), enrichie en Page 5 du Vade-mecum officiel de Claude Dubar (5 modèles identitaires × indicateurs, 4 issues de transaction, 4 styles identitaires) et des 5 sources exactes (Chiland sur Piaget, Douet sur la remédiation cognitive, Wittorski, Weber trad. Kauffmann, Bourdieu Champ & Manet p. 451). Couvre aussi la reprise AD (Élise Marrou), Foucault, Winnicott, Lacan, Simondon/Sauvagnargues, Vergnaud, Céline Spector, Hannah Arendt, Édouard Glissant, les identités mémorielles et la consigne webconférence (Les Pieds sur terre — cadre avant/après Covid).",
+    keyTakeaway:
+      "Boîte à outils complète pour l'examen PST123 (Option A ou B) et la webconférence du 1er décembre : croise les 3 étages de la fusée Dubar, les 5 modèles/4 styles identitaires et les 5 piliers disciplinaires.",
+    apa7Citation:
+      "Lucy, É. (2026). Cours 8 PST123 : Paradoxes de l'identité et architecture conceptuelle de Claude Dubar (Synthèse Bento enrichie). Cnam Nouvelle-Aquitaine.",
+    tags: ["Lucy", "Cours 8", "Dubar", "Vade-mecum", "Piaget", "Simondon", "Vergnaud", "Durkheim", "Weber", "Glissant", "Synthèse PDF"],
+  },
+  {
+    id: "res-pst123-s8-transcription-pdf",
+    category: "cours_lucy",
+    categoryLabel: "Retranscription Intégrale Épurée (26 pages)",
+    authorFilter: "E. Lucy (Cnam)",
+    title: "Retranscription Intégrale Épurée — Séance 8 (28 novembre 2026, 2h55)",
+    authors: "M. Éric Lucy & Auditeurs Cnam",
+    year: "2026",
+    sourceOrPublisher: "Regroupement présentiel PST123 (Salle 5 Michel Valton)",
+    localFile: "public/docs/PST123_Cours_8_Transcription_Complete_Nettoyee.pdf",
+    url: "/docs/PST123_Cours_8_Transcription_Complete_Nettoyee.pdf",
+    seanceNumber: "Séance 8",
+    description:
+      "Retranscription intégrale et nettoyée des 327 séquences parlées (2h55, 26 pages) structurée en 6 chapitres chronologiques : 1) Reprise AD Élise Marrou (souci de soi, limites, stigmate, cartes de Josette, maître-esclave) ; 2) Trajectoire, mémoire, faux-self & communautaire ; 3) Architecture Dubar & Piaget ; 4) Simondon, Vergnaud & remédiation ; 5) Durkheim, Rousseau/Spector, croyance/illusio & Arendt/Wittorski ; 6) Weber, Glissant, identités mémorielles, Bourdieu, Habermas & consigne webconférence.",
+    keyTakeaway:
+      "Restitue fidèlement toutes les analyses orales, exemples cliniques (pompe de Vergnaud, balayeuse de l'Opéra, Alzheimer, CRS, Soldat inconnu) et verbatims de M. Lucy.",
+    apa7Citation:
+      "Lucy, É. (2026). Retranscription intégrale épurée du Cours 8 de PST123 (28 novembre 2026). Cnam Nouvelle-Aquitaine.",
+    tags: ["Transcription", "Horodatage", "Lucy", "Cours 8", "Dubar", "Piaget", "Weber", "PDF"],
+  },
 ];

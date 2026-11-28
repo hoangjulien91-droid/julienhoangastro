@@ -3814,9 +3814,9 @@ export const PST108_OFFICIAL_RESOURCES: Pst108OfficialResource[] = [
     sourceOrPublisher: "Cnam Paris / PST108",
     localFile: "Downloads/PST108_Cours_7_Synthese_Lucy.pdf",
     url: "/docs/PST108_Cours_7_Synthese_Lucy.pdf",
-    platformNotice: "Synthèse académique exhaustive (5 pages, PDF)",
+    platformNotice: "Synthèse académique exhaustive enrichie (6 pages, PDF)",
     description:
-      "Synthèse académique complète du Cours 7 (Webconférence du 17/11/2026) de M. Éric Lucy : Searle & Vanderveken (pp. 12, 16, 17), atelier clinique sur le tableau de Cécile (Durand/Karim/Marc/Julie), Barbara Cassin (déclaratif sacramentaire, démise de la vérité & fake news), les 4 actes d'Habermas, la reconnaissance d'Axel Honneth (L'invisibilité effective), la formule de Bourdieu ((Disposition + Capital) × Champ = Habitus) et la méthode officielle d'examen.",
+      "Synthèse académique complète du Cours 7 (Webconférence du 17/11/2026) de M. Éric Lucy, enrichie des 3 textes ressources et du corpus AD du 24/11 : Searle & Vanderveken (pp. 12, 16, 17), atelier clinique sur le tableau de Cécile (Durand/Karim/Marc/Julie), Barbara Cassin (déclaratif sacramentaire, démise de la vérité & fake news), Habermas & Duchamp/Koëhl (2008 : agir communicationnel fort/faible, manager délibératif), Axel Honneth (2005, Réseaux n° 129-130 : invisibilité effective vs figurative, Erkennen ≠ Anerkennen), Pierre Bourdieu (1977 : triple déplacement linguistique ; formule (Disposition + Capital) × Champ = Habitus) et les 5 exercices officiels AD du 24/11.",
     keyTakeaway:
       "Toute force illocutoire dépend du statut et d'une délégation institutionnelle ; à l'examen (1h00), on croise librement les grilles pour formuler un jugement scientifiquement argumenté.",
     apa7Citation:
@@ -4042,5 +4042,45 @@ export const PST108_OFFICIAL_RESOURCES: Pst108OfficialResource[] = [
     apa7Citation:
       "Valls, F. (2026). Retranscription complète nettoyée du Cours 9 de PST108 (21 novembre 2026). Cnam.",
     tags: ["Valls", "Transcription intégrale", "Cours 9", "Boltanski", "Thévenot", "PDF"],
+  },
+  {
+    id: "res-marot-cours-10-synthese-dialogisme",
+    category: "article_prof",
+    categoryLabel: "Synthèse académique de cours (PDF)",
+    prof: "Mme Véronique MAROT",
+    title: "PST108 — Cours 10 (27/11/2026) — Synthèse Académique : Dialogisme (Bakhtine / Vygotski), Duboscq & Clot (2010) & AC Croisée",
+    authors: "Mme Véronique Marot (Synthèse structurée CNAM)",
+    year: "Novembre 2026",
+    sourceOrPublisher: "Cnam Paris / PST108",
+    localFile: "Downloads/PST108_Cours_10_Synthese_Marot.pdf",
+    url: "/docs/PST108_Cours_10_Synthese_Marot.pdf",
+    platformNotice: "Synthèse académique Bento enrichie des 7 sources Moodle (5 pages, PDF)",
+    description:
+      "Synthèse académique complète du Cours 10 présentiel (27/11/2026, 18h–21h) de Mme Véronique Marot, enrichie des 7 textes ressources Moodle : dialogisme bakhtinien (Bakhtine, Faïta 2001, Tylkowski 2011), réel du dialogue & 3 instances (Duboscq & Clot 2010 : chantier monuments historiques), forces centripète vs centrifuge, furet dialogique (Livia Scheller 2001), confrontation aux traces (Cahour & Licoppe 2010), apprentissage vs développement (Yvon & Clot 2004), instruction au sosie (Clot 1995 : cas du trompettiste), protocole d'autoconfrontation croisée en 3 phases, 5 effets sur la santé et 7 questions cliniques.",
+    keyTakeaway:
+      "Maîtriser la distinction dialogue réel vs réel du dialogue, les 3 instances (je / tu / surdestinataire) et le dispositif d'autoconfrontation croisée de Duboscq & Clot (2010) pour l'épreuve 1h00 Marot.",
+    apa7Citation:
+      "Marot, V. (2026). Cours 10 PST108 : Dialogisme, Duboscq & Clot (2010) et autoconfrontation croisée (Synthèse académique). Cnam.",
+    tags: ["Marot", "Cours 10", "Bakhtine", "Vygotski", "Duboscq & Clot", "Scheller", "Autoconfrontation croisée", "Synthèse PDF"],
+  },
+  {
+    id: "res-marot-cours-10-transcription-dialogisme",
+    category: "etude_cas",
+    categoryLabel: "Transcription intégrale nettoyée (PDF)",
+    prof: "Mme Véronique MAROT",
+    title: "PST108 — Cours 10 (27/11/2026) — Transcription Intégrale Nettoyée & Horodatée (2h05m)",
+    authors: "Mme Véronique Marot",
+    year: "Novembre 2026",
+    sourceOrPublisher: "Cnam Paris / PST108",
+    localFile: "Downloads/PST108_Cours_10_Transcription_Complete_Nettoyee.pdf",
+    url: "/docs/PST108_Cours_10_Transcription_Complete_Nettoyee.pdf",
+    platformNotice: "Transcription intégrale nettoyée (19 pages, 224 séquences SRT, PDF)",
+    description:
+      "Retranscription intégrale épurée des 224 séquences SRT du cours présentiel du vendredi 27 novembre 2026 (Salle 5 - Michel Valton) animé par Mme Véronique Marot, structurée en 6 chapitres chronologiques incluant l'ensemble des explications sur Bakhtine, Duboscq & Clot (2010), les échanges collectifs et les consignes pour le 10 décembre.",
+    keyTakeaway:
+      "Archive horodatée intégrale de la séance sur le dialogisme et l'autoconfrontation croisée.",
+    apa7Citation:
+      "Marot, V. (2026). Retranscription complète nettoyée du Cours 10 de PST108 (27 novembre 2026). Cnam.",
+    tags: ["Marot", "Transcription intégrale", "Cours 10", "Dialogisme", "Duboscq & Clot", "PDF"],
   },
 ];
