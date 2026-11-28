@@ -2473,6 +2473,53 @@ export const SEANCES_PST123: SeanceCoursItem[] = [
           },
         ],
       },
+      {
+        titre: "Matrice Complète du Vade-mecum de Dubar : Les 5 Modèles Identitaires × Indicateurs (Support officiel M. Lucy)",
+        description: "Tableau extrait du Vade-mecum officiel remis en cours (Catégories d'analyse de l'identité — Dubar) + 4 styles identitaires (bloquée, menacée, incertaine, constituée)",
+        colonnes: ["Modèle identitaire", "Accès au pouvoir / fonctions", "Normes relationnelles", "Valeurs & Figure d'autorité"],
+        lignes: [
+          {
+            axe: "1. Retrait (individualiste)",
+            valeurs: [
+              "Hors-travail (investissement dans la vie privée / non-travail)",
+              "Individualisme, respect strict des consignes, évitement des responsabilités",
+              "Économiques (salaire, stabilité) · Autorité : personne du chef / administrative (Weber)",
+            ],
+          },
+          {
+            axe: "2. Fusionnel (unanimisme)",
+            valeurs: [
+              "Non-accès au pouvoir dans aucun des champs",
+              "Unanimisme, solidarité d'entraide, conformisme fort au collectif",
+              "Statutaires (groupe) · Autorité : la règle",
+            ],
+          },
+          {
+            axe: "3. Négociateur",
+            valeurs: [
+              "Investissement fort dans le travail",
+              "Solidarité et rivalité démocratique, recherche de compromis",
+              "Créativité · Autorité : l'expertise (traditionnelle & charismatique)",
+            ],
+          },
+          {
+            axe: "4. Affinitaire",
+            valeurs: [
+              "Investissement ciblé dans le travail (réseau / mobilité)",
+              "Séparatisme, alliances stratégiques choisies, adaptabilité",
+              "Les personnes (collègues et réseau électif)",
+            ],
+          },
+          {
+            axe: "5. Promotionnel",
+            valeurs: [
+              "Investissement fort dans le travail (carrière / ascension)",
+              "Intégration et soumission, proactivité et visibilité",
+              "Mixte (accomplissement, ascension) · Autorité : la règle + personne du manager",
+            ],
+          },
+        ],
+      },
     ],
     rectificationsExamen: [
       {
@@ -2529,11 +2576,11 @@ export const SEANCES_PST123: SeanceCoursItem[] = [
 [02:40:09] M. ÉRIC LUCY : « Dans la lignée d'Édouard Glissant, il n'y a pas de culture ni d'identité pure ou fermée : toute identité est toujours créolisée, toujours hybride. Et les identités mémorielles (comme la tombe du Soldat inconnu ou la mémoire d'un drame en entreprise) servent à verbaliser l'ineffable du trauma pour faire tenir ensemble l'intelligible et le sensible tout en réinstituant le protocole de pouvoir. »`,
     bibliographieCitee: [
       {
-        titre: "Synthèse Académique Bento — PST123 Cours 8 (M. Éric Lucy)",
+        titre: "Synthèse Académique Bento — PST123 Cours 8 (M. Éric Lucy) [Enrichie Vade-mecum & Sources]",
         auteur: "M. Éric Lucy (Plateforme PST)",
         annee: "28 novembre 2026",
         remarque:
-          "Document PDF Bento complet en 4 pages : reprise AD (Élise Marrou), 3 étages de la fusée Dubar, Piaget/Simondon/Vergnaud, Durkheim/Spector/Arendt/Wittorski, Weber, Glissant, identités mémorielles, Bourdieu, Habermas, matrices et verbatims.",
+          "Document PDF Bento complet en 5 pages : reprise AD (Élise Marrou), 3 étages de la fusée Dubar, Piaget/Simondon/Vergnaud, Durkheim/Spector/Arendt/Wittorski, Weber, Glissant, identités mémorielles, Bourdieu, Habermas, et Page 5 dédiée au Vade-mecum intégral (5 modèles × indicateurs, 4 styles identitaires) et aux 5 sources exactes.",
         url: "/docs/PST123_Cours_8_Synthese_Lucy.pdf",
       },
       {
@@ -2545,11 +2592,25 @@ export const SEANCES_PST123: SeanceCoursItem[] = [
         url: "/docs/PST123_Cours_8_Transcription_Complete_Nettoyee.pdf",
       },
       {
-        titre: "La socialisation : construction des identités sociales et professionnelles (et Vade-mecum)",
-        auteur: "Claude Dubar",
+        titre: "La socialisation & Vade-mecum « Catégories d'analyse des formes des stratégies identitaires »",
+        auteur: "Claude Dubar (support M. Éric Lucy)",
         annee: "1991 / 2015 (Armand Colin)",
         remarque:
-          "Ouvrage pilier structurant l'ensemble de la séance : 3 étages de la fusée, transactions objective et subjective, dialogue entre Piaget, Durkheim, anthropologie, Bourdieu et Habermas.",
+          "Vade-mecum officiel : processus relationnels/biographiques, identités virtuelles/réelles, issues de transaction (promotion interne, conversion externe, blocage interne, exclusion externe), 5 modèles × indicateurs, 4 savoirs, 4 styles identitaires (bloquée, menacée, incertaine, constituée) et algorithme de Bourdieu (Manet, Seuil 2013, p. 451).",
+      },
+      {
+        titre: "Épistémologie et psychologie génétiques (chap. 10) & Remédiation cognitive : un complément aux pratiques en psychologie ?",
+        auteur: "Colette Chiland / Bernard Douet (Paris-Descartes)",
+        annee: "Ressources officielles PST123 (18 p. & 6 p.)",
+        remarque:
+          "Textes exacts cités par M. Lucy sur les 3 temps de la pensée de Jean Piaget et l'usage de la remédiation cognitive dans la décomposition des transactions identitaires.",
+      },
+      {
+        titre: "Comprendre la transmission au travail",
+        auteur: "Richard Wittorski",
+        annee: "Ressource officielle PST123 (20 p.)",
+        remarque:
+          "Étude des espaces formels, informels (machine à café) et hors-travail de régulation et de transmission des identités professionnelles.",
       },
       {
         titre: "Du mode d'existence des objets techniques",
@@ -2559,11 +2620,18 @@ export const SEANCES_PST123: SeanceCoursItem[] = [
           "Texte PDF proposé sur Moodle pour penser l'intégration de la technique (outil, machine, IA) dans la constitution même de l'identité au travail.",
       },
       {
-        titre: "Les trois types purs de la domination légitime",
+        titre: "Les trois types purs de la domination légitime (trad. Élisabeth Kauffmann)",
         auteur: "Max Weber",
-        annee: "1922 (Trad. fr. Sociologie, 15 pages)",
+        annee: "1922 / Sociologie 2014/3, vol. 5, p. 291–302",
         remarque:
           "Texte fondateur comparé à « l'équation d'Einstein » par M. Lucy : idéaux-types bureaucratique, traditionnel et charismatique croisés aux formes identitaires de Sainsaulieu/Dubar.",
+      },
+      {
+        titre: "Séminaires sur le concept de champ, 1972–1975 (intro. Patrick Champagne) & Manet, Une révolution symbolique",
+        auteur: "Pierre Bourdieu",
+        annee: "ARSS 2013/5, n° 200, p. 4–37 / Seuil 2013, p. 451",
+        remarque:
+          "Ressource officielle sur la théorie des champs et source exacte de l'algorithme (Dispositions + Capital) × Champ = Habitus figurant dans le Vade-mecum de M. Lucy.",
       },
       {
         titre: "Rousseau : les paradoxes de l'autonomie démocratique / Durkheim lecteur du Contrat social",
