@@ -2295,20 +2295,20 @@ export const SEANCES_PST123: SeanceCoursItem[] = [
     },
     consignesOralesProf: [
       {
-        titre: "Écoute & Analyse Dubar — Les Pieds sur terre (Cadre avant/après Covid)",
+        titre: "Écoute & Analyse Dubar — Les Pieds sur terre : « L'entreprise du monde d'après : la révolte des cadres »",
         typeTravail: "exercice_ad",
         consigneExacte:
-          "Écouter l'épisode de 27 minutes de France Culture (Les Pieds sur terre) retraçant le parcours d'un cadre avant et après le Covid (narration, déconstruction et reconstruction identitaire). Appliquer la boîte à outils du Vade-mecum de Claude Dubar (identité pour soi/pour autrui, attribution/appartenance, transactions objective/subjective, assimilation/accommodation, croyance/illusio, autorité) et partager ses premières pistes d'analyse sur le forum Moodle.",
+          "Écouter l'épisode de 27 minutes de France Culture (Les Pieds sur terre) — « L'entreprise du monde d'après : la révolte des cadres » (témoignage de Marc, auditeur financier dans un grand cabinet post-confinement). Protocole en 4 étapes du support du 28/11 : 1) Classer les données biographiques de Marc en actes d'appartenance puis d'attribution ; 2) Évaluer sa trajectoire selon continuité/reproduction vs rupture/production ; 3) Formuler des hypothèses sur les modèles identitaires (retrait, fusionnel, etc.) d'après ses investissements, valeurs et savoirs ; 4) Développer une analyse des enjeux de reconnaissance avec Axel Honneth (invisibilités figuratives et effectives). Poster ses réponses sur le forum Moodle.",
         echeance: "Avant la prochaine webconférence d'1h00 (1er décembre 2026)",
         modaliteRendu: "Post sur le forum Moodle afin de démarrer directement les échanges collectifs sans consommer les 27 minutes d'écoute en séance.",
         recommandationsProf:
           "L'exercice sera mis en regard d'un test comparatif réalisé par une collègue du groupe A ayant soumis le Vade-mecum de Dubar et l'épisode à l'IA Claude : l'objectif est d'exercer votre propre jugement critique de clinicien.",
       },
       {
-        titre: "Lectures complémentaires déposées sur Moodle (Prolongements du cours)",
+        titre: "Support officiel du 28/11/2026, AD du 19/11 & Préface 5e éd. de Claude Dubar",
         typeTravail: "lecture",
         consigneExacte:
-          "Consulter au fil des révisions les textes PDF d'approfondissement mis en ligne par M. Lucy : Gilbert Simondon (Du mode d'existence des objets techniques, 1958) et Anne Sauvagnargues ; Jean Piaget (Épistémologie et psychologie génétique / remédiation cognitive) ; Céline Spector (Durkheim lecteur du Contrat social de Rousseau) ; Max Weber (Les trois types purs de la domination légitime, ~15 p.) ; textes sur la créolisation (Édouard Glissant) et les tensions/identités mémorielles ; Milan Kundera (L'Identité).",
+          "S'appuyer sur le polycopié officiel de M. Lucy (Support du cours du 28 novembre 2026) et les références clés ciblées : Gilbert Simondon (1958) ; Gérard Vergnaud (Enfance 2011/1, « La pensée est un geste ») ; Colette Chiland (2004, Piaget) ; Bernard Douet (Journal des psychologues 2014/7, remédiation cognitive) ; Céline Spector (Études philosophiques 2018/4, Durkheim lecteur de Rousseau) ; Philippe Steiner (2012) & Giovanni Paoletti (2012) ; Max Weber (trad. É. Kauffmann, Sociologie 2014/3) ; Alain Ménil (Rue Descartes 2009/4, créolisation) ; Philippe Mesnard (Rue Descartes 2009/4, identités mémorielles) ; Paul-Laurent Assoun (2009, identification) ; Charles Gardou (2016, handicap) ; Préface 5e éd. de La socialisation (Dubar) et support AD 19/11 (Sainsaulieu 1999 : acteur de masse → stratège → ailleurs).",
         echeance: "Continu jusqu'à l'examen de février 2027",
         modaliteRendu: "Appropriation personnelle pour étayer la copie d'examen (Option A ou B).",
         recommandationsProf:
@@ -2341,11 +2341,11 @@ export const SEANCES_PST123: SeanceCoursItem[] = [
         titre: "Trajectoire, Mémoire, Identification, Faux-Self & Enjeu Communautaire",
         points: [
           {
-            titre: "Eccéité, 3e Étage Dubar, Identification, Faux-Self (Winnicott) & Stade du Miroir (Lacan)",
+            titre: "Ipséité, 3e Étage Dubar, Identification (Assoun), Faux-Self (Winnicott) & Stade du Miroir (Lacan)",
             contenu:
-              "Autour des constantes singulier/commun (eccéité, idiosyncrasie) et changement/immuabilité (morceau de cire de Descartes), le 3e étage de la fusée Dubar articule identités héritées et identités visées selon deux dynamiques : continuité-reproduction ou rupture-production. En psychanalyse, on parle d'identification (incorporation œdipienne) plutôt que d'identité ; Milan Kundera (L'Identité) et Michel Foucault (Herculine Barbin, parrêsia) explorent la fragilité des masques. Donald Winnicott montre que le faux self adaptatif (savoir « mentir » socialement) est un réservoir protecteur du vrai self — clé de lecture du modèle du Retrait (Sainsaulieu) — tandis que Jacques Lacan (stade du miroir) rappelle le rôle instituant du tiers qui nomme l'image (« c'est toi »).",
-            auteurs: ["Claude Dubar", "René Descartes", "Milan Kundera", "Michel Foucault", "Donald Winnicott", "Jacques Lacan"],
-            conceptsCles: ["Continuité-reproduction vs rupture-production", "Eccéité / idiosyncrasie", "Vrai self / faux self", "Stade du miroir & rôle du tiers"],
+              "Autour des constantes singulier/commun (ipséité, unicité, idiosyncrasie) et changement/immuabilité (morceau de cire de Descartes), le 3e étage de la fusée Dubar articule identités héritées et identités visées selon deux dynamiques : continuité-reproduction ou rupture-production. En psychanalyse, on parle d'identification (Paul-Laurent Assoun 2009 : idéal du moi, ambivalence, incorporation œdipienne) plutôt que d'identité ; Milan Kundera (L'Identité) et Michel Foucault (Herculine Barbin, parrêsia) explorent la fragilité des masques. Donald Winnicott montre que le faux self adaptatif (savoir « mentir » socialement) est un réservoir protecteur du vrai self — clé de lecture du modèle du Retrait (Sainsaulieu) — tandis que Jacques Lacan (stade du miroir) rappelle le rôle instituant du tiers qui nomme l'image (« c'est toi »).",
+            auteurs: ["Claude Dubar", "René Descartes", "Paul-Laurent Assoun (2009)", "Milan Kundera", "Michel Foucault", "Donald Winnicott", "Jacques Lacan"],
+            conceptsCles: ["Continuité-reproduction vs rupture-production", "Ipséité / unicité / idiosyncrasie", "Vrai self / faux self", "Stade du miroir & rôle du tiers"],
           },
           {
             titre: "Fonction Vitale de la Mémoire & Ambiguïté de la Revendication Communautaire",
