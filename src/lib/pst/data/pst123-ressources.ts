@@ -923,4 +923,44 @@ export const PST123_OFFICIAL_RESOURCES: Pst123OfficialResource[] = [
       "Lucy, É. (2026). Retranscription intégrale épurée du Cours 8 de PST123 (28 novembre 2026). Cnam Nouvelle-Aquitaine.",
     tags: ["Transcription", "Horodatage", "Lucy", "Cours 8", "Dubar", "Piaget", "Weber", "PDF"],
   },
+  {
+    id: "res-pst123-s9-synthese-pdf",
+    category: "cours_lucy",
+    categoryLabel: "Synthèse Académique Bento (4 pages)",
+    authorFilter: "E. Lucy (Cnam)",
+    title: "Synthèse Académique Bento — Séance 9 (01/12/2026) : Atelier Clinique « Marc Verret » (Vade-mecum Dubar, IA & Kundera)",
+    authors: "M. Éric Lucy & Auditeurs Cnam (Cnam Nouvelle-Aquitaine)",
+    year: "2026",
+    sourceOrPublisher: "Webconférence BigBlueButton PST123",
+    localFile: "public/docs/PST123_Cours_9_Synthese_Lucy.pdf",
+    url: "/docs/PST123_Cours_9_Synthese_Lucy.pdf",
+    seanceNumber: "Séance 9",
+    description:
+      "Synthèse académique Bento complète en 4 pages de la webconférence du 1er décembre 2026 (1h08m35s) : expérimentation critique avec l'IA Claude (Lydia), 4 précautions cliniques face à un récit médiatisé (nominalisme Demazière & Dubar), clarification décisive sur les actes d'attribution (généalogie institutionnelle, non-dit, attributions paradoxantes), débats collectifs Retrait vs Fusionnel (boucle du slogan EY) et synchronique vs diachronique, prolongements Honneth/Becker/Habermas/Durkheim, fiche sur L'Identité de Milan Kundera et tableau diagnostique complet des 6 indicateurs (modèle Option B).",
+    keyTakeaway:
+      "Modèle concret prêt à l'emploi pour l'Option B (Étude de cas) de l'examen PST123 : montre comment diagnostiquer une identité menacée passant du promotionnel au négociateur/fusionnel sans jamais plaquer mécaniquement une grille.",
+    apa7Citation:
+      "Lucy, É. (2026). Cours 9 PST123 : Atelier clinique d'analyse identitaire sur le cas Marc Verret (Synthèse Bento). Cnam Nouvelle-Aquitaine.",
+    tags: ["Lucy", "Cours 9", "Marc Verret", "Dubar", "Vade-mecum", "Étude de cas", "Honneth", "Kundera", "Synthèse PDF"],
+  },
+  {
+    id: "res-pst123-s9-transcription-pdf",
+    category: "cours_lucy",
+    categoryLabel: "Retranscription Intégrale Épurée (12 pages)",
+    authorFilter: "E. Lucy (Cnam)",
+    title: "Retranscription Intégrale Épurée — Séance 9 (1er décembre 2026, 1h08m35s)",
+    authors: "M. Éric Lucy & Auditeurs Cnam",
+    year: "2026",
+    sourceOrPublisher: "Webconférence BigBlueButton PST123",
+    localFile: "public/docs/PST123_Cours_9_Transcription_Complete_Nettoyee.pdf",
+    url: "/docs/PST123_Cours_9_Transcription_Complete_Nettoyee.pdf",
+    seanceNumber: "Séance 9",
+    description:
+      "Retranscription intégrale et nettoyée des 147 séquences SRT (1h08m35s) structurée en 5 chapitres chronologiques : 1) Expérimentation IA Claude (Lydia) & cadre conceptuel ; 2) Synthèse de Jean & clarification attribution/appartenance (Julie) ; 3) 4 précautions cliniques, Kundera & débat Fusionnel vs Retrait (Fabienne) ; 4) Dissection des attributions paradoxantes, non-dit & Goffman/Dubar ; 5) Transactions synchronique/diachronique, modèles, identité menacée & cap janvier 2027.",
+    keyTakeaway:
+      "Conserve l'intégralité des échanges cliniques entre M. Lucy et les auditeurs (Lydia, Julie, Fabienne, Christine) illustrant la démarche vivante d'une étude de cas Dubar.",
+    apa7Citation:
+      "Lucy, É. (2026). Retranscription intégrale épurée de la webconférence du 1er décembre 2026 (PST123). Cnam Nouvelle-Aquitaine.",
+    tags: ["Transcription", "Horodatage", "Lucy", "Cours 9", "Marc Verret", "Dubar", "PDF"],
+  },
 ];

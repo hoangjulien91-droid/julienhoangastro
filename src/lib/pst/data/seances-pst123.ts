@@ -2656,4 +2656,301 @@ export const SEANCES_PST123: SeanceCoursItem[] = [
       },
     ],
   },
+  // ══════════════════════════════════════════════════════════════════════════
+  // PST123 — SÉANCE 9 : ATELIER CLINIQUE « MARC VERRET » (VADE-MECUM DUBAR, IA & KUNDERA)
+  // ══════════════════════════════════════════════════════════════════════════
+  {
+    id: "pst123-s9",
+    moduleKey: "pst123",
+    moduleLabel: "PST123",
+    numeroSeance: 9,
+    titre: "Séance 9 — Atelier Clinique « Marc Verret » (La Révolte des Cadres) : Application du Vade-mecum de Dubar, IA & Kundera",
+    sousTitre: "Webconférence d'étude de cas (Les Pieds sur terre — EY), attribution vs appartenance, débat Fusionnel vs Retrait, synchronique vs diachronique, Honneth/Habermas & note Kundera",
+    enseignant: "M. Éric LUCY & Auditeurs (Webconférence BigBlueButton, Cnam Nouvelle-Aquitaine)",
+    dateSeance: "1er décembre 2026",
+    format: "webconference",
+    dureeEnregistrement: "1 h 08 min 35 s (147 séquences SRT)",
+    resumeExecutif: [
+      "Expérimentation pédagogique avec l'IA Claude (Lydia) & primat du cadre conceptuel : en injectant la retranscription de l'émission Les Pieds sur terre (« L'entreprise du monde d'après : la révolte des cadres », reportage de Sophie Simoneau sur Marc Verret chez Ernst & Young), le support du 28/11, le Vade-mecum et la Préface 5e éd. de Dubar, l'IA produit une analyse de 15 pages impressionnante mais qui exige vérification des guillemets (témoin vs journaliste) et discussion clinique humaine (« Tout est dans le prompt et le cadre conceptuel »).",
+      "4 précautions cliniques avant toute étude de cas (Option B) : 1) L'analyse porte sur un récit (narration de soi par soi), jamais sur une « vérité » absolue ; 2) Un récit médiatisé est monté et public, et Marc parle en représentant syndical dans un après-coup stratégique (Habermas) ; 3) L'identité pour autrui n'est accessible qu'à travers son récit reconstruit (sauf les questions de la journaliste) ; 4) Primat des catégories indigènes (nominalisme, Demazière & Dubar 1997 : « usine numérique », « câlinothérapie », « insider/outsider », « modèle darwinien »).",
+      "Clarification décisive sur les actes d'attribution (question de Julie) : raisonner par généalogie des catégories légitimes instituées (délégation institutionnelle chez Bourdieu) — admission à Paris-Dauphine, diplôme Bac+5, recrutement chez EY, grille salariale, label Best Place to Work — sans oublier les non-attributions (« pas de problème », 30 € de carte transport retenus), les attributions paradoxantes (mails « droit à la déconnexion » vs appel à minuit) et la puissance du non-dit (« l'attribution la plus puissante n'est jamais formulée »).",
+      "Débat clinique n° 1 — Retrait ou Fusionnel ? (Fabienne, auditrice & M. Lucy) : en bouclant le reportage sur le slogan d'EY (« Building a better working world ») pour en faire son programme syndical et en choisissant de rester dans le cabinet, Marc n'est pas en Retrait (travail alimentaire désinvesti) mais maintient un attachement fusionnel converti en lutte interne — ce qui amène M. Lucy à réviser publiquement son hypothèse initiale (« la clinique n'est pas une science exacte »).",
+      "Débat clinique n° 2 — Continuité ET Rupture (axe diachronique vs axe synchronique) : en diachronique, continuité-reproduction (héritage familial CSP+ et gaullisme social, maintien chez EY) ; en synchronique, rupture-production (mini burn-out, Covid, refus de la norme tacite de démission qui fait tourner le modèle économique du cabinet, et entrée de la CGT où l'identité sociale prime sur la seule identité professionnelle).",
+      "Diagnostic final par les 6 indicateurs du Vade-mecum : passage du modèle promotionnel (intégration et soumission à la pyramide) au modèle négociateur (solidarité et rivalité démocratique) mâtiné de fusionnel et d'affinitaire, en convertissant son habitus de cadre Dauphine en capital syndical → style d'identité menacée (crainte du déclassement / « monde d'après » pire).",
+      "Prolongements des supports du 01/12 : dénis juridique et d'estime sociale (Honneth), visibilité connectée créant des « outsiders » (Becker 1963), 4 actions d'Habermas, division du travail contrainte (Durkheim) et fiche dédiée de M. Lucy sur Milan Kundera (L'Identité, 1998 : Chantal & Jean-Marc, faux self de Winnicott et « regard-abri ») rappelant la part de l'intime et du sensible.",
+    ],
+    modalitesExamen: {
+      session1Date: "Février 2027 (Session 1 Cnam)",
+      session2Date: "Avril 2027 (Rattrapage)",
+      duree: "2 heures",
+      format: "Épreuve sur table sans documents — Choix entre Option A (Dissertation) et Option B (Étude de cas)",
+      optionsAuChoix: [
+        "Option B (Étude de cas clinique — modèle direct de la séance 9) : À partir d'un récit professionnel (type Marc Verret), poser les 4 précautions cliniques, relever les catégories indigènes, classer actes d'attribution/non-attribution et actes d'appartenance, dialectiser synchronique/diachronique, diagnostiquer les modèles et le style identitaire, et prolonger avec Honneth/Habermas/Bourdieu.",
+      ],
+      recommandationsNotation:
+        "M. Lucy valorise la nuance clinique et l'argumentation située : savoir montrer qu'un salarié peut articuler continuité diachronique et rupture synchronique, distinguer Retrait et militantisme interne fusionnel/négociateur, inclure les institutions et le non-dit dans les attributions, et ne jamais oublier le contexte d'énonciation du récit.",
+    },
+    consignesOralesProf: [
+      {
+        titre: "Poursuivre les échanges libres sur le forum autour du cas Marc Verret (pas d'AD comptabilisée)",
+        typeTravail: "exercice_ad",
+        consigneExacte:
+          "Lire l'analyse complète de référence (15 pages) déposée dans le support de la webconférence du 1er décembre (ainsi que la note sur Milan Kundera) et partager sur le forum Moodle ses questions, critiques ou approfondissements sur le cas Marc Verret avant la rentrée de janvier 2027.",
+        echeance: "Prochaine webconférence PST123 (Janvier 2027)",
+        modaliteRendu: "Contribution libre sur le forum Moodle (non comptabilisée comme AD obligatoire).",
+        recommandationsProf:
+          "M. Lucy reprendra le cas Marc en janvier 2027 pour approfondir plus spécifiquement les volets Axel Honneth (reconnaissance & invisibilités), Jürgen Habermas (agir communicationnel) et Pierre Bourdieu (et réfléchit à transmettre l'analyse à Marc Verret).",
+      },
+      {
+        titre: "Lecture littéraire recommandée : Milan Kundera, L'Identité (1998) + fiche Kundera.docx",
+        typeTravail: "lecture",
+        consigneExacte:
+          "Lire la note de M. Lucy (Kundera.docx, appuyée sur François Ricard, NRF n° 540, 1998, p. 220) et le court roman L'Identité (Folio Gallimard) pour saisir comment les transactions entre identité pour soi, identité pour autrui, faux self (Winnicott) et « regard-abri » opèrent aussi dans la sphère intime et corporelle.",
+        echeance: "Continu jusqu'à l'examen de février 2027",
+        modaliteRendu: "Appropriation personnelle pour nuancer la part de l'intime et du sensible en copie.",
+        recommandationsProf:
+          "Excellent contrepoint au récit syndical public de Marc Verret pour montrer ce que la scène publique laisse hors-champ.",
+      },
+    ],
+    syntheseSections: [
+      {
+        numero: "1",
+        titre: "Expérimentation IA (Lydia), 4 Précautions Cliniques & Clarification Attribution / Appartenance",
+        points: [
+          {
+            titre: "Usage critique de l'IA Claude & méthode du cadre conceptuel",
+            contenu:
+              "À la demande de M. Lucy, Lydia a soumis à Claude la transcription de l'émission Les Pieds sur terre (reportage de Sophie Simoneau, 2021, sur Marc Verret chez EY), le support du 28/11, le Vade-mecum recto-verso et la Préface 5e éd. de Dubar, puis vérifié le rendu (complété hors-corpus par l'entretien 2024 de Marc dans Welcome to the Jungle). M. Lucy salue la puissance de l'outil (« tout est dans le prompt et le cadre conceptuel ») tout en pointant ses limites : exiger des guillemets stricts distinguant paroles du témoin et questions de la journaliste, et maintenir le primat de l'interprétation clinique humaine.",
+            auteurs: ["Claude Dubar"],
+            conceptsCles: ["Cadre conceptuel & prompt", "Relecture critique", "Limites cliniques de l'IA"],
+          },
+          {
+            titre: "4 précautions méthodologiques & généalogie des actes d'attribution (Question de Julie)",
+            contenu:
+              "Avant de coder un cas, 4 précautions s'imposent : 1) On analyse un récit (narration de soi), pas une « vérité » brute ; 2) Un récit public/monté comporte une part stratégique en après-coup (Marc parle en syndicaliste — Habermas ; en consultation, le patient parle depuis sa place de « sujet en souffrance ») ; 3) L'identité pour autrui est filtrée par le narrateur (sauf les questions de la journaliste) ; 4) Primat des catégories indigènes (position nominaliste, Demazière & Dubar 1997 : « usine numérique », « câlinothérapie », « insider/outsider », « modèle darwinien »). Répondant à Julie, M. Lucy clarifie l'acte d'attribution : remonter la généalogie des catégories légitimes instituées (délégation institutionnelle, Bourdieu) — admission à Paris-Dauphine, diplôme Bac+5, recrutement chez EY, grille de salaire, label Best Place to Work.",
+            auteurs: ["Didier Demazière & Claude Dubar (1997)", "Pierre Bourdieu", "Jürgen Habermas"],
+            conceptsCles: ["Nominalisme & catégories indigènes", "Récit monté / après-coup stratégique", "Généalogie des catégories légitimes", "Délégation institutionnelle"],
+          },
+        ],
+      },
+      {
+        numero: "2",
+        titre: "Cartographie du Cas Marc Verret : Non-Dit, Paradoxes, Appartenance & Écart Goffman/Dubar",
+        points: [
+          {
+            titre: "Attributions positives, conflictuelles, paradoxantes & puissance du non-dit",
+            contenu:
+              "Après l'attribution valorisante initiale (Dauphine, EY, salaire élevé, slogan « Building a better working world » / Best Place to Work — dont M. Lucy interroge la sincérité pragmatique face au « business is business » de Bourdieu), surviennent les attributions conflictuelles (journées 9h–23h, appel de la manager un mardi à minuit, mauvaise évaluation post-arrêt, pyramide à 20–30 % de turnover), les non-attributions (« pas de problème » de la direction = « circulez, il n'y a rien à voir » ; 30 € retenus sur la carte transport Covid) et les attributions paradoxantes (mails « droit à la déconnexion » vécus comme de la « câlinothérapie »). Découverte majeure saluée par M. Lucy : « l'attribution la plus puissante, c'est celle qui n'est jamais formulée » (la pression par le non-dit).",
+            auteurs: ["Claude Dubar", "Pierre Bourdieu"],
+            conceptsCles: ["Marque employeur & identité proposée", "Identité non attribuée", "Attributions paradoxantes (câlinothérapie)", "Puissance du non-dit"],
+          },
+          {
+            titre: "Actes d'appartenance, créolisation paradoxale & écart identité virtuelle / réelle (Goffman)",
+            contenu:
+              "Du côté de l'identité pour soi : ancien croyant désillusionné (perte de la croyance durkheimienne / illusio), identité prédicative de soi (revenir après son burn-out pour ne pas « abdiquer »), construction d'une appartenance communautaire (« nous, cadres du XXIe siècle, nos usines sont chez nous ») et appartenance politique revendiquée de droite gaulliste sociale (UMP/LR, dénégation « je ne suis pas gauchiste », référence à la participation de De Gaulle face à Pompidou). L'écart — repris par Dubar à Erving Goffman (Stigmate) — entre l'identité sociale virtuelle (cadre comblé, disponible, connecté) et l'identité sociale réelle (cadre épuisé, lésé, militant) constitue le moteur de sa trajectoire.",
+            auteurs: ["Erving Goffman", "Émile Durkheim", "Claude Dubar"],
+            conceptsCles: ["Ancien croyant désillusionné", "Identité communautaire des cadres", "Créolisation paradoxale", "Identité sociale virtuelle vs réelle"],
+          },
+        ],
+      },
+      {
+        numero: "3",
+        titre: "Les 2 Grands Débats Cliniques : Retrait vs Fusionnel & Synchronique vs Diachronique",
+        points: [
+          {
+            titre: "Débat 1 : La boucle du slogan EY — pourquoi Marc n'est pas en Retrait (Fabienne & M. Lucy)",
+            contenu:
+              "Contre l'hypothèse initiale de M. Lucy évoquant un basculement en Retrait, Fabienne et une auditrice démontrent que Marc opère une boucle en reprenant à la fin le slogan « Building a better working world » comme son propre programme syndical : le Retrait suppose un travail purement alimentaire désinvesti, alors que rester chez EY pour se battre de l'intérieur prouve le maintien d'un investissement fusionnel fort, simplement converti. M. Lucy révise son analyse (« Effectivement, je change d'avis — la clinique n'est pas une science exacte ») : Marc passe de l'intégration/soumission promotionnelle à une posture négociatrice + fusionnelle/affinitaire.",
+            auteurs: ["Renaud Sainsaulieu", "Claude Dubar"],
+            conceptsCles: ["Retrait vs investissement fusionnel", "Boucle du slogan", "Soumission promotionnelle → négociation démocratique"],
+          },
+          {
+            titre: "Débat 2 : Continuité-reproduction (diachronique) ET Rupture-production (synchronique)",
+            contenu:
+              "Une trajectoire n'est jamais tout d'un bloc : sur l'axe diachronique, Marc reste en continuité-reproduction (il demeure chez EY après son arrêt et prolonge l'héritage familial du gaullisme social — parallèle avec la mission historique du Cnam) ; sur l'axe synchronique, il opère une rupture-production nette (double choc burn-out + Covid, refus de la norme économique tacite d'EY selon laquelle les salariés épuisés doivent démissionner, et implantation inédite de la CGT, où l'identité sociale reprend le pas sur la seule identité professionnelle). Diagnostic final du Vade-mecum : style d'identité menacée (crainte du déclassement et d'un « monde d'après » pire), avec reconversion de son habitus de cadre en capital syndical.",
+            auteurs: ["Claude Dubar", "Pierre Bourdieu"],
+            conceptsCles: ["Continuité-reproduction (diachronique)", "Rupture-production (synchronique)", "Conversion de l'habitus en capital syndical", "Style d'identité menacée"],
+          },
+        ],
+      },
+      {
+        numero: "4",
+        titre: "Prolongements des Supports : Honneth, Becker, Habermas, Durkheim & Note sur Milan Kundera",
+        points: [
+          {
+            titre: "Reconnaissance (Honneth), Outsiders (Becker), Agir communicationnel (Habermas) & Durkheim",
+            contenu:
+              "Le rapport de référence (pp. 11–14) prolonge l'analyse sur 3 grilles : 1) Axel Honneth — déni juridique (48 h, frais télétravail, participation) et social (évaluation, primes −1/3 vs dividendes), le label devenant une « agression » collective ; invisibilité effective (ras-le-bol silencieux, peur d'être « blacklisté ») vs figurative (la norme de connexion tardive en télétravail fabrique des déviants « outsiders » selon Howard Becker 1963 ; figure de Narcisse contemplant son label) ; 2) Jürgen Habermas — 4 actions opposant la campagne métro/mails non appliqués/vide dramatique d'EY au témoignage radio et aux images vécues de Marc ; 3) Émile Durkheim — « division du travail contrainte » faisant des salariés des « doubles perdants ».",
+            auteurs: ["Axel Honneth", "Howard Becker (1963)", "Jürgen Habermas", "Émile Durkheim"],
+            conceptsCles: ["Déni juridique & estime sociale", "Invisibilité effective vs figurative", "Norme de connexion & Outsiders", "Division du travail contrainte"],
+          },
+          {
+            titre: "La part de l'intime et du sensible : Fiche de M. Lucy sur Milan Kundera (L'Identité, 1998)",
+            contenu:
+              "Pour contrebalancer le récit syndical public, M. Lucy joint une note sur L'Identité de Milan Kundera (cycle français, 1998, commenté par François Ricard, NRF n° 540, p. 220). À travers Chantal et Jean-Marc (leitmotive du rêve, du cri, de la salive, du rouge, de la ménopause comme catégorie légitime et des lettres anonymes), Kundera montre que les transactions intimes reflètent les transactions professionnelles : vouloir fuir à la fois identités héritées et attribuées mène à la multiplication invivable des visages et faux self (Winnicott). Le regard de l'amant forme le « regard-abri », la « maison » fragile hors de laquelle l'identité s'effondre jusqu'à l'oubli de son propre nom.",
+            auteurs: ["Milan Kundera (1998)", "François Ricard (1998)", "Donald Winnicott"],
+            conceptsCles: ["Transactions intimes vs professionnelles", "Refus des identités héritées/attribuées", "Faux self", "Le regard-abri (coquille de l'identité)"],
+          },
+        ],
+      },
+    ],
+    tableauxComparatifs: [
+      {
+        titre: "Grille Diagnostique Complète du Cas Marc Verret (6 Indicateurs du Vade-mecum — Modèle Option B)",
+        description: "Synthèse opératoire de l'évolution identitaire de Marc Verret (Ernst & Young) avant et après le burn-out / Covid",
+        colonnes: ["Indicateur Vade-mecum", "Phase 1 : Avant-Covid (Adhésion)", "Phase 2 : Post-Burn-out & Covid (Révolte)", "Modèle / Diagnostic"],
+        lignes: [
+          {
+            axe: "1. Investissement dans le travail",
+            valeurs: [
+              "Très fort (9h–23h, fierté EY, ascension rapide)",
+              "Toujours fort : il reste et investit le syndicalisme interne (non-retrait)",
+              "Promotionnel → Négociateur / Fusionnel",
+            ],
+          },
+          {
+            axe: "2. Normes & Autorité",
+            valeurs: [
+              "Intégration et soumission à la pyramide et aux normes implicites",
+              "Solidarité et rivalité démocratique : refuse la soumission sans négociation (48 h)",
+              "Soumission → Négociation démocratique",
+            ],
+          },
+          {
+            axe: "3. Valeurs issues du travail",
+            valeurs: [
+              "Argent, prestige, entreprise performante et créatrice de valeur",
+              "Expertise, dignité humaine, juste partage de la valeur, camaraderie professionnelle",
+              "Négociateur + Affinitaire / Fusionnel",
+            ],
+          },
+          {
+            axe: "4. Savoirs mobilisés",
+            valeurs: [
+              "Savoirs théoriques et professionnels élevés (Paris-Dauphine, audit)",
+              "Savoirs élevés et transférables mis au service de la critique économique et syndicale",
+              "Capital d'expertise (Négociateur)",
+            ],
+          },
+          {
+            axe: "5. Champ & Habitus (Bourdieu)",
+            valeurs: [
+              "Habitus de cadre CSP+ facilitant l'illusio et la loyauté polie",
+              "Réinvestissement de son habitus de cadre comme capital reconnu dans le mandat syndical",
+              "Conversion du capital dans le champ",
+            ],
+          },
+          {
+            axe: "6. Trajectoire & Style identitaire",
+            valeurs: [
+              "Continuité-reproduction (héritage CSP+ → carrière valorisée)",
+              "Identité bloquée dans la pyramide + crainte d'un « monde d'après » pire / déclassement",
+              "Style : Identité menacée (en reconversion négociatrice)",
+            ],
+          },
+        ],
+      },
+    ],
+    rectificationsExamen: [
+      {
+        titre: "Confondre Retrait et militantisme syndical interne",
+        erreurCourante:
+          "Classer Marc Verret dans le modèle du Retrait sous prétexte qu'il critique violemment son entreprise et prend ses distances avec la direction.",
+        rectificationAttendue:
+          "Le Retrait désigne un travail purement alimentaire désinvesti au profit du hors-travail. En restant chez EY après son burn-out et en reprenant en boucle le slogan du cabinet pour se battre sur les conditions de travail, Marc reste fortement investi (fusionnel converti en négociateur).",
+        contexte: "PST123 Cours 9 — Débat Fabienne / auditrice & révision de M. Lucy (00:34:28 & 01:02:15)",
+      },
+      {
+        titre: "Oublier les institutions et le non-dit dans les actes d'attribution",
+        erreurCourante:
+          "Ne relever dans les actes d'attribution que les compliments ou reproches verbaux explicites d'un manager.",
+        rectificationAttendue:
+          "Tout diplôme (Paris-Dauphine), contrat d'embauche (EY), niveau de salaire ou label employeur constitue un acte d'attribution institutionnel (délégation, Bourdieu). De plus, le silence hiérarchique (« pas de problème ») et la pression implicite sont des non-attributions majeures (« l'attribution la plus puissante n'est jamais formulée »).",
+        contexte: "PST123 Cours 9 — Question de Julie (00:16:05) & Analyse du non-dit (00:43:13)",
+      },
+      {
+        titre: "Opposer mécaniquement continuité et rupture sans distinguer les deux axes temporels",
+        erreurCourante:
+          "Affirmer qu'une trajectoire est exclusivement soit en continuité-reproduction, soit en rupture-production.",
+        rectificationAttendue:
+          "Croiser l'axe diachronique (continuité-reproduction : héritage gaulliste social, maintien dans le cabinet) et l'axe synchronique (rupture-production : choc burn-out/Covid, refus de la norme tacite de démission, implantation de la CGT).",
+        contexte: "PST123 Cours 9 — Débat continuité / rupture (00:55:53 → 00:58:11)",
+      },
+      {
+        titre: "Prendre un témoignage public ou un entretien comme une vérité brute hors contexte",
+        erreurCourante:
+          "Analyser les propos d'un salarié à la radio ou en consultation sans questionner le dispositif d'énonciation.",
+        rectificationAttendue:
+          "Toute analyse clinique porte sur un récit situé (narration de soi) : montage journalistique, posture stratégique en après-coup de porte-parole syndical (Habermas), et attributions filtrées par le témoin.",
+        contexte: "PST123 Cours 9 — 4 précautions méthodologiques (00:23:32 → 00:27:26)",
+      },
+    ],
+    transcriptionIntegraleVerbatim: `— TRANSCRIPTION SÉLECTIVE DES VERBATIMS D'OR & REPÈRES HORODATÉS (1h08m35s · 147 séquences SRT) —
+
+[1. Expérimentation IA, Cadre Conceptuel & Clarification des Actes d'Attribution]
+[00:05:33] M. ÉRIC LUCY : « L'IA, tout est dans le prompt : si on lui dit "fais-moi l'analyse identitaire" sans aucune catégorie conceptuelle, ça ne fonctionne pas. Il faut un bon cadre théorique — autrement on peut partir en vacances, à la retraite ou au chômage ! »
+[00:18:09] M. ÉRIC LUCY (réponse à Julie) : « Dans l'analyse d'un acte d'attribution, c'est ce qu'une catégorie légitime, une organisation ou une institution — par délégation dirait Bourdieu — nous attribue : entrer à Dauphine, décrocher un diplôme reconnu, être embauché cadre dans un grand groupe avec une grille de salaire. »
+
+[2. Posture Clinique face au Récit, Après-Coup Stratégique & Non-Dit]
+[00:23:32] M. ÉRIC LUCY : « L'analyse porte sur un récit, elle dégage des formes identitaires, pas une vérité de Marc. La journaliste a sélectionné et ordonné la parole, et Marc parle in fine en représentant syndical devant un public : il y a une part stratégique et de l'après-coup — exactement comme quelqu'un qui vient voir un psychologue en parlant depuis sa place de sujet en souffrance. »
+[00:43:13] M. ÉRIC LUCY : « Les unes proposent une identité valorisante qui fonctionne comme une injonction paradoxante ; les autres n'attribuent pas, elles taisent la surcharge. "L'attribution la plus puissante, c'est celle qui n'est jamais formulée" : on ne l'avait jamais mis en exergue ainsi les années précédentes ! »
+
+[3. Écart Goffman/Dubar, Débat Retrait vs Fusionnel & Axes Diachronique/Synchronique]
+[00:51:52] M. ÉRIC LUCY : « Dubar reprend à Goffman (Stigmate) la distinction entre identité sociale virtuelle attribuée — le cadre comblé, disponible et connecté — et identité sociale réelle revendiquée — le cadre épuisé, lésé et devenu militant. C'est l'écart entre les deux tableaux qui est le moteur de la trajectoire. »
+[00:56:25] M. ÉRIC LUCY : « Si on reprend synchronique et diachronique : de manière synchronique il y a rupture-production — notamment en restant après son burn-out contre la norme tacite du cabinet et en faisant entrer la CGT — mais de manière diachronique il y a continuité-reproduction avec son héritage gaulliste social. »
+[01:02:15] M. ÉRIC LUCY : « La clinique n'est pas une science exacte : j'avais dit retrait, vous et Claude dites non-retrait. Effectivement, je change d'avis ! Ce qui change, c'est le rapport à l'autorité : il passe d'une intégration-soumission promotionnelle à une solidarité-rivalité démocratique de négociateur, en réinvestissant son habitus de cadre comme capital dans son mandat syndical. »`,
+    bibliographieCitee: [
+      {
+        titre: "Synthèse Académique Bento — PST123 Cours 9 (M. Éric Lucy)",
+        auteur: "M. Éric Lucy & Auditeurs Cnam (Plateforme PST)",
+        annee: "1er décembre 2026",
+        remarque:
+          "Document PDF Bento complet en 4 pages : atelier Marc Verret (EY), 4 précautions cliniques, clarification attribution/appartenance, débats Retrait vs Fusionnel & synchronique/diachronique, Honneth/Becker/Habermas, fiche Kundera et tableau diagnostique des 6 indicateurs.",
+        url: "/docs/PST123_Cours_9_Synthese_Lucy.pdf",
+      },
+      {
+        titre: "Transcription Intégrale Nettoyée & Horodatée — PST123 Cours 9 (M. Éric Lucy)",
+        auteur: "M. Éric Lucy & Auditeurs Cnam",
+        annee: "1er décembre 2026",
+        remarque:
+          "Retranscription intégrale épurée des 147 séquences SRT (1h08m35s) structurée en 5 chapitres chronologiques.",
+        url: "/docs/PST123_Cours_9_Transcription_Complete_Nettoyee.pdf",
+      },
+      {
+        titre: "L'entreprise du monde d'après : la révolte des cadres (Les Pieds sur terre)",
+        auteur: "Sophie Simoneau (prod. Sonia Kronlund — France Culture)",
+        annee: "2021 (27 min)",
+        remarque:
+          "Témoignage radiophonique de Marc Verret (auditeur financier chez Ernst & Young) servant de corpus clinique central aux séances 8 et 9.",
+      },
+      {
+        titre: "Marc, un cadre de l'audit en révolte : analyse des formes identitaires (Support 01/12)",
+        auteur: "Lydia (auditrice Cnam) avec l'IA Claude — validé et discuté par M. Éric Lucy",
+        annee: "29 novembre 2026 (15 pages PDF)",
+        remarque:
+          "Analyse complète du cas Marc Verret structurée selon le Vade-mecum de Dubar, Honneth, Becker, Habermas et Durkheim, commentée en direct durant la webconférence.",
+      },
+      {
+        titre: "L'Identité & « Le regard des amants » (Fiche Kundera.docx)",
+        auteur: "Milan Kundera (1998, Folio Gallimard) / François Ricard (NRF n° 540, p. 209–220)",
+        annee: "1998 / 2000",
+        remarque:
+          "Note rédigée par M. Lucy illustrant les transactions intimes (Chantal & Jean-Marc), le faux self (Winnicott) et le « regard-abri ».",
+      },
+      {
+        titre: "Analyser les entretiens biographiques : l'exemple de récits d'insertion",
+        auteur: "Didier Demazière & Claude Dubar",
+        annee: "1997 (Nathan)",
+        remarque:
+          "Référence méthodologique sur la posture nominaliste et le primat des catégories indigènes avant l'application de la grille théorique.",
+      },
+      {
+        titre: "Stigmate (1963) & Outsiders (1963)",
+        auteur: "Erving Goffman / Howard S. Becker",
+        annee: "1963 (Trad. Minuit 1975 / Métailié 1985)",
+        remarque:
+          "Sources mobilisées pour l'écart identité sociale virtuelle vs réelle (Goffman) et la fabrique des « outsiders » par la norme de connexion tardive (Becker).",
+      },
+    ],
+  },
 ];

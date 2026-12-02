@@ -1984,6 +1984,70 @@ export const ESSENTIEL_COURS_DATA: EssentielCoursCard[] = [
     piegeExamen:
       "Erreurs éliminatoires en copie PST123 (M. Éric Lucy) : 1) Croire à une théorie générale unique de l'identité ou à une « tabula rasa » lors d'une reconversion (l'identité ne tient que par sa trajectoire et sa mémoire) ; 2) Interpréter la « crise » chez Dubar comme une pathologie (c'est une rupture-suture normale) ou le faux self de Winnicott comme de la simple hypocrisie ; 3) Traiter les 3 dominations légitimes de Weber comme des cases pures séparées alors que ce sont des idéaux-types toujours mixtes au travail ; 4) Croire qu'une fiche de poste exhaustive épuise l'identité professionnelle en ignorant le geste proprioceptif (Vergnaud) et l'hybridation technique (Simondon).",
   },
+  {
+    id: "pst123-s9",
+    unitId: "pst123",
+    seanceId: "pst123-s9",
+    coursNum: 9,
+    badge: "PST123 · Cours 9 (01/12/2026 · É. Lucy)",
+    titre: "Atelier clinique « Marc Verret » (Vade-mecum Dubar, IA, Fusionnel vs Retrait & Kundera)",
+    filConducteur:
+      "L'analyse clinique d'un récit professionnel (Marc Verret chez EY, « La révolte des cadres ») n'est jamais un étiquetage mécanique : outillée par le Vade-mecum de Dubar, elle articule catégories indigènes (nominalisme), non-dits, axes diachronique/synchronique et débat clinique vivant (« la clinique n'est pas une science exacte »).",
+    ceQuIlFautSavoir: [
+      "4 précautions cliniques avant toute étude de cas (Option B) : 1) On analyse un récit (narration de soi par soi), jamais une « vérité » brute ; 2) Un récit médiatisé/public est monté et stratégique (Marc parle en après-coup de représentant syndical — Habermas) ; 3) L'identité pour autrui est reconstruite par le filtre du témoin (sauf les questions de la journaliste, qui sont des actes d'attribution) ; 4) Prendre d'abord au sérieux les catégories indigènes (nominalisme, Demazière & Dubar 1997 : « usine numérique », « câlinothérapie », « insider/outsider », « modèle darwinien »).",
+      "Clarification clé sur les actes d'attribution (question de Julie) : ne pas les réduire aux propos des chefs ; remonter la généalogie des catégories légitimes instituées (délégation institutionnelle, Bourdieu) — admission à Paris-Dauphine, diplôme, recrutement chez EY, grille salariale, label Best Place to Work — et repérer les non-attributions (« pas de problème », 30 € retenus) et le non-dit (« l'attribution la plus puissante n'est jamais formulée »).",
+      "Les 2 grands débats cliniques de la séance : 1) Retrait vs Fusionnel (Fabienne & auditrices font réviser son hypothèse à M. Lucy) — en reprenant en boucle le slogan d'EY (« Building a better working world ») pour se battre de l'intérieur, Marc n'est pas en retrait (travail alimentaire) mais reste fusionnel en basculant de la soumission promotionnelle au modèle négociateur ; 2) Diachronique vs Synchronique — continuité-reproduction en diachronique (héritage gaulliste social, rester chez EY) ET rupture-production en synchronique (burn-out, Covid, refus de démissionner, entrée CGT).",
+      "Prolongements des supports (01/12) : écart Goffman/Dubar entre identité sociale virtuelle (cadre comblé connecté) et réelle (cadre épuisé militant) ; diagnostic final « identité menacée » ; dénis juridique et d'estime sociale (Honneth), visibilité connectée fabriquant des « outsiders » (Becker, 1963), division du travail contrainte (Durkheim) et fiche de M. Lucy sur L'Identité de Milan Kundera (1998 : Chantal & Jean-Marc, faux self et « regard-abri »).",
+    ],
+    ceQuIlFautRetenir: [
+      "Verdict méthodologique sur l'IA (expérience Lydia avec Claude) : « Tout est dans le prompt et le cadre conceptuel » — l'IA outillée par le Vade-mecum scanne finement le corpus mais exige vérification des citations (guillemets témoin vs journaliste) et débat clinique humain.",
+      "Punchline clinique de M. Lucy : « L'attribution la plus puissante, c'est celle qui n'est jamais formulée » (la pression implicite et le silence hiérarchique sur la surcharge).",
+      "Formule d'or sur les 2 axes temporels : dans une même trajectoire, il peut y avoir continuité-reproduction sur l'axe diachronique (rester dans l'entreprise, héritage familial gaulliste social) ET rupture-production sur l'axe synchronique (refus de la norme tacite de démission post-burn-out, création de la CGT).",
+      "Diagnostic complet du cas Marc Verret (modèle Option B) : passage du modèle promotionnel (intégration et soumission) au modèle négociateur (solidarité et rivalité démocratique) + composantes fusionnelle et affinitaire, par conversion de son habitus de cadre en capital syndical → style d'identité menacée.",
+    ],
+    auteursCles: [
+      {
+        nom: "Claude Dubar & Didier Demazière",
+        apport: "Vade-mecum (actes d'attribution/appartenance, axes synchronique/diachronique, 5 modèles, style d'identité menacée) et position nominaliste / catégories indigènes (Analyser les entretiens biographiques, 1997).",
+      },
+      {
+        nom: "Erving Goffman & Howard Becker",
+        apport: "Distinction identité sociale virtuelle vs réelle reprise par Dubar (Stigmate, 1963) ; norme de connexion tardive en télétravail fabriquant des « outsiders » (Outsiders, 1963).",
+      },
+      {
+        nom: "Axel Honneth, Jürgen Habermas & Émile Durkheim",
+        apport: "Mépris juridique et social + invisibilités effective/figurative (Honneth) ; 4 actions stratégiques/normatives/dramatiques/téléologiques (Habermas) ; division du travail contrainte (Durkheim).",
+      },
+      {
+        nom: "Milan Kundera & François Ricard",
+        apport: "L'Identité (1998, Chantal & Jean-Marc) et « Le regard des amants » (NRF n° 540, p. 220) : part de l'intime, refus des identités héritées/attribuées, faux self (Winnicott) et « regard-abri ».",
+      },
+    ],
+    conceptsCles: [
+      {
+        terme: "Catégories indigènes (Nominalisme)",
+        definitionCourte: "Mots forgés par le sujet lui-même pour nommer son vécu (« usine numérique », « câlinothérapie », « modèle darwinien ») à analyser avant d'appliquer la grille savante (Demazière & Dubar, 1997).",
+      },
+      {
+        terme: "Attribution par le non-dit & Attribution paradoxante",
+        definitionCourte: "Silence hiérarchique niant la surcharge (« pas de problème ») et injonctions contradictoires (mails droit à la déconnexion vs appel à minuit).",
+      },
+      {
+        terme: "Identité sociale virtuelle vs réelle (Goffman / Dubar)",
+        definitionCourte: "Écart moteur entre le cadre comblé promis par la marque employeur (virtuelle) et le cadre épuisé devenu syndicaliste (réelle).",
+      },
+      {
+        terme: "Axe diachronique vs Axe synchronique",
+        definitionCourte: "Lecture dans le temps long de la trajectoire (continuité-reproduction) vs analyse située dans le contexte d'action immédiat (rupture-production).",
+      },
+      {
+        terme: "Style d'identité menacée",
+        definitionCourte: "Configuration du Vade-mecum marquant une identité bloquée dans la pyramide managériale et hantée par la crainte du déclassement ou d'un « monde d'après » pire.",
+      },
+    ],
+    piegeExamen:
+      "Erreurs éliminatoires en Étude de Cas PST123 (Option B) : 1) Confondre Retrait (désinvestissement alimentaire du travail) et militantisme syndical interne (qui maintient un fort investissement fusionnel/négociateur) ; 2) Oublier les institutions (diplôme, salaire, marque employeur) et le non-dit dans les actes d'attribution ; 3) Opposer continuité et rupture sans distinguer axe diachronique et axe synchronique ; 4) Prendre un témoignage public ou monté pour une vérité neutre sans analyser sa dimension stratégique en après-coup.",
+  },
 
   // ══════════════════════════════════════════════════════════════════════════
   // PST120 — SYNTHÈSE GLOBALE UE
