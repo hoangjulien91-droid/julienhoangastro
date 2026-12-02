@@ -696,6 +696,70 @@ export const ESSENTIEL_COURS_DATA: EssentielCoursCard[] = [
     piegeExamen:
       "Contre-sens sanctionnés : 1) Confondre le pouvoir d'agir individuel (Pastré, Gouédard/Rabardel, Le Bossé) et le rayon d'action de l'activité (Clot & Simonet) ; 2) Réduire la dimension personnelle au seul style observable ; 3) Faire du chercheur en autoconfrontation un « médiateur » cherchant le consensus mou ; 4) Remonter des verbatims identifiables dans un compte-rendu à la direction (alors qu'ils sont indispensables à l'analyse clinique interne).",
   },
+  {
+    id: "pst106-s9",
+    unitId: "pst106",
+    seanceId: "pst106-s9",
+    coursNum: 9,
+    badge: "PST106 · Cours 9 (02/12/2026 · M. A. Wuilleumier)",
+    titre: "Clinique de l'Intervention, EHPAD (Rasage), Transmissibilité du Geste, IDM & Instruction au Sosie",
+    filConducteur:
+      "Clôturant son cycle « Concepts et méthodes », M. Arnaud Wuilleumier montre comment une intervention en clinique de l'activité tient dans la durée (clinique de l'intervention, « onduleur », « extervention »), transforme le métier par l'autoconfrontation croisée (EHPAD : rasage, transmission du geste en arène sociale) et réarticule la dimension impersonnelle (Référentes-Métier, IDM, CE) avant d'ouvrir sur l'instruction au sosie.",
+    ceQuIlFautSavoir: [
+      "L'après-intervention & la Clinique de l'Intervention (AD 27 nov.) : chez Musseau, Zittoun & Clot (2022), tout dispositif institué (RM, IDM, ITP) menace de se vider en dialogue factice par entropie de la coopération conflictuelle → rôle « d'onduleur » du clinicien, positionnement en « extervention » (« faites comme si on n'était pas là, même si on est là ») et catachrèse de l'enceinte-micro. Chez Rouat & Sarnin (2018) puis Rouat & Bobillier Chaumon (2025), la clinique de l'intervention analyse par étude de cas le « réel de l'intervention » (« cuisine de l'action » de Lhuilier & Amado, 2012), le « délogement du clinicien » (Perrot, 2017) et les affects transférentiels/contre-transférentiels (angle mort de la littérature).",
+      "Autoconfrontation croisée en EHPAD autour du rasage (5 étapes sur 6 mois, 2 AS volontaires K. et E.) : posture naïve par le « comment », conflit de critères (couper, ne pas blesser, autonomie, preuve visible par les poils vs poussière, regard des familles), analyse de 4 vignettes (le rasoir comme médiateur tiers de la détestation ; disqualification de l'électrique ; « Ah là là, t'as tutoyé ! » ; « Le petit revers de la lèvre qui remonte » passant de « j'essaierai d'y penser » à « tu le sens » = double vie du style) et lucidité sur 5 écarts au modèle canonique d'Yves Clot (absence de COPIL, 3 directions en 6 mois, pas d'observation préalable du rasage).",
+      "Le geste est-il transmissible ? (Clot, 2008, pp. 136–140 ; Bruner, 1996 ; Wallon, 1970) : le geste réussi est opaque y compris à celui qui l'exécute (salut en montagne de Bruner). Apprendre un geste = le retoucher (mouvement du dehors au dedans puis du dedans au dehors) en 3 temps : 1) action sur soi / effacement devant le modèle ; 2) moyen d'action sur le monde / détachement ; 3) opposition et développement du modèle. Entre fusion-aliénation et dédoublement, le geste est une « arène sociale » sans propriétaire exclusif où l'on se distingue en distinguant les autres entre eux.",
+      "Travailler la dimension impersonnelle (Clot et al., 2024, Chap. 3, pp. 81–96) & Instruction au sosie (Oddone et al., 1981/2015 ; Clot, 2008, pp. 185–199) : co-produire des ressources psychosociales (vs inventaire des RPS), « faire descendre l'organisation sur les problèmes » en réaffirmant le principe hiérarchique (« diriger est nécessaire ») à condition de disputes professionnelles préalables → 3 niveaux : Service (4 RM/pôle + Tableau Commun des Problèmes), Pôle (IDM bimestrielle) et Établissement (CE). L'instruction au sosie (« contact social artificiel avec soi-même », cas du prof. de philo Michel Soubiran : « je cours ou je marche ? », vêtement de cours, lumière du tableau, carnet de liaison, « un monde ») sera pratiquée en PST116 avec M. Sébastien Ladreyt.",
+    ],
+    ceQuIlFautRetenir: [
+      "Clinique de l'intervention : retenir l'image du clinicien « onduleur » luttant contre l'entropie (Musseau et al., 2022), la « cuisine de l'action » (Rouat & Bobillier Chaumon, 2025) et le « délogement du clinicien » (Perrot, 2017).",
+      "Transmission du geste (Clot, 2008, pp. 137–140) : « Apprendre un geste c'est toujours le retoucher » ; « Le geste vraiment transmis, c'est-à-dire approprié, n'est plus tout à fait le même geste » ; le geste = arène sociale.",
+      "Dimension impersonnelle (Clot et al., 2024, pp. 81–96) : ne pas « faire remonter les problèmes » mais « faire descendre l'organisation sur les problèmes » via RM + TCP + IDM + CE, sans nier le principe hiérarchique.",
+      "Indications examen de M. Wuilleumier (03:06:47) : sujet transversal avec Mme Lagabrielle ; deux incontournables absolus de son bloc = les 4 dimensions du métier et le dispositif d'autoconfrontation croisée. Prochaines dates PST106 : 05/12 (Mme Lagabrielle), 12/12 ×2 & 16/01 (Mme Lutumba), 15/01, 20/01 & 23/01 (Mme Lagabrielle).",
+    ],
+    auteursCles: [
+      {
+        nom: "Jérôme Musseau, Mylène Zittoun & Yves Clot (2022 / 2024)",
+        apport: "Après-intervention, entropie, « onduleur », « extervention », catachrèse de l'enceinte-micro (2022) ; Référentes-Métier, TCP, IDM et CE dans Le prix du travail bien fait (Clot, Bonnefond, Bonnemain & Zittoun, 2024).",
+      },
+      {
+        nom: "Sabrina Rouat, Philippe Sarnin (2018) & Marc-Éric Bobillier Chaumon (2025)",
+        apport: "Fondation de la « clinique de l'intervention » : étude de cas du réel de l'intervention (« cuisine de l'action » de Lhuilier & Amado), « délogement du clinicien » (Perrot, 2017) et affects transférentiels.",
+      },
+      {
+        nom: "Yves Clot (2008), Jerome Bruner (1996) & Henri Wallon (1970)",
+        apport: "Opacité culturelle du geste (salut en montagne de Bruner), 3 temps de l'appropriation du geste, polarisation fusion/dédoublement (Wallon) et geste comme arène sociale.",
+      },
+      {
+        nom: "Ivar Oddone, Alessandra Re, Gianni Briante (1981/2015) & Lev Vygotski",
+        apport: "Instruction au sosie (usine FIAT) : contact social artificiel avec soi-même, transformation indirecte (« éventuellement une tête au-dessus d'elle-même »), langage qui réalise l'activité (cas Michel Soubiran).",
+      },
+    ],
+    conceptsCles: [
+      {
+        terme: "Extervention & Clinicien « onduleur »",
+        definitionCourte: "Accompagnement à distance « sur le départ » luttant contre l'entropie de la coopération conflictuelle en modulant la tension du dialogue hiérarchique (Musseau et al., 2022).",
+      },
+      {
+        terme: "Clinique de l'intervention & Délogement",
+        definitionCourte: "Attention réflexive au réel de l'intervention (ratés, bricolages, « cuisine de l'action ») et aux migrations de place subies par l'intervenant (Perrot, 2017 ; Rouat & Bobillier Chaumon, 2025).",
+      },
+      {
+        terme: "Geste comme arène sociale (3 temps)",
+        definitionCourte: "Appropriation du geste (1. action sur soi, 2. action sur le monde, 3. opposition/développement) où la confrontation entre pairs rend le geste transpersonnel et disponible.",
+      },
+      {
+        terme: "RM, TCP, IDM & CE (3 niveaux)",
+        definitionCourte: "Architecture instituée de la coopération conflictuelle : 4 Référentes-Métier/pôle + Tableau Commun des Problèmes (service), IDM bimestrielle (pôle), Comité d'Établissement (arbitrage).",
+      },
+      {
+        terme: "Instruction au sosie",
+        definitionCourte: "Dispositif issu d'Oddone (FIAT) créant un contact social artificiel avec soi-même : en expliquant en détail au sosie comment le remplacer, le sujet réorganise et développe son activité.",
+      },
+    ],
+    piegeExamen:
+      "Contre-sens sanctionnés : 1) Croire qu'une IDM instituée tient toute seule sans lutte contre l'entropie ; 2) Confondre transmission du geste et copie mécanique à l'identique (apprendre = retoucher) ; 3) Présenter les IDM comme un dispositif anti-hiérarchique (Clot réaffirme « diriger est nécessaire ») ; 4) Réduire l'instruction au sosie à une simple interview descriptive (le langage n'est pas une « robe de confection », il réalise et transforme indirectement l'activité).",
+  },
 
 // ══════════════════════════════════════════════════════════════════════════
   // PST108 — SYNTHÈSE GLOBALE UE & SÉANCE 1

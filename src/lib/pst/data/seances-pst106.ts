@@ -3446,6 +3446,339 @@ Repère méthodologique Cnam : sur les diaporamas de cours, tout élément plac�
       },
     ],
   },
+  {
+    id: "pst106-s9",
+    moduleKey: "pst106",
+    moduleLabel: "PST106 — Clinique de l'activité et psychologie du travail",
+    numeroSeance: 9,
+    titre: "Clinique de l'Intervention, EHPAD (Rasage), Transmissibilité du Geste, IDM & Instruction au Sosie",
+    sousTitre:
+      "3e et dernière webconférence du cycle « Concepts et méthodes » : après-intervention et clinique de l'intervention (Musseau et al. 2022 ; Rouat & Bobillier Chaumon 2025), autoconfrontation croisée en EHPAD (rasage & 5 écarts méthodologiques), transmissibilité du geste (Bruner, Wallon, Clot), Référentes-Métier / IDM (Clot et al. 2024) et instruction au sosie (Oddone, Michel Soubiran)",
+    enseignant: "M. Arnaud WUILLEUMIER (Psychologue du travail Cnam — arnaud.wuilleumier@lecnam.net)",
+    dateSeance: "Mercredi 2 décembre 2026 (18h00 – 21h08)",
+    format: "webconference",
+    dureeEnregistrement: "3 h 08 min 41 s (344 séquences SRT + diaporama officiel de 63 diapositives)",
+    resumeExecutif: [
+      "Devenir de l'intervention (Musseau, Zittoun & Clot, 2022) : face à l'épuisement des référentes-métier et au renouvellement des directions, tout dispositif (RM, IDM, ITP) réduit à son formalisme glisse vers un « dialogue factice ». Le rôle du clinicien est de lutter contre l'entropie de la coopération conflictuelle tel un « onduleur » (moduler la tension du dialogue hiérarchique), y compris en « extervention » (catachrèse de l'enceinte-micro déplaçant physiquement les référentes face à la direction).",
+      "Naissance de la Clinique de l'Intervention (Rouat & Sarnin, 2018 ; HDR S. Rouat, 2021 ; Rouat & Bobillier Chaumon, 2025) : contre l'évaluation quantitative par résultats, analyser par étude de cas le « réel de l'intervention » (« cuisine de l'action » de Lhuilier & Amado, 2012), ses allers-retours non linéaires (« Actions diverses »), le « délogement du clinicien » (Perrot, 2017) et les affects transférentiels/contre-transférentiels (angle mort des publications en santé au travail).",
+      "Autoconfrontation croisée en EHPAD autour du rasage des résidents (6 mois, 5 étapes, posture naïve par le « comment ») : conflit de critères multi-rasoirs et analyse de 4 vignettes cliniques avec les auditeurs — (1) « C'est pas moi, c'est le rasoir ! » (médiateur tiers déplaçant la violence potentielle), (2) disqualification du rasoir électrique (« poussière de poils » vs preuve visible pour les familles), (3) « Ah là là, t'as tutoyé ! » (tension impersonnel/genre/style) et (4) « Le petit revers de la lèvre qui remonte » (trajectoire de K. et E. illustrant la double vie du style), plus 5 écarts assumés au modèle canonique (absence de COPIL, 3 directions en 6 mois).",
+      "Transmissibilité du geste (Clot, 2008, pp. 136–140 ; Bruner, 1996 ; Wallon, 1970) : le geste réussi est opaque même pour son auteur (salut en montagne de Bruner). Apprendre un geste = toujours le retoucher (du dehors au dedans puis du dedans au dehors) selon 3 temps (1. action sur soi / effacement ; 2. moyen d'action sur le monde / détachement ; 3. opposition et développement du modèle). Entre fusion-aliénation et dédoublement, le geste est une « arène sociale » sans propriétaire exclusif.",
+      "Travailler la dimension impersonnelle (Clot, Bonnefond, Bonnemain & Zittoun, 2024, Chap. 3, pp. 81–96) : co-produire des ressources psychosociales (vs inventaire des RPS), « faire descendre l'organisation sur les problèmes » en réaffirmant le principe hiérarchique (« diriger est nécessaire ») à condition de disputes professionnelles préalables → 3 niveaux : Service (4 RM/pôle + Tableau Commun des Problèmes), Pôle (IDM bimestrielle) et Établissement (CE garant et arbitre).",
+      "Instruction au sosie (Oddone, Re & Briante, 1981/2015 ; Clot, 2008, pp. 185–199) : contact social artificiel avec soi-même visant une transformation indirecte (« éventuellement une tête au-dessus d'elle-même », Vygotski) car le langage n'est pas une « robe de confection » mais réalise l'activité. Cas Michel Soubiran (« je cours ou je marche ? », vêtement de cours, lumière du tableau, carnet de liaison, « un monde »). Indications examen : 4 dimensions du métier et autoconfrontation croisée incontournables ; suite de l'IS en PST116 avec M. Sébastien Ladreyt.",
+    ],
+    consignesOralesProf: [
+      {
+        titre: "Indications examen PST106 & vérification de la convocation",
+        typeTravail: "recherche",
+        consigneExacte:
+          "Sujet transversal élaboré en lien avec Mme Christine Lagabrielle couvrant l'ensemble de l'UE. M. Wuilleumier indique qu'il sera difficile de passer à côté des 4 dimensions du métier et du dispositif d'autoconfrontation croisée. Vérifier sur la convocation officielle (et auprès de Mme Lagabrielle) si des documents ou fiches sont autorisés.",
+        echeance: "Épreuve sur table PST106 — 11 février 2027 (rattrapage 13 avril 2027)",
+        modaliteRendu: "Examen écrit sur table",
+        recommandationsProf:
+          "Pour toute question sur les 3 séances de M. Wuilleumier, utiliser le forum privé de l'ENF ou écrire directement à arnaud.wuilleumier@lecnam.net.",
+      },
+      {
+        titre: "Lectures recommandées & poursuite de l'instruction au sosie en PST116",
+        typeTravail: "lecture",
+        consigneExacte:
+          "Lire le chapitre 3 de Clot et al. (2024, Le prix du travail bien fait, « Personnes âgées dépendantes : soigner le travail », pp. 81–96), la vignette EHPAD « Ne me parlez pas de timing » (sur l'ENF) et l'instruction au sosie intégrale de Michel Soubiran dans Clot (2008, Travail et pouvoir d'agir, pp. 186–198).",
+        echeance: "Pour les révisions d'examen et la préparation de l'UE PST116",
+        modaliteRendu: "Travail personnel d'approfondissement",
+        recommandationsProf:
+          "L'instruction au sosie sera mise en pratique de façon approfondie en PST116 avec M. Sébastien Ladreyt (règle du tutoiement, choix de séquence, posture naïve sur les détails).",
+      },
+      {
+        titre: "Calendrier des 7 prochaines séances PST106 (Slide 4 officielle)",
+        typeTravail: "exercice_ad",
+        consigneExacte:
+          "05/12/2026 14h00 (3h, Salle 2 Sadi Carnot, Mme Lagabrielle) · 12/12/2026 09h00 & 14h00 (2×3h, Salle 5 Michel Valton, Mme Lutumba) · 15/01/2027 18h00 (2h, AD ENF, Mme Lagabrielle) · 16/01/2027 14h00 (3h, Salle 5, Mme Lutumba) · 20/01/2027 18h00 (2h, Webconf BBB, Mme Lagabrielle) · 23/01/2027 09h00 (3h, Salle 5, Mme Lagabrielle).",
+        echeance: "Du 5 décembre 2026 au 23 janvier 2027",
+        modaliteRendu: "Présentiel / ENF / BigBlueButton selon calendrier",
+        recommandationsProf:
+          "Bien vérifier son sous-groupe pour les séances présentielles de Mmes Lagabrielle et Lutumba.",
+      },
+    ],
+    syntheseSections: [
+      {
+        numero: "1",
+        titre: "Le Devenir de l'Intervention & Vers une « Clinique de l'Intervention »",
+        points: [
+          {
+            titre: "Entropie, clinicien « onduleur », « extervention » & catachrèse du micro (Musseau et al., 2022)",
+            contenu:
+              "À partir du retour sur un EHPAD où les référentes-métier s'épuisent et où l'équipe de direction a changé, Musseau, Zittoun & Clot (2022, Les Politiques Sociales, pp. 53–63) montrent qu'un dispositif (RM, IDM, ITP) ne tient jamais sur son seul formalisme : coupé du réel de première ligne, il dégénère en « dialogue factice » (p. 61). La force motrice de la coopération conflictuelle subit une entropie permanente. Le clinicien agit comme un « onduleur » modulant la tension du dialogue hiérarchique (ni court-circuit, ni consensus mou). En « extervention » (p. 57), les intervenants « sur le départ » suivent à distance (« Faites comme si on n'était pas là, même si on est là »). Par catachrèse (p. 58), l'enceinte-micro portative devient un instrument d'organisation du dialogue qui amène physiquement les référentes à quitter le bout de table pour s'asseoir face à la directrice et à la cadre.",
+            auteurs: ["Jérôme Musseau, Mylène Zittoun & Yves Clot (2022)"],
+            conceptsCles: ["Entropie de la coopération conflictuelle", "Clinicien « onduleur »", "Extervention", "Catachrèse de l'enceinte-micro"],
+          },
+          {
+            titre: "Clinique de l'intervention, « cuisine de l'action » & délogement du clinicien (Rouat & Bobillier Chaumon, 2025)",
+            contenu:
+              "Initiée par Rouat & Sarnin (2018, Le Travail Humain) puis formalisée dans l'HDR de S. Rouat (2021) et Rouat & Bobillier Chaumon (2025, Psychologie française), la clinique de l'intervention se démarque des évaluations quantitatives par résultats pour étudier qualitativement le processus et le réel de l'intervention : allers-retours non linéaires (Définition → Diagnostic → Préconisation → Décision → « Actions diverses »), ratés, empêchements et bricolages (« cuisine de l'action » de Lhuilier & Amado, 2012). Via l'étude de cas (18 mois d'instruction au sosie en 12 séances auprès de psychologues SST, centrée sur le « comment »), elle révèle le « délogement du clinicien » (Perrot, 2017, p. 250) : déplacé malgré lui en écoutant, médiateur, allié, compagnon d'armes puis intrus menaçant. Cet inconfort transférentiel/contre-transférentiel doit être travaillé collectivement (binôme, supervision) car « aucun travail sur le travail ne peut advenir sans capacité à être affecté en cours d'action » (p. 17) — encore un angle mort des publications (p. 16).",
+            auteurs: ["Sabrina Rouat & Philippe Sarnin (2018)", "Sabrina Rouat & Marc-Éric Bobillier Chaumon (2025)", "Émilie Perrot (2017)", "Dominique Lhuilier & Gilles Amado (2012)"],
+            conceptsCles: ["Réel de l'intervention", "Cuisine de l'action", "Délogement du clinicien", "Transfert / contre-transfert", "Angle mort"],
+          },
+        ],
+      },
+      {
+        numero: "2",
+        titre: "Autoconfrontation Croisée en EHPAD : Cas du Rasage & Écarts Méthodologiques",
+        points: [
+          {
+            titre: "Protocole réel en 5 étapes (6 mois), posture naïve & conflits de critères du rasage",
+            contenu:
+              "Déployée sur 6 mois : (1) observations AS jour/nuit + staffs/ateliers + entretiens direction/psy/animatrice ; (2) entretiens individuels et en binôme (AS, ASH, IDE) repérant les furets dialogiques (renvoi de balle équipe/contre-équipe en roulement 2j/2j sur le rasage, capiluve, pédiluve, draps) ; (3) validation du film par les AS (refus des ASH), choix du rasage et volontariat de K. et E. ; (4) 2 films de 3–5 min au smartphone (J0), ACS sur PC par micro-séquences de 10–15 s (J+7), ACC (J+10) + préparation ajoutée ; (5) restitution vidéo-projetée au collectif AS (J+15/+21), avec droit absolu de dire « stop » à tout moment. Par posture naïve (« comment » sur la mousse, le sens de lame, la main sur le nez), apparaissent des conflits de critères aigus (couper efficacement, ne pas blesser, douleur du manuel vs électrique, autonomie, preuve visible du travail, lien relationnel, regard implicite des familles).",
+            auteurs: ["Arnaud Wuilleumier (terrain EHPAD)", "Pascale Molinier"],
+            conceptsCles: ["Furet dialogique", "Posture naïve", "Conflit de critères", "Regard implicite des familles"],
+          },
+          {
+            titre: "4 vignettes analysées en direct & trajectoire développementale de K. (« le revers de la lèvre »)",
+            contenu:
+              "V1 (« Vous m'appuyez trop fort / C'est pas moi, c'est le rasoir ! ») : au-delà de l'humour/care (P. Molinier) ou de la déresponsabilisation, l'AS nomme un médiateur tiers (le rasoir) pour déplacer hors de sa personne la détestation et la violence potentielle en EHPAD. V2 (AS K.) : le rasoir électrique (« le truc ») est disqualifié du statut de rasoir car la « poussière de poils » ne prouve pas le soin comme les poils coupés. V3 (« Ah là là, t'as tutoyé ! ») : l'image révèle le dialogue tendu entre prescription du vouvoiement (impersonnel), genre débattu et style ajusté. V4 (« Le petit revers de la lèvre qui remonte ») : traumatisée par une ancienne coupure, K. s'arrêtait avant la lèvre sans rien sentir ; E. tente d'expliciter son repère tactile incorporé (« je ne sais pas comment expliquer »). K. touche sa lèvre, puis évolue dans l'ACC (« j'essaierai de penser au revers » → « je vais voir si je le sens ») et affirme 3 semaines plus tard devant l'équipe : « tu le sens quand tu arrives au bord » — illustration saisissante de la double vie du style (recréation de soi + enrichissement du genre). V5 (« Ne me parlez pas de timing ») montre les AS réorganisant activement les listes prescrites.",
+            auteurs: ["Arnaud Wuilleumier", "Yves Clot", "Pascale Molinier"],
+            conceptsCles: ["Médiateur tiers de la violence", "Disqualification de l'outil", "Double vie du style", "Incorporation sensorielle"],
+          },
+          {
+            titre: "Lucidité clinique : les 5 écarts au modèle canonique d'Yves Clot",
+            contenu:
+              "M. Wuilleumier insiste sur les limites concrètes de ce terrain (qui n'est pas un modèle parfait) : 1) pas d'observation préalable spécifique du rasage avant filmage ; 2) appui sur une équipe de jour déjà existante plutôt que constitution d'un collectif volontaire ad hoc ; 3) ajout d'une étape de préparation à la restitution et persistance difficilement évitable de questions en « pourquoi » ; 4) absence de Comité de Pilotage (COPIL), limitant fortement l'appropriation organisationnelle ; 5) paradoxe institutionnel majeur : appelés pour le turnover des AS/ASH, les intervenants ont fait face à 3 directions en 6 mois (2 directrices, 1 directeur, désengagement initial puis suivi individuel tardif sans restitution au COPIL ni à l'ensemble des équipes de jour).",
+            auteurs: ["Arnaud Wuilleumier", "Yves Clot"],
+            conceptsCles: ["Écarts méthodologiques", "Absence de COPIL", "Turnover de direction"],
+          },
+        ],
+      },
+      {
+        numero: "3",
+        titre: "Le Geste est-il Transmissible ? (Clot, 2008 ; Bruner ; Wallon)",
+        points: [
+          {
+            titre: "Opacité du geste abouti, retouche & 3 temps de l'appropriation",
+            contenu:
+              "Empruntant à Jerome Bruner (1996 ; Clot, 2008, p. 136) l'anecdote du salut sur un sentier de montagne (que son amie interdit près du village sans savoir l'expliquer : « je suis en sûreté chez moi, en danger quand je m'éloigne »), Clot montre que le geste réussi et incorporé est opaque y compris pour son propre auteur. L'imitation mécanique produit des usages déplacés : « Apprendre un geste c'est toujours le retoucher » (p. 137), dans un retournement qui va du dehors au dedans puis du dedans au dehors (p. 138). Clot (pp. 138–139) distingue 3 temps : (1) action du sujet sur lui-même (effacement devant le modèle) ; (2) moyen d'action sur le monde (détachement de la personne imitée) ; (3) opposition à la personne et distinction d'avec le modèle (Wallon, 1970, p. 157), source de développement si l'imité l'autorise (sinon mise en souffrance).",
+            auteurs: ["Yves Clot (2008)", "Jerome Bruner (1996)", "Henri Wallon (1970)"],
+            conceptsCles: ["Opacité du geste incorporé", "Retouche du geste", "3 temps de l'appropriation", "Retournement dehors/dedans"],
+          },
+          {
+            titre: "Polarisation de Wallon & le geste comme « arène sociale »",
+            contenu:
+              "Avec Wallon (1970, p. 144 ; Clot, p. 139), l'imitation oscille entre fusion/aliénation dans le modèle et participation/dédoublement : « Le geste vraiment transmis, c'est-à-dire approprié, n'est plus tout à fait le même geste. » Traversé par plusieurs manières personnelles en conflit, le geste est une « arène sociale » (p. 140) : par la confrontation, il se détache de chacun, devient sans propriétaire exclusif (transpersonnel) et donc disponible. « C'est en apprenant à distinguer les autres entre eux que je parviens à me distinguer d'eux en utilisant les moyens de la comparaison pour mon propre développement. »",
+            auteurs: ["Yves Clot (2008)", "Henri Wallon (1970)"],
+            conceptsCles: ["Fusion vs dédoublement", "Geste comme arène sociale", "Sans propriétaire exclusif", "Comparaison développementale"],
+          },
+        ],
+      },
+      {
+        numero: "4",
+        titre: "Travailler la Dimension Impersonnelle : Référentes-Métier, IDM & CE (Clot et al., 2024)",
+        points: [
+          {
+            titre: "Ressources psychosociales, « descente sur les problèmes » & principe hiérarchique",
+            contenu:
+              "Dans Le prix du travail bien fait (Clot, Bonnefond, Bonnemain & Zittoun, 2024, Chap. 3, pp. 81–96, terrain EHPAD de 500 lits en 2 pôles), l'intervention ne dresse pas un inventaire des RPS mais co-produit des ressources psychosociales, y compris impersonnelles. Elle vise moins à « faire remonter les problèmes » vers le sommet qu'à « faire descendre l'organisation sur les problèmes » (p. 81), en réaffirmant le principe hiérarchique (« Car diriger est nécessaire », pp. 83–84) pour un authentique travail d'organisation. Condition préalable : les professionnelles doivent d'abord s'exposer aux disputes professionnelles entre elles (p. 84) ; en partageant l'agenda organisationnel, la direction fait d'elles des « forces de rappel » et leur renvoie en retour des objections instruites (p. 96).",
+            auteurs: ["Yves Clot, Jean-Yves Bonnefond, Antoine Bonnemain & Mylène Zittoun (2024)"],
+            conceptsCles: ["Ressources psychosociales vs RPS", "Descendre l'organisation sur les problèmes", "Principe hiérarchique", "Forces de rappel"],
+          },
+          {
+            titre: "Architecture instituée à 3 niveaux : RM + TCP, IDM & CE",
+            contenu:
+              "Niveau 1 — Service (p. 88) : 4 Référentes-Métier (RM) par pôle élues par leurs pairs (mandat 6 mois renouvelable), incarnant une autorité professionnelle légitimée, qui recueillent et instruisent collectivement les problèmes via le Tableau Commun des Problèmes (TCP) avant discussion avec le cadre de proximité. Niveau 2 — Pôle (p. 89) : 2 Instances de Dialogue sur le Métier (IDM, 1 par pôle, tous les 2 mois) réunissant directrice de pôle, DRH, cadre de santé, syndicats, 2 représentants fonctions supports, 2 RM (sur 4) et intervenants sur des objets concrets (plannings, effectifs, matériel, locaux, consistance/température des repas, soin vs lieu de vie, tenue, remplacements d'été). Niveau 3 — Établissement (pp. 94–95) : Comité d'Établissement (CE, réuni 3 fois : direction, encadrement, syndicats, intervenants + 1 RM/pôle) pour arbitrage transversal et garantie du dispositif.",
+            auteurs: ["Yves Clot et al. (2024)"],
+            conceptsCles: ["Référentes-Métier (RM)", "Tableau Commun des Problèmes (TCP)", "Instance de Dialogue sur le Métier (IDM)", "Comité d'Établissement (CE)"],
+          },
+        ],
+      },
+      {
+        numero: "5",
+        titre: "L'Instruction au Sosie : Dispositif, Théorie & Cas Michel Soubiran",
+        points: [
+          {
+            titre: "Origine FIAT (Oddone), « contact social artificiel » & langage qui réalise l'activité",
+            contenu:
+              "Créée dans les années 1970 par Ivar Oddone, Alessandra Re et Gianni Briante (1981 ; rééd. 2015 préfacée par Y. Clot) auprès des ouvriers de FIAT, l'instruction au sosie est un « contact social artificiel avec soi-même » autorisant une « réentrée » dans l'action — une expérience vécue de l'expérience vécue (Clot, 2008, pp. 185, 198–199). Elle vise une transformation indirecte d'où l'activité sortira « éventuellement une tête au-dessus d'elle-même » (Vygotski, p. 186) : le psychologue maîtrise le cadre, jamais le résultat. Surtout, le langage n'est pas une « robe de confection » habillant une activité déjà faite : adressé au sosie, il réorganise et réalise (au sens fort) les activités.",
+            auteurs: ["Ivar Oddone, Alessandra Re & Gianni Briante (1981 / 2015)", "Yves Clot (2008)", "Lev Vygotski"],
+            conceptsCles: ["Contact social artificiel avec soi-même", "Expérience vécue de l'expérience vécue", "Éventuellement une tête au-dessus", "Langage ≠ robe de confection"],
+          },
+          {
+            titre: "Cas princeps du professeur de philosophie Michel Soubiran (Clot, 2008, pp. 186–198)",
+            contenu:
+              "Consigne au tutoiement (« tu supposes que je suis ton sosie et que demain je te remplace sans que personne ne le découvre ») sur une séquence choisie (cours d'histoire en Terminale au lycée Marcel-Pagnol, élargi dès les couloirs/photocopieuse). Trois moments décisifs : (1) « Si j'ai 5 min de retard, je cours ou je marche ? » → « Jamais courir ! » Monter lentement pour passer de la logique syndicale au cours : non pas « faire le vide » mais « se préparer à » (« je ne sais pas… c'est ce que je suis en train de me dire : se remettre dans le vêtement de cours » = pensée en mouvement) ; (2) posture naïve sur des micro-détails (cartable = identifiant professionnel, clés sur table, lumière du tableau seulement : laisser les élèves allumer révèle leur disponibilité) ; (3) explicitation des intentions invisibles (jeter un simple œil au carnet de liaison = confiance, demander des nouvelles = intérêt). Épilogue : vertige des possibles (« l'homme est plein à chaque minute »), limite de la transmission (« c'est important que ce soit moi ») et découverte de la densité subjective : entre 8h30 et 10h30, « il y a un monde ».",
+            auteurs: ["Yves Clot (2008)", "Michel Soubiran", "Lev Vygotski"],
+            conceptsCles: ["Règle du tutoiement", "Se préparer à / Vêtement de cours", "Posture naïve sur les détails", "« Il y a un monde »"],
+          },
+        ],
+      },
+    ],
+    tableauxComparatifs: [
+      {
+        titre: "Tableau 1 — Les 3 Temps de l'Appropriation du Geste (Clot, 2008, pp. 138–140 ; Wallon)",
+        colonnes: ["Statut du sujet & du modèle", "Mouvement psychologique", "Illustration EHPAD (Rasage K. & E.)"],
+        lignes: [
+          {
+            axe: "Temps 1 : Action sur soi-même",
+            valeurs: [
+              "Le sujet se fait l'instrument du modèle et semble s'effacer devant lui.",
+              "Du dehors vers le dedans : copie littérale pour éprouver le geste en soi.",
+              "K. voit la vidéo de E., touche le rebord de sa propre lèvre et projette d'essayer.",
+            ],
+          },
+          {
+            axe: "Temps 2 : Moyen d'action sur le monde",
+            valeurs: [
+              "Le geste se détache de la personne imitée et devient le geste de l'imitateur.",
+              "Retournement du dedans vers le dehors : usage propre en situation réelle.",
+              "K. teste le repère tactile en rasant les résidents et dépasse sa peur de couper.",
+            ],
+          },
+          {
+            axe: "Temps 3 : Opposition & développement",
+            valeurs: [
+              "En voulant égaler le modèle, le sujet s'y oppose et s'en distingue (Wallon, p. 157).",
+              "Développement possible du geste si l'imité l'autorise (arène sociale transpersonnelle).",
+              "K. expose et reformule la technique devant le collectif : enrichissement mutuel du genre.",
+            ],
+          },
+        ],
+      },
+      {
+        titre: "Tableau 2 — Dispositif Institutionnel à 3 Niveaux pour Travailler la Dimension Impersonnelle (Clot et al., 2024)",
+        colonnes: ["Acteurs & Mandat", "Outils, Contenus & Rythme", "Fonction clinique"],
+        lignes: [
+          {
+            axe: "1. Le Service (p. 88)",
+            valeurs: [
+              "4 Référentes-Métier (RM) par pôle élues par leurs pairs (6 mois renouvelable) + cadre de proximité.",
+              "Recueil et instruction collective des problèmes ; Tableau Commun des Problèmes (TCP).",
+              "Autorité professionnelle légitimée par les pairs ; traitement de proximité et priorisation.",
+            ],
+          },
+          {
+            axe: "2. Le Pôle (p. 89)",
+            valeurs: [
+              "Instance de Dialogue sur le Métier (IDM, 1/pôle) : directrice, DRH, cadre, syndicats, fonctions supports, 2 RM, intervenants.",
+              "Tous les 2 mois : plannings, effectifs, matériel, locaux, repas, soin/lieu de vie, tenue, congés d'été.",
+              "Instituer le conflit de critères et co-construire des solutions inédites (descendre l'organisation).",
+            ],
+          },
+          {
+            axe: "3. L'Établissement (pp. 94–95)",
+            valeurs: [
+              "Comité d'Établissement (CE) : direction, encadrement, syndicats, intervenants + 1 RM par pôle.",
+              "Réuni 3 fois sur la période : problèmes transversaux dépassant le pôle.",
+              "Arbitrage, décision organisationnelle et garantie de pérennité (vigilance contre l'entropie).",
+            ],
+          },
+        ],
+      },
+    ],
+    rectificationsExamen: [
+      {
+        titre: "Pérennité des IDM & entropie de la coopération conflictuelle",
+        erreurCourante: "Croire qu'une fois les IDM et référentes-métier créées, le dispositif fonctionne durablement de lui-même.",
+        rectificationAttendue:
+          "Musseau, Zittoun & Clot (2022) montrent l'entropie permanente de la coopération conflictuelle : réduit à son formalisme, un dispositif dérive en dialogue factice sans étayage clinique (« onduleur » / « extervention »).",
+        contexte: "Clinique de l'intervention & après-intervention (Musseau, Zittoun & Clot, 2022, p. 61)",
+      },
+      {
+        titre: "Transmissibilité du geste ≠ copie conforme",
+        erreurCourante: "Définir la transmission d'un geste professionnel comme sa reproduction fidèle à l'identique.",
+        rectificationAttendue:
+          "Clot (2008, pp. 137–139) : « Apprendre un geste c'est toujours le retoucher ». Entre fusion-aliénation et dédoublement (Wallon), un geste vraiment approprié n'est plus tout à fait le même geste.",
+        contexte: "Transmissibilité du geste, 3 temps & arène sociale (Clot, 2008 ; Bruner ; Wallon)",
+      },
+      {
+        titre: "Principe hiérarchique & travail de la dimension impersonnelle",
+        erreurCourante: "Présenter le dispositif RM / IDM comme un contre-pouvoir remettant en cause le rôle de la direction.",
+        rectificationAttendue:
+          "Clot et al. (2024, pp. 83–84) réaffirment explicitement le principe hiérarchique (« Car diriger est nécessaire ») : faire descendre l'organisation sur les problèmes développe aussi la capacité d'agir de la direction.",
+        contexte: "Le prix du travail bien fait, Chap. 3 (Clot, Bonnefond, Bonnemain & Zittoun, 2024)",
+      },
+      {
+        titre: "Statut du langage dans l'instruction au sosie",
+        erreurCourante: "Réduire l'instruction au sosie à un entretien d'explicitation descriptif sans effet sur le travail.",
+        rectificationAttendue:
+          "Inspiré de Vygotski (Clot, 2008, p. 186), le langage n'est pas une « robe de confection » : adressé au sosie, il réorganise et transforme indirectement l'activité (qui en sort « éventuellement une tête au-dessus d'elle-même »).",
+        contexte: "Instruction au sosie (Oddone et al. ; Clot, 2008, pp. 185–199 ; cas Michel Soubiran)",
+      },
+    ],
+    transcriptionIntegraleVerbatim: `[1. Entropie, Clinicien « Onduleur » & Clinique de l'Intervention]
+[00:11:49] M. ARNAUD WUILLEUMIER : « Cette force motrice de la coopération conflictuelle menace toujours de se dissiper. C'est bien le rôle des cliniciens de lutter contre l'entropie, tel un "onduleur" qui module l'intensité du dialogue entre niveaux hiérarchiques pour le rendre supportable — sans aller jusqu'au court-circuit. »
+[00:16:36] M. ARNAUD WUILLEUMIER : « Dans l'extervention ("Faites comme si on n'était pas là, même si on est là"), l'enceinte-micro portative opère une catachrèse : d'artefact technique, elle devient un instrument qui organise le dialogue et déplace physiquement les référentes du bout de table jusqu'en face de la directrice. »
+[00:41:15] M. ARNAUD WUILLEUMIER : « L'intervenant peut ne pas être maître de son emplacement : déplacé vers une place d'écoutant, de médiateur, d'allié, de compagnon d'armes, puis relégué au premier faux pas en intrus menaçant. Ce "délogement du clinicien" (Perrot, 2017) est un inconfort transférentiel/contre-transférentiel à traiter collectivement. »
+
+[2. Autoconfrontation Croisée en EHPAD : Le Rasage & le Revers de la Lèvre]
+[01:01:45] M. ARNAUD WUILLEUMIER : « Il est absolument fondamental qu'à toute étape de l'autoconfrontation, la professionnelle ait toute latitude pour dire stop ou mettre sur pause : se voir en vidéo est une exposition forte à soi-même. »
+[01:16:30] M. ARNAUD WUILLEUMIER : « Quand l'aide-soignante répond "C'est pas moi, c'est le rasoir", elle nomme un médiateur tiers entre le résident et elle : au lieu d'être l'objet direct de sa détestation — et potentiellement de violence — elle déplace la tension sur l'outil, ouvrant un dialogue. »
+[01:51:33] M. ARNAUD WUILLEUMIER : « Regardez la trajectoire de K. sur le revers de la lèvre : dans l'autoconfrontation croisée elle dit d'abord "j'essaierai de penser au revers", puis "je vais voir si je le sens" ; trois semaines plus tard devant l'équipe elle affirme : "tu le sens quand tu arrives au bord parce que la lèvre remonte". C'est la double vie du style : renouer avec son corps et nourrir le genre. »
+[02:00:04] M. ARNAUD WUILLEUMIER : « L'absence de comité de pilotage est clairement une limite. Paradoxe de l'intervention : appelés pour le turnover des aides-soignantes, nous avons eu trois directions en six mois ! »
+
+[3. Transmissibilité du Geste & Dimension Impersonnelle (IDM)]
+[02:19:59] M. ARNAUD WUILLEUMIER : « Le geste réussi, lisse, machinal est opaque non seulement pour l'observateur, mais aussi pour celle qui l'exécute — comme E. disant "je ne sais pas comment expliquer" ou l'amie de Bruner sur le sentier de montagne. Apprendre un geste, c'est toujours le retoucher ; le geste vraiment approprié n'est plus tout à fait le même geste. »
+[02:36:04] M. ARNAUD WUILLEUMIER : « Pour faire descendre l'organisation sur les problèmes plutôt que faire remonter des plaintes, Yves Clot réaffirme le principe hiérarchique : "Car diriger est nécessaire." Mais côté terrain, cela suppose d'abord de s'exposer aux disputes professionnelles entre pairs. »
+
+[4. Instruction au Sosie, « Un Monde » & Indications Examen]
+[02:50:06] M. ARNAUD WUILLEUMIER : « J'ai souligné le mot "éventuellement" dans "une tête au-dessus d'elle-même" : le psychologue a la main sur la construction du dispositif, jamais sur les résultats qui en découleront. Et grâce au langage adressé au sosie, le sujet réalise au sens fort ses activités. »
+[03:04:48] M. ARNAUD WUILLEUMIER : « À la fin, Yves Clot demande au professeur de philosophie : "Entre 8h30 et 10h30, il y a un monde ?" — "Un monde, oui, ça doit être ça, un monde." C'est à l'exploration de ce monde-là, dans toute sa richesse, que nous invite la clinique de l'activité. »
+[03:06:47] M. ARNAUD WUILLEUMIER (EXAMEN) : « Il me semble qu'il y a des éléments dans ce que je vous ai présenté à côté desquels il est difficile de passer : les quatre dimensions du métier, par exemple, ne serait-ce que ça, ou l'autoconfrontation croisée avec le dispositif. »`,
+    bibliographieCitee: [
+      {
+        titre: "Synthèse Académique Bento — PST106 Cours 9 (M. Arnaud Wuilleumier)",
+        auteur: "M. Arnaud Wuilleumier",
+        annee: "2 décembre 2026",
+        remarque:
+          "Document PDF Bento en 5 pages croisant l'audio intégral (3h08) et les 63 diapositives officielles : clinique de l'intervention, autoconfrontation EHPAD (rasage & 5 écarts), transmissibilité du geste, RM/IDM/CE, instruction au sosie et indications examen.",
+        url: "/docs/PST106_Cours_9_Synthese_Wuilleumier.pdf",
+      },
+      {
+        titre: "Transcription Intégrale Nettoyée & Horodatée — PST106 Cours 9 (M. Arnaud Wuilleumier)",
+        auteur: "M. Arnaud Wuilleumier & Auditeurs Cnam",
+        annee: "2 décembre 2026",
+        remarque:
+          "Retranscription intégrale épurée des 344 séquences SRT (3h08m41s, 27 pages) structurée en 6 chapitres chronologiques.",
+        url: "/docs/PST106_Cours_9_Transcription_Complete_Nettoyee.pdf",
+      },
+      {
+        titre: "Au-delà de l'intervention : comment pérenniser le pouvoir d'agir ?",
+        auteur: "Jérôme Musseau, Mylène Zittoun & Yves Clot",
+        annee: "2022 (Les Politiques Sociales, 1-2(1), pp. 53–63)",
+        remarque:
+          "Entropie de la coopération conflictuelle, clinicien « onduleur », « extervention » et catachrèse de l'enceinte-micro en EHPAD.",
+      },
+      {
+        titre: "L'intervention en santé au travail : l'intérêt de l'étude de cas d'intervention",
+        auteur: "Sabrina Rouat & Philippe Sarnin",
+        annee: "2018 (Le Travail Humain, 81(4), pp. 331–363)",
+        remarque:
+          "Approche qualitative centrée sur le processus, modèle en 4 étapes vers « Actions diverses » et réel de l'intervention.",
+      },
+      {
+        titre: "Que dire et faire des épreuves de l'intervention ? La clinique de l'intervention comme ressource pour agir en santé au travail",
+        auteur: "Sabrina Rouat & Marc-Éric Bobillier Chaumon",
+        annee: "2025 (Psychologie française, 70, pp. 1–19 ; d'après HDR S. Rouat, 2021)",
+        remarque:
+          "Définition de la clinique de l'intervention, « cuisine de l'action » (Lhuilier & Amado), étude de cas par instruction au sosie (18 mois, SST) et « délogement du clinicien » (Perrot, 2017).",
+      },
+      {
+        titre: "Le prix du travail bien fait. La coopération conflictuelle dans les organisations",
+        auteur: "Yves Clot, Jean-Yves Bonnefond, Antoine Bonnemain & Mylène Zittoun",
+        annee: "2024 (La Découverte, Chap. 3, pp. 81–96)",
+        remarque:
+          "« Personnes âgées dépendantes : soigner le travail » — Référentes-Métier (RM), Tableau Commun des Problèmes (TCP), IDM et Comité d'Établissement (CE).",
+      },
+      {
+        titre: "Travail et pouvoir d'agir",
+        auteur: "Yves Clot",
+        annee: "2008 (PUF, pp. 136–140 & 185–199)",
+        remarque:
+          "Transmissibilité du geste (Bruner, Wallon, 3 temps, arène sociale) et instruction au sosie (cas du professeur de philosophie Michel Soubiran).",
+      },
+      {
+        titre: "Redécouvrir l'expérience du travail : Précédé de De Mayo à Oddone, l'instruction au sosie",
+        auteur: "Ivar Oddone, Alessandra Re & Gianni Briante",
+        annee: "1981 / rééd. 2015 avec préface d'Y. Clot (Éditions sociales)",
+        remarque:
+          "Origine historique du dispositif d'instruction au sosie dans les usines FIAT (années 1970).",
+      },
+    ],
+  },
 
 // ══════════════════════════════════════════════════════════════════════════
 ];

@@ -407,6 +407,46 @@ export const PST106_OFFICIAL_RESOURCES: Pst106OfficialResource[] = [
     tags: ["Wuilleumier", "Cours 8", "Transcription", "Pouvoir d'agir", "La Poste", "EHPAD", "BigBlueButton"],
   },
   {
+    id: "res-wuilleumier-cours9-synthese-academique",
+    category: "cours_lagabrielle",
+    categoryLabel: "Synthèse Académique Bento (5 pages)",
+    authorFilter: "Yves Clot",
+    title: "Cours 9 : Clinique de l'Intervention, EHPAD (Rasage), Transmissibilité du Geste, IDM & Instruction au Sosie — Synthèse Académique (02/12/2026)",
+    authors: "M. Arnaud Wuilleumier / Cnam",
+    year: "2 décembre 2026",
+    sourceOrPublisher: "Webconférence BigBlueButton (Cnam Nouvelle-Aquitaine · 3h08 + 63 slides officielles)",
+    localFile: "Desktop/PST_Revisions_Organisees/01_PST106_Clinique_de_l_Activite/Cours_09_02dec2026_Wuilleumier_Intervention_Geste_IDM_Sosie/01_Synthese_Wuilleumier_C9.pdf",
+    url: "/docs/PST106_Cours_9_Synthese_Wuilleumier.pdf",
+    seanceNumber: "Séance 9",
+    description:
+      "Synthèse académique Bento (5 pages, PDF) du Cours 9 de PST106 (3e et dernière webconférence de M. Arnaud Wuilleumier le mercredi 2 décembre 2026, 3h08, croisée avec le diaporama officiel de 63 diapositives). Couvre l'après-intervention et la clinique de l'intervention (Musseau, Zittoun & Clot 2022 : entropie, onduleur, extervention, catachrèse du micro ; Rouat & Sarnin 2018 / Rouat & Bobillier Chaumon 2025 : cuisine de l'action, délogement du clinicien de Perrot 2017, affects), l'autoconfrontation croisée en EHPAD sur le rasage (5 étapes, 4 vignettes cliniques dont « Le petit revers de la lèvre », 5 écarts méthodologiques), la transmissibilité du geste (Bruner, Wallon, 3 temps, arène sociale), le travail de la dimension impersonnelle (Référentes-Métier, TCP, IDM, CE — Clot et al. 2024) et l'instruction au sosie (Oddone, Vygotski, cas Michel Soubiran).",
+    keyTakeaway:
+      "Clôture du cycle Wuilleumier avec ses 2 incontournables d'examen (4 dimensions du métier & autoconfrontation croisée), l'architecture RM/TCP/IDM/CE et la préparation de l'instruction au sosie (PST116).",
+    apa7Citation:
+      "Wuilleumier, A. (2026). PST106 : Clinique de l'activité — Séance 9 : Clinique de l'intervention, autoconfrontation en EHPAD, transmissibilité du geste, IDM et instruction au sosie (Synthèse académique). Cnam.",
+    tags: ["Wuilleumier", "Cours 9", "Clinique de l'intervention", "Extervention", "EHPAD", "Transmissibilité du geste", "IDM", "Référentes-métier", "Instruction au sosie", "Rouat"],
+  },
+  {
+    id: "res-wuilleumier-cours9-transcription-complete",
+    category: "cours_lagabrielle",
+    categoryLabel: "Transcription Intégrale Nettoyée (27 pages)",
+    authorFilter: "Yves Clot",
+    title: "Cours 9 : Retranscription Intégrale Nettoyée & Horodatée (02/12/2026)",
+    authors: "M. Arnaud Wuilleumier & Auditeurs Cnam",
+    year: "2 décembre 2026",
+    sourceOrPublisher: "Enregistrement audio-to-text BigBlueButton / Cnam (344 séquences)",
+    localFile: "Desktop/PST_Revisions_Organisees/01_PST106_Clinique_de_l_Activite/Cours_09_02dec2026_Wuilleumier_Intervention_Geste_IDM_Sosie/02_Transcription_Complete_Nettoyee_C9.pdf",
+    url: "/docs/PST106_Cours_9_Transcription_Complete_Nettoyee.pdf",
+    seanceNumber: "Séance 9",
+    description:
+      "Retranscription intégrale et nettoyée des 344 séquences SRT (3h08m41s utiles, 27 pages) structurée en 6 chapitres chronologiques incluant l'ensemble des échanges en direct (Céline, Cécile, Mansour, Charlotte, Fabienne, David) et toute l'analyse orale confidentielle de l'autoconfrontation sur le rasage en EHPAD (non incluse dans le diaporama public).",
+    keyTakeaway:
+      "Conserve intégralement les 1h13 d'analyse des vignettes EHPAD (K., E., médiateur rasoir, tutoiement, revers de la lèvre et 5 écarts méthodologiques) ainsi que les indications examen finales.",
+    apa7Citation:
+      "Wuilleumier, A. (2026). PST106 : Retranscription complète nettoyée du Cours 9 (2 décembre 2026). Cnam.",
+    tags: ["Wuilleumier", "Cours 9", "Transcription", "EHPAD", "Clinique de l'intervention", "IDM", "Instruction au sosie", "BigBlueButton"],
+  },
+  {
     id: "res-wisner-developpement-ergonomie",
     category: "ergonomie_wisner",
     categoryLabel: "Texte Fondateur d'Ergonomie",
