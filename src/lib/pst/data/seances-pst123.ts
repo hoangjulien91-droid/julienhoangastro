@@ -2953,4 +2953,312 @@ export const SEANCES_PST123: SeanceCoursItem[] = [
       },
     ],
   },
+  // ══════════════════════════════════════════════════════════════════════════
+  // PST123 — SÉANCE 10 : LE PSYCHOLOGUE, LE TRAVAIL ET L'EMPLOI (M. VALLS)
+  // ══════════════════════════════════════════════════════════════════════════
+  {
+    id: "pst123-s10",
+    moduleKey: "pst123",
+    moduleLabel: "PST123",
+    numeroSeance: 10,
+    titre: "Séance 10 — Le Psychologue, le Travail et l'Emploi : Castel, Biais de Recrutement, Eymard-Duvernay, Contexte & Systémique",
+    sousTitre:
+      "1re séance du cycle psychosocial de M. Francis Valls (Avant / Pendant / Après l'embauche) : méthode d'examen en 3 temps, Robert Castel, norme d'internalité, Didier Demazière, 4 cadrans d'Eymard-Duvernay, enquête EHPAD GRH/ASH, Milgram, Kitty Genovese et approche systémique",
+    enseignant: "M. Francis VALLS (Psychosociologue, intervenant IRTS Talence & Cnam Nouvelle-Aquitaine)",
+    dateSeance: "Samedi 5 décembre 2026 (09h00 – 12h00)",
+    format: "presentiel",
+    dureeEnregistrement: "2 h 32 min 34 s (Regroupement présentiel — Salle 5 Michel Valton · 270 § utiles)",
+    resumeExecutif: [
+      "Cadrage du cycle PST123 (Avant / Pendant / Après l'embauche) & méthode d'examen Valls en 3 temps : toute épreuve porte sur une situation vécue/observée en présentiel ou forum à analyser en (1) resituant l'auteur (~1/3), (2) décryptant la situation par ses concepts et (3) ouvrant sur un autre auteur + intérêts/limites professionnels. Suite du cycle : Beauvois & Joule (engagement) puis Crozier & Friedberg (analyse stratégique).",
+      "Socio-histoire du salariat — Robert Castel (Les Métamorphoses de la question sociale, 1995) : traversée des 3 époques (Pré-industrielle : vagabonds, tri vrais/faux pauvres [écho MNA], Grand Renfermement, corporatisme ; Industrielle : paupérisme de masse, lutte des classes, logique assurantielle / CDI ; Post-industrielle : chocs pétroliers, lutte des places, logique assistancielle / État stratège, réseau comme compétence) et 4 concepts fondateurs : précariat, désaffiliation (processus réversible ≠ exclusion ; voisin cadre de 55 ans → inexistence sociale / Honneth / Ralph Ellison), individualisme négatif et critique de l'« inemployable » (employabilité toujours transitive).",
+      "Biais d'évaluation (un biais = norme sociale répétée, ex. biais de confirmation) : test en salle sur un poste de manutentionnaire-magasinier (10 voix pour B interne vs 7 pour A externe) révélant la norme d'internalité (Nicole Dubois / Beauvois). L'internalité ne garantit rien sur le poste (« l'employeur embauche, les collègues intègrent ») ; le vrai indicateur de santé d'une entreprise est sa capacité à anticiper l'arrivée d'un nouveau (témoignage émouvant de la stagiaire IRTS de 19 ans devant son tiroir étiqueté).",
+      "Didier Demazière (Le Chômage en crise, 1992) & Erreur fondamentale d'attribution (Lee Ross) : entre 1982 et 1990, face à la raréfaction des offres, les grilles ANPE basculent de critères positifs d'appariement vers des manques centrés sur la personne (grille finalement refusée par les agents car trop inductrice). L'oubli du contexte transforme l'intermédiaire en « psychologue sans titre » ; alerte sur les questionnaires inducteurs créant des injonctions paradoxales (« Je vous écoute » les yeux sur sa grille, écho à Claire Bretécher).",
+      "« Évaluer l'évaluateur » (François Eymard-Duvernay, CEE) & Enquête EHPAD (M. Valls) : matrice à 4 cadrans non étanches (Institution [CAPES], Marché [patron « bras droit » vs contre-exemple déontologique d'une auditrice en cabinet], Réseau [garant], Face-à-face [rugby]) montrant que le candidat retenu dépend du cadre de l'évaluateur. En 3 EHPAD, la comparaison entre la vision lisse/prescrite des GRH et le vécu morcelé de 25 ASH (serpillière vs chute) suscite 3 réactions opposées (réflexivité / défense méthodologique / déni → rupture de collaboration).",
+      "Primat des variables contextuelles & Approche systémique : démontré par Stanley Milgram (soumission à l'autorité : 63 % à 450 V vs 37 % résistants / La Boétie ; chute à ~30 % dès qu'on varie le contexte ; reprise TV par J.-L. Beauvois) et Kitty Genovese / Latané & Darley (effet spectateur / dilution de responsabilité ; 38 témoins ; scripts d'urgence). Synthèse finale à porosité permanente : approche centrée sur le sujet (Freud, chronologique, symptôme, neutralité) vs systémique (Kurt Lewin, échiquier de Bateson, ici et maintenant, stigmate, interventionnisme, double bind & injonction paradoxale « Soyez spontané ! » de Watzlawick). Conclusion : « Il n'y a pas d'engagement sans choix. »",
+    ],
+    modalitesExamen: {
+      session1Date: "10 février 2027 (Session 1 Cnam — PST123)",
+      session2Date: "Avril 2027 (Rattrapage)",
+      duree: "2 heures / 3 heures selon sujet (cf. cadrage UE)",
+      format: "Analyse d'une situation vécue/observée en présentiel et/ou en forum à l'aune d'un auteur du cycle (Castel, Biais/Eymard-Duvernay, Beauvois/Joule ou Crozier/Friedberg)",
+      optionsAuChoix: [
+        "Temps 1 (~1/3 de la copie) : Resituer l'auteur (contexte historique, spécificités, méthodologie).",
+        "Temps 2 (cœur de la copie) : Faire des liens rigoureux entre les concepts/démarche de l'auteur et la situation décrite.",
+        "Temps 3 (ouverture professionnelle) : Mobiliser un autre éclairage théorique + analyser les intérêts et limites pour la pratique professionnelle.",
+      ],
+      recommandationsNotation:
+        "M. Francis Valls valorise la capacité à décentrer le regard des explications personnologiques vers les variables contextuelles, normatives et systémiques, tout en montrant comment « boucler la boucle » sur son utilité métier.",
+    },
+    consignesOralesProf: [
+      {
+        titre: "Supports de cours & Exercice expérimental sur le forum PST123",
+        typeTravail: "exercice_ad",
+        consigneExacte:
+          "Consulter les documents envoyés par M. Valls sur le forum (tableau Robert Castel, matrice François Eymard-Duvernay, références sur Kitty Genovese / Nicole Dubois) et réaliser l'exercice expérimental proposé sur les mécanismes de prise de décision et la norme d'internalité en situation de problème / recrutement.",
+        echeance: "Activités Distantes des 17 décembre 2026 et 7 janvier 2027",
+        modaliteRendu: "Participation et échanges argumentés sur le forum PST123",
+        recommandationsProf:
+          "L'épreuve d'examen pouvant directement porter sur une situation travaillée en forum, il est essentiel de s'approprier cet exercice et de continuer à débattre de façon critique (« continuez à nous contredire »).",
+      },
+      {
+        titre: "Préparation de la 2e séance présentielle de M. Valls (Pendant & Après l'embauche)",
+        typeTravail: "lecture",
+        consigneExacte:
+          "Préparer les deux volets suivants du cycle : 1) Les Théories de l'engagement (Jean-Léon Beauvois & Robert-Vincent Joule) appliquées aux situations de travail ; 2) L'Analyse stratégique des organisations (Michel Crozier & Erhard Friedberg) sur les jeux de pouvoir et les places en post-embauche.",
+        echeance: "Pour le samedi 16 janvier 2027 (09h00–12h00, Salle 5)",
+        modaliteRendu: "Lecture préparatoire libre",
+        recommandationsProf:
+          "Garder en tête le fil conducteur de clôture : pas d'engagement sans liberté de choix, et toujours interroger les zones d'incertitude et les marges d'action dans l'organisation.",
+      },
+    ],
+    syntheseSections: [
+      {
+        numero: "1",
+        titre: "Cadrage Socio-Historique : Robert Castel, Les Métamorphoses de la question sociale (1995)",
+        points: [
+          {
+            titre: "Concordance des temps & 3 grandes époques du travail et des politiques sociales",
+            contenu:
+              "À travers la dialectique des métamorphoses (« le pareil et le différent ») et la « concordance des temps » (France Culture), Robert Castel éclaire le présent par le passé : toujours le centre s'inquiète de sa périphérie lorsqu'elle devient menaçante. (1) Société pré-industrielle : hantise des vagabonds (Sans toit ni loi d'Agnès Varda / Sandrine Bonnaire ; Victor Hugo), tri entre « vrais » et « faux » pauvres (écho actuel au contrôle de l'âge des Mineurs Non Accompagnés [MNA]), Grand Renfermement (léproseries vidées, Foucault), travail indigne au jour la journée (dockers des quais de Bordeaux) et corporatisme fermé (Le Parfum de Patrick Süskind). (2) Société industrielle & salariale : paupérisme de masse (« classes laborieuses, classes dangereuses »), accidents sans assurance (L'Assommoir de Zola), libération du travail, classe ouvrière soudée par la lutte des classes, puis conquête de la logique assurantielle / État-providence (statut protecteur, norme du CDI temps plein : 8 flux sur 10). (3) Société post-industrielle (chocs pétroliers 1973–74) : bascule de la lutte des classes à la lutte des places (l'adversaire devient le collègue), bascule assurantiel → assistanciel (RMI voté à 100 % → RSA à contreparties sans offres ; État stratège par publics ciblés), inversion des flux URSSAF/DARES (8/10 en CDD/précaire), ubérisation et montée du partenariat/réseau devenu une compétence vitale (contraste 1973–76 vs 2007 à l'IRTS).",
+            auteurs: ["Robert Castel (1995)", "Michel Foucault", "Émile Zola", "Agnès Varda", "Patrick Süskind"],
+            conceptsCles: ["Métamorphoses / Concordance des temps", "Lutte des classes → Lutte des places", "Logique assurantielle vs assistancielle", "État stratège & Réseau"],
+          },
+          {
+            titre: "Les 4 concepts fondateurs : Précariat, Désaffiliation, Individualisme négatif & Critique de l'« inemployable »",
+            contenu:
+              "1) Précariat : activités atypiques, aléatoires et faiblement protectrices durablement installées à côté du CDI (ex. 80 % des jeunes diplômés IRTS choisissant l'intérim pour le salaire/liberté ; agence intérim finançant une formation en langue des signes — vraie langue, jamais « langage »). 2) Désaffiliation ≠ Exclusion : « exclu » fige un état mécanique (in/out) alors que la désaffiliation désigne un processus réversible de double décrochage (précarité du travail + fragilité des supports de proximité). Illustration clinique : le voisin cadre supérieur de 55 ans licencié pour âge qui simule pendant 3 mois son départ au bureau dans un parking → divorce, isolement, dépression → inexistence sociale (écho à l'invisibilité sociale d'Axel Honneth et à L'Homme invisible de Ralph Ellison). 3) Individualisme négatif (ou par défaut) : dans une société enjoignant de se réaliser soi-même, l'absence de supports inflige une double peine économique ET normative. 4) Critique de l'« inemployable » : terme qui endogénise un fait de marché ; l'employabilité n'est jamais intransitive (personnelle) mais transitive (relative à un contexte). Principe métier : « agir sur le contexte pour agir indirectement sur le sujet ».",
+            auteurs: ["Robert Castel (1995)", "Axel Honneth", "Ralph Ellison"],
+            conceptsCles: ["Précariat", "Désaffiliation ≠ Exclusion", "Individualisme négatif", "Transitivité de l'employabilité / Endogénisation"],
+          },
+        ],
+      },
+      {
+        numero: "2",
+        titre: "Biais dans l'Évaluation d'Autrui : Norme d'Internalité & Erreur Fondamentale d'Attribution",
+        points: [
+          {
+            titre: "Test en salle (Candidat A vs B) : Norme d'internalité & véritable indicateur de santé d'une organisation",
+            contenu:
+              "Un biais n'est pas une simple erreur individuelle : répété systématiquement dans des contextes différents, il révèle une norme sociale partagée (comme le biais de confirmation dans les débats Covid). Lors de la mise en situation de recrutement d'un manutentionnaire-magasinier (2 candidats à cursus/expérience équivalents), le groupe choisit majoritairement B (10 voix) plutôt que A (7 voix) : B tient un discours interne (« c'est ma responsabilité ») conforme à la norme d'internalité (Nicole Dubois / Jean-Léon Beauvois), norme de désirabilité sociale qui ne garantit rien sur l'adaptation réelle au poste. Plus encore, un discours ultra-interne peut gêner l'intégration ouvrière : « C'est l'employeur qui embauche, mais ce sont les collègues qui intègrent. » Le vrai indicateur de santé d'une entreprise est sa capacité à anticiper la venue d'un nouveau (et ritualiser les départs) — illustré par la stagiaire IRTS de 19 ans émue aux larmes parce qu'un mail avait annoncé son arrivée et qu'un tiroir portait déjà son prénom.",
+            auteurs: ["Nicole Dubois (1994)", "Jean-Léon Beauvois"],
+            conceptsCles: ["Biais = Norme sociale", "Biais de confirmation", "Norme d'internalité", "Indicateur de santé organisationnelle"],
+          },
+          {
+            titre: "Didier Demazière (Le Chômage en crise, 1992), Erreur fondamentale d'attribution & Questionnaires inducteurs",
+            contenu:
+              "Dans Le Chômage en crise (crise des représentations lorsque le chômage touche tout le monde), Didier Demazière analyse l'évolution des grilles d'évaluation ANPE (1982 → 1987 → 1990) : d'abord centrées sur des critères positifs d'appariement poste/candidat (« bonne formation », « bonne expérience » : 25 % → 17 % → 0 %), elles basculent en 1990 vers des formulations purement négatives centrées sur la personne (« manque d'autonomie », « problèmes personnels »), grille que les agents finiront par rejeter car trop inductrice. C'est l'erreur fondamentale d'attribution (Lee Ross) : sous l'impuissance du marché et la brièveté des entretiens, l'agent efface le contexte et glisse vers un « psychologue sans titre ». M. Valls illustre aussi le piège des questionnaires inducteurs par son souvenir de sortie de Master 2 : dire « Je vous écoute » tout en remplissant une grille codée sans regarder la personne produit une injonction paradoxale qui fait fuir les usagers (écho à la BD de Claire Bretécher : « Nathalie, va jouer ! … Reviens ! … Arrête de me coller ! »).",
+            auteurs: ["Didier Demazière (1992)", "Lee Ross", "Claire Bretécher"],
+            conceptsCles: ["Erreur fondamentale d'attribution", "Effacement du contexte", "Questionnaires inducteurs", "Injonction paradoxale"],
+          },
+        ],
+      },
+      {
+        numero: "3",
+        titre: "« Évaluer l'Évaluateur » (Eymard-Duvernay) & Enquête de Terrain EHPAD (GRH vs ASH)",
+        points: [
+          {
+            titre: "Les 4 cadrans de recrutement de François Eymard-Duvernay (non étanches) & débat déontologique",
+            contenu:
+              "Dans Les Intermédiaires du marché du travail / Façons de recruter (CEE), François Eymard-Duvernay montre que les critères retenus dépendent de la place et du cadre de référence de l'intermédiaire, selon 2 axes (Individualisé ↔ Collectif × Planifié/à distance ↔ Négocié/proximité) : (1) Institution (collectif + planifié) : concours, diplômes (ex. CAPES d'histoire-géo ne vérifiant pas la capacité d'interface pédagogique, contrairement aux 3 ans d'École Normale de 1965) ; (2) Marché (individualisé + planifié) : logique adéquationniste et commande client (risque du patron familial de 70 ans excluant femmes et +50 ans dans le huis clos, nuancé par le témoignage d'une auditrice en cabinet exerçant déontologiquement : clause anti-discrimination, analyse du management/turnover et préconisations d'intégration → vraies marges de manœuvre) ; (3) Réseau (collectif + négocié) : recommandation locale, garant (stage PJJ, références), fort pouvoir discrétionnaire ; (4) Face-à-face (individualisé + négocié) : rencontre située, feeling (match de rugby contre l'Argentine), piège du discours formaté qui sonne faux. Les 4 cadrans ne sont jamais étanches.",
+            auteurs: ["François Eymard-Duvernay & Emmanuelle Marchal (CEE)"],
+            conceptsCles: ["Évaluer l'évaluateur", "4 cadrans (Institution / Marché / Réseau / Face-à-face)", "Logique adéquationniste", "Marges déontologiques"],
+          },
+          {
+            titre: "Enquête en 3 EHPAD : vision « lisse » des GRH vs travail réel « haché » de 25 ASH",
+            contenu:
+              "Confronté à un fort turnover malgré une forte envie de travailler comme ASH, M. Valls compare les histogrammes de tâches décrits par 3 GRH (vision lisse, harmonieuse et prescrite depuis le bureau : « je ne comprends pas qu'elles se plaignent ») et par 25 ASH (vécu haché et stressant : interrompre la serpillière pour raccompagner un résident sur le carrelage mouillé afin d'éviter une fracture du col du fémur — travail réel qui sauve l'image de l'EHPAD mais vaut des reproches sur le retard). La restitution provoque 3 postures opposées chez les 3 GRH : (1) ouverture réflexive (« 3 mois enfermée dans mon bureau, je vais aller voir ») ; (2) défense méthodologique (« intéressant, mais méthodologie discutable ») ; (3) déni/défiance (« ne les écoutez pas, elles racontent n'importe quoi ») conduisant l'association à rompre la collaboration pour ne pas « envoyer les candidats au casse-pipe ».",
+            auteurs: ["M. Francis Valls (enquête associative de terrain)"],
+            conceptsCles: ["Travail prescrit lisse vs Travail réel morcelé", "3 postures managériales face au réel", "Éthique du placement"],
+          },
+        ],
+      },
+      {
+        numero: "4",
+        titre: "Primat des Variables Situationnelles (Milgram, Genovese) & Approche Systémique",
+        points: [
+          {
+            titre: "Soumission à l'autorité (Milgram / Beauvois) & Effet spectateur (Kitty Genovese / Latané & Darley)",
+            contenu:
+              "Deux expérimentations phares prouvent que les variables situationnelles expliquent davantage les conduites que les variables personnologiques : 1) Stanley Milgram (1961–1963, éclairant le procès Eichmann : « j'ai peut-être mal géré les wagons », simple maillon d'une chaîne segmentée qui déresponsabilise) — contre 1–2 % prédits par les psychiatres, 63 % administrent jusqu'à 450 V sous l'injonction de l'autorité scientifique en blouse blanche (37 % résistent tôt, écho à Étienne de La Boétie). Varier le contexte (voir la victime, lieu banalisé, contradiction entre 2 scientifiques) fait chuter la soumission à ~30 % voire 0 %. Les figures d'autorité évoluent historiquement : Science (1950–60) → Télévision (reprise par Jean-Léon Beauvois, Le Jeu de la Mort, 2010) → enjeux actuels (La Vague, scission d'un CODIR municipal). 2) Effet spectateur (Kitty Genovese, 1964) : contre la condamnation morale jugeante de la presse (film 38 témoins de Lucas Belvaux / Yvan Attal), Latané & Darley (et Nicole Dubois) montrent la dilution de responsabilité par l'effet du nombre (« Un témoin qui se tait c'est un salaud ; 38, ça devient tout le monde »). Ouverture sur les scripts d'urgence (« Conversations fatales ») glissant d'une logique de service vers une logique de dispute.",
+            auteurs: ["Stanley Milgram (1974)", "Jean-Léon Beauvois (2010)", "Étienne de La Boétie", "Bibb Latané & John Darley", "Nicole Dubois"],
+            conceptsCles: ["Soumission à l'autorité (63 % → 30 %)", "Segmentation & déresponsabilisation", "Effet spectateur / Dilution de responsabilité", "Scripts d'urgence"],
+          },
+          {
+            titre: "Tableau final à porosité permanente : Approche Sujet vs Approche Systémique (Lewin, Bateson, Watzlawick)",
+            contenu:
+              "M. Valls clôture par deux grilles complémentaires dont on traverse constamment la frontière : l'approche centrée sur le sujet (Freud : histoire singulière, logique chronologique visant « qu'est-ce que vous faites de ce qu'on a fait de vous ? », lecture par symptôme, neutralité bienveillante, transfert) et l'approche interactionniste/systémique : Kurt Lewin (un groupe n'est pas la somme des parties mais le système de relations entre elles), Gregory Bateson (ici et maintenant, métaphore de l'échiquier où tout est observable sans retracer tous les coups — le psychosociologue est un opticien ; équilibre familial précaire couple → parents → retour de « Tanguy » ; double bind de la mère en salle d'attente demandant un bisou tout en reculant), stigmate organisationnel, posture interventionniste, et Paul Watzlawick (injonction paradoxale : « Soyez spontané ! », Comment réussir à échouer). Conclusion-pont vers Beauvois & Joule : « Il n'y a pas d'engagement sans choix. »",
+            auteurs: ["Sigmund Freud", "Kurt Lewin", "Gregory Bateson", "Paul Watzlawick"],
+            conceptsCles: ["Système ≠ somme des parties (Lewin)", "Métaphore de l'échiquier (Bateson)", "Symptôme vs Stigmate", "Double bind & Injonction paradoxale", "Pas d'engagement sans choix"],
+          },
+        ],
+      },
+    ],
+    tableauxComparatifs: [
+      {
+        titre: "Tableau 1 — Les 3 Époques de la Question Sociale selon Robert Castel (Synthèse M. Valls)",
+        colonnes: ["Menace périphérique", "Politiques sociales & Travail", "Acteurs & Références"],
+        lignes: [
+          {
+            axe: "1. Pré-industrielle (Moyen-Âge → XVIIIe s.)",
+            valeurs: [
+              "Vagabonds & indigents inquiétant le centre.",
+              "Tri vrais/faux pauvres (écho MNA), Grand Renfermement (Foucault), travail forcé/journalier et corporatisme fermé.",
+              "Église (aumône), riches donateurs · Victor Hugo, Agnès Varda (Sans toit ni loi), P. Süskind (Le Parfum).",
+            ],
+          },
+          {
+            axe: "2. Industrielle & Salariale (XIXe s. → 1973)",
+            valeurs: [
+              "Paupérisme de masse (« classes laborieuses, classes dangereuses »).",
+              "Fin des corporations, lutte des classes, conquête de la logique assurantielle (État-providence, CDI temps plein : 8 flux/10).",
+              "Réformateurs sociaux, libéraux, syndicats · Émile Zola (L'Assommoir).",
+            ],
+          },
+          {
+            axe: "3. Post-industrielle (1974 → aujourd'hui)",
+            valeurs: [
+              "Précariat, travailleurs pauvres, « inemployables ».",
+              "Lutte des places (adversaire = collègue), logique assistancielle (RMI/RSA), État stratège, 8 flux/10 en CDD/précaire, ubérisation.",
+              "Alliance travail social + insertion, partenariat & réseau devenus compétences vitales (contraste 1973 vs 2007).",
+            ],
+          },
+        ],
+      },
+      {
+        titre: "Tableau 2 — Approche Centrée sur le Sujet vs Approche Systémique / Interactionniste (Porosité permanente)",
+        colonnes: ["Approche centrée sur le Sujet (Clinique / Freud)", "Approche Systémique & Interactionniste (Lewin · Palo Alto)"],
+        lignes: [
+          {
+            axe: "Objet & Logique temporelle",
+            valeurs: [
+              "Le sujet et son histoire familiale ; logique chronologique (le passé explique le présent).",
+              "Interdépendances du système (Lewin) ; ici et maintenant (métaphore de l'échiquier de Bateson, équilibre précaire).",
+            ],
+          },
+          {
+            axe: "Lecture du malaise & Posture",
+            valeurs: [
+              "Symptôme d'un mal-être profond ; neutralité bienveillante en retrait.",
+              "Stigmate/signe d'un dysfonctionnement organisationnel ; posture interventionniste (proposer des options).",
+            ],
+          },
+          {
+            axe: "Concepts clés",
+            valeurs: [
+              "Inconscient, pulsions, transfert / contre-transfert.",
+              "Ici et maintenant, double bind (mère/bébé), injonction paradoxale (« Soyez spontané ! », Watzlawick).",
+            ],
+          },
+        ],
+      },
+    ],
+    rectificationsExamen: [
+      {
+        titre: "Désaffiliation (processus) vs Exclusion (état) & Transitivité de l'employabilité",
+        erreurCourante:
+          "Employer « exclusion » ou « inemployable » comme des caractéristiques intrinsèques et figées de la personne sans emploi.",
+        rectificationAttendue:
+          "Avec Robert Castel (1995), parler de désaffiliation (processus réversible sur lequel agir) et rappeler que l'employabilité est toujours transitive (relative à un marché/contexte), refusant l'endogénisation.",
+        contexte: "PST123 Cours 10 — Cadrage socio-historique Robert Castel (00:14:48 → 00:55:41)",
+      },
+      {
+        titre: "Norme d'internalité ≠ garantie d'adaptation au poste",
+        erreurCourante:
+          "Penser qu'un candidat tenant un discours interne (« c'est ma faute ») sera un meilleur salarié qu'un candidat évoquant le contexte.",
+        rectificationAttendue:
+          "La norme d'internalité (Dubois / Beauvois) n'est qu'une norme de désirabilité sociale ; l'adaptation dépend avant tout du contexte d'accueil et d'intégration par les collègues (« l'employeur embauche, les collègues intègrent »).",
+        contexte: "PST123 Cours 10 — Test recrutement Candidat A vs B (01:05:39 → 01:12:37)",
+      },
+      {
+        titre: "Expliquer Milgram ou Kitty Genovese par la personnalité (Erreur fondamentale)",
+        erreurCourante:
+          "Attribuer la soumission à 450 V ou la passivité des 38 témoins à des « psychopathes », à la « lâcheté » ou au manque d'empathie individuelle.",
+        rectificationAttendue:
+          "Déjouer l'erreur fondamentale d'attribution : Milgram (63 % → ~30 % selon le contexte) et Latané & Darley (effet du nombre / dilution de responsabilité) démontrent le primat des variables situationnelles.",
+        contexte: "PST123 Cours 10 — Expérimentations psychosociales (01:58:54 → 02:21:43)",
+      },
+      {
+        titre: "Porosité des grilles (Eymard-Duvernay & Sujet vs Système)",
+        erreurCourante:
+          "Présenter les 4 cadrans de recrutement comme 4 cases étanches ou opposer de façon dogmatique approche sujet et approche systémique.",
+        rectificationAttendue:
+          "Souligner la non-étanchéité des cadrans d'Eymard-Duvernay (souvent combinés dans un même recrutement) et la circulation permanente entre regard clinique sur le sujet et regard systémique sur les interactions.",
+        contexte: "PST123 Cours 10 — Eymard-Duvernay & Synthèse finale (01:51:11 & 02:21:43)",
+      },
+    ],
+    transcriptionIntegraleVerbatim: `— TRANSCRIPTION SÉLECTIVE DES VERBATIMS D'OR & REPÈRES HORODATÉS (2h32m34s · 270 séquences utiles) —
+
+[1. Méthodologie Examen & Boussole Métier (Robert Castel)]
+[00:02:10] M. FRANCIS VALLS : « Pour l'examen, toujours une situation vue en présentiel et/ou en forum, en trois temps : resituer l'auteur (environ un tiers), faire les liens entre ses concepts et la situation, puis ouvrir sur un autre auteur et les intérêts et limites professionnelles. »
+[00:15:33] M. FRANCIS VALLS : « Castel préfère "désaffiliation" à "exclusion" : exclu, c'est binaire, in/out, comme un attribut définitif. La désaffiliation, c'est un processus — et si on le repère, on peut intervenir avant qu'il ne soit trop tard. »
+[00:54:07] M. FRANCIS VALLS : « "Inemployable", c'est un terrible néologisme qui endogénise tout sur la personne. L'employabilité n'est jamais intransitive, elle est toujours transitive, relative à un contexte. Nous ne sommes pas des psychologues des profondeurs : j'agis sur le contexte pour agir indirectement sur le sujet. »
+
+[2. Norme d'Internalité, Accueil & Erreur Fondamentale (Demazière)]
+[01:08:07] M. FRANCIS VALLS : « La préférence pour le candidat interne relève de la désirabilité sociale et ne nous garantit rien sur l'après. C'est l'employeur qui embauche, mais ce sont les collègues qui intègrent. Le vrai indicateur de santé d'une entreprise, c'est sa capacité à anticiper la venue d'un nouveau comme à ritualiser le départ des anciens. »
+[01:11:08] M. FRANCIS VALLS : « Cette stagiaire de 19 ans avait les larmes aux yeux : quand elle est arrivée, un mail l'avait annoncée à l'équipe et, au vestiaire, il y avait un tiroir avec son prénom. La question de la reconnaissance commence là. »
+[01:20:57] M. FRANCIS VALLS : « Chez Demazière, au fur et à mesure que le chômage échappe aux agents ANPE, on se rabat sur la personne : c'est l'erreur fondamentale d'attribution. On oublie le contexte et on glisse de médiateur emploi vers un psychologue sans titre ni fonction. »
+
+[3. Eymard-Duvernay & Enquête EHPAD (GRH vs ASH)]
+[01:49:21] M. FRANCIS VALLS : « Votre témoignage en cabinet prouve qu'il existe de vraies marges de manœuvre déontologiques : même en logique de marché, en interrogeant le contexte et l'intégration, on n'est pas prisonnier d'un cadre — et les quatre cadrans d'Eymard-Duvernay ne sont pas étanches. »
+[01:55:17] M. FRANCIS VALLS : « Les GRH décrivaient depuis leur bureau un travail d'ASH lisse et prescrit ; les 25 ASH vivaient un travail haché où l'on pose sa serpillière pour éviter qu'une résidente ne se casse le fémur. Face au troisième directeur qui nous a dit "ne les écoutez pas", nous avons cessé d'y envoyer des candidats au casse-pipe. »
+
+[4. Milgram, Kitty Genovese, Systémique & Choix]
+[02:05:22] M. FRANCIS VALLS : « Chez Milgram, en faisant varier le contexte, le taux de jusqu'au-boutistes chute du simple au double (63 % à 30 %). Les variables situationnelles sont plus explicatives que les variables personnologiques — et c'est là que nous avons le plus de marge de manœuvre. »
+[02:17:27] M. FRANCIS VALLS : « Un témoin qui se tait, c'est un salaud ; 38 témoins, ça devient tout le monde ! L'hypothèse de l'effet du nombre et de la dilution de responsabilité a l'immense avantage de ne pas être jugeante. »
+[02:26:33] M. FRANCIS VALLS : « Avec l'échiquier de Bateson, tout est sur place ici et maintenant : le psychosociologue est un opticien qui observe la disposition des pièces. »
+[02:31:20] M. FRANCIS VALLS : « Méfions-nous des injonctions paradoxales qui empêchent l'autre de choisir ("Soyez spontané !"). Nous devons toujours proposer le choix, parce qu'il n'y a pas d'engagement sans choix — y compris le choix d'arrêter. »`,
+    bibliographieCitee: [
+      {
+        titre: "Synthèse Académique Bento — PST123 Cours 10 (M. Francis Valls)",
+        auteur: "M. Francis Valls & Auditeurs Cnam (Plateforme PST)",
+        annee: "5 décembre 2026",
+        remarque:
+          "Document PDF Bento complet en 5 pages : méthode d'examen Valls en 3 temps, tableau socio-historique et 4 concepts de Robert Castel, norme d'internalité (test A/B), Demazière & erreur fondamentale, 4 cadrans d'Eymard-Duvernay, enquête EHPAD GRH/ASH, Milgram, Kitty Genovese et tableau Sujet vs Systémique.",
+        url: "/docs/PST123_Cours_10_Synthese_Valls.pdf",
+      },
+      {
+        titre: "Transcription Intégrale Nettoyée & Horodatée — PST123 Cours 10 (M. Francis Valls)",
+        auteur: "M. Francis Valls & Auditeurs Cnam",
+        annee: "5 décembre 2026",
+        remarque:
+          "Retranscription intégrale épurée des 270 séquences utiles (2h32m34s, 23 pages) structurée en 6 chapitres chronologiques.",
+        url: "/docs/PST123_Cours_10_Transcription_Complete_Nettoyee.pdf",
+      },
+      {
+        titre: "Les Métamorphoses de la question sociale. Une chronique du salariat",
+        auteur: "Robert Castel",
+        annee: "1995 (Fayard / Folio Essais)",
+        remarque:
+          "Ouvrage de cadrage socio-historique du cours : 3 époques du travail, précariat, désaffiliation, individualisme négatif et critique de l'« inemployable ».",
+      },
+      {
+        titre: "Le Chômage en crise ? La négociation des identités des chômeurs de longue durée",
+        auteur: "Didier Demazière",
+        annee: "1992 (Presses Universitaires de Lille)",
+        remarque:
+          "Enquête sur l'évolution des grilles d'évaluation ANPE (1982–1990) illustrant la bascule vers l'erreur fondamentale d'attribution.",
+      },
+      {
+        titre: "Façons de recruter / Les Intermédiaires du marché du travail",
+        auteur: "François Eymard-Duvernay & Emmanuelle Marchal (CEE)",
+        annee: "1997 (Métailié)",
+        remarque:
+          "Modèle « Évaluer l'évaluateur » et matrice des 4 cadrans non étanches de recrutement (Institution, Marché, Réseau, Face-à-face).",
+      },
+      {
+        titre: "Soumission à l'autorité & La Norme d'internalité",
+        auteur: "Stanley Milgram (1974) / Nicole Dubois (1994) / Jean-Léon Beauvois (2010)",
+        annee: "1974 / 1994 / 2010",
+        remarque:
+          "Références expérimentales phares prouvant le poids déterminant des variables contextuelles (soumission, effet spectateur, norme d'internalité, Le Jeu de la Mort).",
+      },
+      {
+        titre: "Faites vous-même votre malheur / Vers une écologie de l'esprit",
+        auteur: "Paul Watzlawick / Gregory Bateson / Kurt Lewin",
+        annee: "École de Palo Alto & Dynamique de groupe",
+        remarque:
+          "Fondements de l'approche systémique : système ≠ somme des parties (Lewin), métaphore de l'échiquier et double bind (Bateson), injonction paradoxale (« Soyez spontané ! », Watzlawick).",
+      },
+    ],
+  },
 ];

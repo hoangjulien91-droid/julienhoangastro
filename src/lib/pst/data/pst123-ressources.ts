@@ -963,4 +963,44 @@ export const PST123_OFFICIAL_RESOURCES: Pst123OfficialResource[] = [
       "Lucy, É. (2026). Retranscription intégrale épurée de la webconférence du 1er décembre 2026 (PST123). Cnam Nouvelle-Aquitaine.",
     tags: ["Transcription", "Horodatage", "Lucy", "Cours 9", "Marc Verret", "Dubar", "PDF"],
   },
+  {
+    id: "res-pst123-s10-synthese-pdf",
+    category: "sociologie_travail",
+    categoryLabel: "Synthèse Académique Bento (5 pages)",
+    authorFilter: "Weber / Travail",
+    title: "Synthèse Académique Bento — Séance 10 (05/12/2026) : Robert Castel, Biais de Recrutement, Eymard-Duvernay, Milgram & Systémique (M. Francis Valls)",
+    authors: "M. Francis Valls & Auditeurs Cnam (Cnam Nouvelle-Aquitaine)",
+    year: "2026",
+    sourceOrPublisher: "Regroupement présentiel PST123 (Salle 5 Michel Valton)",
+    localFile: "public/docs/PST123_Cours_10_Synthese_Valls.pdf",
+    url: "/docs/PST123_Cours_10_Synthese_Valls.pdf",
+    seanceNumber: "Séance 10",
+    description:
+      "Synthèse académique Bento complète en 5 pages de la 1re séance PST123 de M. Francis Valls (5 décembre 2026, 2h32) : méthodologie d'examen en 3 temps, plan du cycle (Avant/Pendant/Après), cadrage socio-historique de Robert Castel (3 époques, précariat, désaffiliation ≠ exclusion, individualisme négatif, critique de l'« inemployable »), norme d'internalité (test A/B en salle), Didier Demazière (ANPE 1982–1990) et erreur fondamentale d'attribution, matrice des 4 cadrans d'Eymard-Duvernay, enquête EHPAD GRH vs ASH, expérimentations Milgram et Kitty Genovese (Latané/Darley), et tableau comparatif Approche Sujet vs Systémique (Lewin, Bateson, Watzlawick).",
+    keyTakeaway:
+      "Feuille de route complète du bloc Valls en PST123 avec sa méthode d'examen en 3 temps et tous les leviers psychosociaux pour agir sur le contexte plutôt que psychologiser l'individu.",
+    apa7Citation:
+      "Valls, F. (2026). Cours 10 PST123 : Le psychologue, le travail et l'emploi — Castel, biais d'évaluation, Eymard-Duvernay, contexte et systémique (Synthèse Bento). Cnam Nouvelle-Aquitaine.",
+    tags: ["Valls", "Cours 10", "Robert Castel", "Désaffiliation", "Norme d'internalité", "Demazière", "Eymard-Duvernay", "Milgram", "Effet spectateur", "Systémique", "Synthèse PDF"],
+  },
+  {
+    id: "res-pst123-s10-transcription-pdf",
+    category: "sociologie_travail",
+    categoryLabel: "Retranscription Intégrale Épurée (23 pages)",
+    authorFilter: "Weber / Travail",
+    title: "Retranscription Intégrale Épurée — Séance 10 (5 décembre 2026, 2h32m34s)",
+    authors: "M. Francis Valls & Auditeurs Cnam",
+    year: "2026",
+    sourceOrPublisher: "Regroupement présentiel PST123 (Salle 5 Michel Valton)",
+    localFile: "public/docs/PST123_Cours_10_Transcription_Complete_Nettoyee.pdf",
+    url: "/docs/PST123_Cours_10_Transcription_Complete_Nettoyee.pdf",
+    seanceNumber: "Séance 10",
+    description:
+      "Retranscription intégrale et nettoyée des 270 séquences utiles (2h32m34s, 23 pages) structurée en 6 chapitres chronologiques incluant l'intégralité des cas cliniques oraux (voisin cadre de 55 ans, stagiaire IRTS de 19 ans, débat déontologique avec l'auditrice en cabinet de recrutement, enquête 3 EHPAD GRH/ASH, Milgram/Beauvois, Kitty Genovese et double bind).",
+    keyTakeaway:
+      "Restitue intégralement les anecdotes de terrain, les échanges en salle et les consignes méthodologiques d'examen données à l'oral par M. Francis Valls.",
+    apa7Citation:
+      "Valls, F. (2026). Retranscription intégrale épurée du Cours 10 de PST123 (5 décembre 2026). Cnam Nouvelle-Aquitaine.",
+    tags: ["Transcription", "Horodatage", "Valls", "Cours 10", "Castel", "Eymard-Duvernay", "Milgram", "PDF"],
+  },
 ];

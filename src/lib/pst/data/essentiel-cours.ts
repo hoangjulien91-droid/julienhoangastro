@@ -2112,6 +2112,74 @@ export const ESSENTIEL_COURS_DATA: EssentielCoursCard[] = [
     piegeExamen:
       "Erreurs éliminatoires en Étude de Cas PST123 (Option B) : 1) Confondre Retrait (désinvestissement alimentaire du travail) et militantisme syndical interne (qui maintient un fort investissement fusionnel/négociateur) ; 2) Oublier les institutions (diplôme, salaire, marque employeur) et le non-dit dans les actes d'attribution ; 3) Opposer continuité et rupture sans distinguer axe diachronique et axe synchronique ; 4) Prendre un témoignage public ou monté pour une vérité neutre sans analyser sa dimension stratégique en après-coup.",
   },
+  {
+    id: "pst123-s10",
+    unitId: "pst123",
+    seanceId: "pst123-s10",
+    coursNum: 10,
+    badge: "PST123 · Cours 10 (05/12/2026 · F. Valls)",
+    titre: "Le Psychologue, le Travail et l'Emploi : Castel, Biais de Recrutement, Eymard-Duvernay, Milgram & Systémique",
+    filConducteur:
+      "Nous ne sommes pas des « psychologues des profondeurs » : dans le champ du travail et de l'emploi (Avant / Pendant / Après l'embauche), le psychosociologue décentre le regard de l'individu vers le contexte, les normes sociales et le système d'interactions afin d'agir sur le contexte pour agir indirectement sur le sujet.",
+    ceQuIlFautSavoir: [
+      "Cadrage socio-historique (Robert Castel, Les Métamorphoses de la question sociale, 1995) : 3 époques (Pré-industrielle : vagabonds, tri vrais/faux pauvres [écho MNA], Grand Renfermement, corporatisme ; Industrielle : paupérisme de masse, lutte des classes, logique assurantielle / CDI temps plein ; Post-industrielle : choc pétrolier 1973–74, lutte des places, logique assistancielle / État stratège, réseau comme compétence vitale) et 4 concepts clés : précariat, désaffiliation (processus réversible ≠ exclusion binaire ; voisin cadre de 55 ans → inexistence sociale / Honneth / Ralph Ellison), individualisme négatif (double peine économique et normative) et critique de l'« inemployable » (employabilité toujours transitive).",
+      "Biais dans l'évaluation d'autrui (un biais = une norme sociale répétée, ex. biais de confirmation) : 1) Norme d'internalité (test en salle Candidat A externe vs B interne : 10 B / 7 A ; Nicole Dubois / Beauvois) — désirabilité sociale qui ne garantit rien sur le poste (« l'employeur embauche, les collègues intègrent » ; vrai indicateur de santé = anticiper l'arrivée d'un nouveau, ex. stagiaire IRTS de 19 ans émue devant son tiroir étiqueté) ; 2) Erreur fondamentale d'attribution (Didier Demazière, Le Chômage en crise, 1992 — fiches ANPE 1982–1990 passant de l'appariement aux manques personnels, risque du « psychologue sans titre » et questionnaires inducteurs / injonction paradoxale de Claire Bretécher).",
+      "« Évaluer l'évaluateur » (François Eymard-Duvernay, Les Intermédiaires du marché du travail) : matrice à 4 cadrans non étanches (Institution [CAPES vs École Normale], Marché [logique adéquationniste, patron « bras droit » vs pratique déontologique en cabinet avec enquête contexte/intégration], Réseau [recommandation, garant], Face-à-face [feeling, rugby]) + Enquête EHPAD de M. Valls : écart entre vision lisse/prescrite de 3 GRH et activité réelle morcelée de 25 ASH (serpillière vs chute) suscitant 3 postures managériales (ouverture réflexive / défense méthodologique / déni conduisant à rompre la collaboration).",
+      "Primat des variables situationnelles & Approche systémique : prouvé expérimentalement par Stanley Milgram (soumission à l'autorité : 63 % jusqu'à 450 V vs 37 % résistants / La Boétie ; chute à ~30 % dès qu'on modifie le contexte ; reprise TV par J.-L. Beauvois) et Kitty Genovese / Latané & Darley (effet spectateur / dilution de responsabilité ; 38 témoins ; scripts grippés en centres d'urgence). Synthèse finale à frontière poreuse : approche centrée sur le sujet (Freud, chronologique, symptôme, neutralité) vs approche systémique (Kurt Lewin, échiquier de Gregory Bateson, ici et maintenant, stigmate, posture interventionniste, double bind et injonction paradoxale « Soyez spontané ! » de Paul Watzlawick).",
+    ],
+    ceQuIlFautRetenir: [
+      "Méthode d'examen obligatoire de M. Francis Valls (PST108 & PST123) : situation vue en présentiel/forum à décrypter en 3 temps : 1) Resituer l'auteur (~1/3 : histoire, spécificités, méthode) ; 2) Relier concepts/démarche à la situation (cœur) ; 3) Mise en perspective (autre auteur + intérêts et limites professionnels).",
+      "Formules d'or de M. Valls : « C'est l'employeur qui embauche, mais ce sont les collègues qui intègrent » ; « Un témoin qui se tait c'est un salaud ; 38, ça devient tout le monde » ; « Il n'y a pas d'engagement sans choix » (transition vers Beauvois & Joule).",
+      "Boussole contre l'endogénisation : toujours préférer « désaffiliation » (processus) à « exclusion » (état), rappeler la transitivité de l'employabilité, et montrer comment norme d'internalité et erreur fondamentale d'attribution effacent toutes deux le contexte.",
+      "Suite du cycle Valls PST123 : exercice expérimental sur la norme d'internalité sur le forum (AD 17/12 & 07/01), puis cours présentiel du 16/01/2027 sur les Théories de l'engagement (Beauvois & Joule) et l'Analyse stratégique des organisations (Crozier & Friedberg).",
+    ],
+    auteursCles: [
+      {
+        nom: "Robert Castel (1995)",
+        apport: "Les Métamorphoses de la question sociale : 3 époques du salariat, précariat, désaffiliation (≠ exclusion), individualisme négatif et critique de l'« inemployable ».",
+      },
+      {
+        nom: "Didier Demazière (1992) & Nicole Dubois (1994)",
+        apport: "Évolution des grilles ANPE 1982–1990 (Le Chômage en crise) illustrant l'erreur fondamentale d'attribution ; théorisation de la norme d'internalité et de l'effet spectateur.",
+      },
+      {
+        nom: "François Eymard-Duvernay & Emmanuelle Marchal (CEE)",
+        apport: "Les Intermédiaires du marché du travail / Façons de recruter : « évaluer l'évaluateur » selon 4 cadrans non étanches (Institution, Marché, Réseau, Face-à-face).",
+      },
+      {
+        nom: "Stanley Milgram, Bibb Latané / John Darley & Jean-Léon Beauvois",
+        apport: "Preuves expérimentales du primat des variables contextuelles : soumission à l'autorité (63 % → 30 %), effet spectateur (Kitty Genovese), reprise TV (Le Jeu de la Mort) et théories de l'engagement.",
+      },
+      {
+        nom: "Kurt Lewin, Gregory Bateson & Paul Watzlawick",
+        apport: "Approche systémique/interactionniste : groupe ≠ somme des parties (Lewin), métaphore de l'échiquier et double bind (Bateson), injonction paradoxale (« Soyez spontané ! », Watzlawick).",
+      },
+    ],
+    conceptsCles: [
+      {
+        terme: "Désaffiliation & Individualisme négatif (Castel)",
+        definitionCourte: "Processus progressif de décrochage (emploi + supports relationnels) conduisant à l'inexistence sociale, doublé d'une peine normative (« individualisme par défaut »).",
+      },
+      {
+        terme: "Norme d'internalité (Dubois / Beauvois)",
+        definitionCourte: "Norme de désirabilité sociale valorisant les explications centrées sur la personne (« c'est ma faute ») sans aucune garantie sur l'adaptation réelle au poste.",
+      },
+      {
+        terme: "Erreur fondamentale d'attribution (Ross / Demazière)",
+        definitionCourte: "Biais consistant à sous-estimer voire oublier le poids du contexte (marché, organisation) pour tout imputer aux traits ou manques de l'individu.",
+      },
+      {
+        terme: "4 Cadrans de recrutement (Eymard-Duvernay)",
+        definitionCourte: "Matrice croisant Individualisé/Collectif × Planifié/Négocié : Institution, Marché, Réseau et Face-à-face (cadres non étanches orientant le choix final).",
+      },
+      {
+        terme: "Double bind & Injonction paradoxale (Bateson / Watzlawick)",
+        definitionCourte: "Double message contradictoire empêchant l'autre de choisir (ex. « Je vous écoute » les yeux sur sa grille, ou « Soyez spontané ! »), source d'inconfort psychique et de blocage.",
+      },
+    ],
+    piegeExamen:
+      "Contre-sens sanctionnés chez M. Valls : 1) Utiliser « exclusion » ou « inemployable » comme attributs intrinsèques de la personne (oublier la désaffiliation et la transitivité) ; 2) Croire qu'un candidat « interne » sera forcément plus adapté au poste ; 3) Expliquer Milgram ou Kitty Genovese par la « méchanceté » ou la « lâcheté » (tomber dans l'erreur fondamentale d'attribution) ; 4) Figer les 4 cadrans d'Eymard-Duvernay ou opposer rigidement approche sujet et approche systémique (leurs frontières sont poreuses).",
+  },
 
   // ══════════════════════════════════════════════════════════════════════════
   // PST120 — SYNTHÈSE GLOBALE UE
