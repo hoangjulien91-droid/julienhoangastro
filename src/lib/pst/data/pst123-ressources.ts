@@ -1003,4 +1003,44 @@ export const PST123_OFFICIAL_RESOURCES: Pst123OfficialResource[] = [
       "Valls, F. (2026). Retranscription intégrale épurée du Cours 10 de PST123 (5 décembre 2026). Cnam Nouvelle-Aquitaine.",
     tags: ["Transcription", "Horodatage", "Valls", "Cours 10", "Castel", "Eymard-Duvernay", "Milgram", "PDF"],
   },
+  {
+    id: "res-pst123-s11-synthese-pdf",
+    category: "sociologie_travail",
+    categoryLabel: "Synthèse Académique Bento (5 pages)",
+    authorFilter: "Weber / Travail",
+    title: "Synthèse Académique Bento — Séance 11 (08/12/2026) : Orientation Professionnelle, AD Sélection (Laberon) & Évaluation de Formation (Pr. C. Lagabrielle)",
+    authors: "Pr. Christine Lagabrielle & Auditeurs Cnam (Cnam Nouvelle-Aquitaine)",
+    year: "2026",
+    sourceOrPublisher: "Webconférence BigBlueButton PST123 + 3 PDF ressources AD",
+    localFile: "public/docs/PST123_Cours_11_Synthese_Lagabrielle.pdf",
+    url: "/docs/PST123_Cours_11_Synthese_Lagabrielle.pdf",
+    seanceNumber: "Séance 11",
+    description:
+      "Synthèse académique Bento complète en 5 pages de la 1re séance PST123 de Pr. Christine Lagabrielle (8 décembre 2026, 1h33) et de ses 3 documents AD joints : missions/publics et manuels d'orientation (Olry-Louis et al., 2013 ; Cohen-Scali, 2021), histoire de Parsons (1909) et l'INOP (1928) au Life Design (Savickas/Guichard) et turning points (Hughes), approches différentielles (Vouillot & tokenisme, Anne Roe & cas « Robert », hexagone RIASEC de Holland, carte cognitive/circonscription de Gottfredson), approches développementales (Ginzberg, étude quasi-expérimentale « Dominique » de Bernadette Dumora, Donald Super & Arc-en-ciel), AD Sélection professionnelle (diaporama 9 slides Laberon, L. 1221-6 / L. 1132-1, qualités métrologiques Tab. 1.2 & étude Laberon/Lagabrielle/Vonthron 2005) et ressource Évaluation de formation (Gilibert & Gillet, 2010 : Kirkpatrick, CIRO/ROI, Kraiger, Beech & Leather, erreur fondamentale et effet internalisant).",
+    keyTakeaway:
+      "Couvre d'un seul tenant les 3 grands secteurs d'intervention du bloc Lagabrielle (Orientation, Sélection, Formation) avec tableaux RIASEC, métrologie de recrutement, modèles d'évaluation de formation et pistes d'examen PST123.",
+    apa7Citation:
+      "Lagabrielle, C. (2026). Cours 11 PST123 : Orientation professionnelle, sélection professionnelle (AD Laberon) et évaluation de formation (Synthèse Bento). Cnam Nouvelle-Aquitaine.",
+    tags: ["Lagabrielle", "Cours 11", "Orientation", "Parsons", "Anne Roe", "RIASEC", "Holland", "Gottfredson", "Ginzberg", "Dumora", "Super", "Laberon", "Sélection", "Gilibert & Gillet", "Synthèse PDF"],
+  },
+  {
+    id: "res-pst123-s11-transcription-pdf",
+    category: "sociologie_travail",
+    categoryLabel: "Retranscription Intégrale Épurée (14 pages)",
+    authorFilter: "Weber / Travail",
+    title: "Retranscription Intégrale Épurée — Séance 11 (8 décembre 2026, 1h33m51s)",
+    authors: "Pr. Christine Lagabrielle & Auditeurs Cnam",
+    year: "2026",
+    sourceOrPublisher: "Webconférence BigBlueButton PST123",
+    localFile: "public/docs/PST123_Cours_11_Transcription_Complete_Nettoyee.pdf",
+    url: "/docs/PST123_Cours_11_Transcription_Complete_Nettoyee.pdf",
+    seanceNumber: "Séance 11",
+    description:
+      "Retranscription intégrale et nettoyée des 195 séquences SRT (1h33m51s, 14 pages) structurée en 5 chapitres chronologiques incluant tous les cas cliniques et débats en salle (alerte « test de personnalité pour un maçon », cas de « Robert » chez Anne Roe, débat déterminisme/tokenisme avec Mansour/Céline/Fabienne/David, étude RIASEC en reconversion, carte de Gottfredson avec Cécile, étude Dumora « Dominique », consigne AD Inventaire des Préoccupations de Carrière et réponse sur le format de l'examen PST123).",
+    keyTakeaway:
+      "Restitue intégralement la parole pédagogique de Pr. Lagabrielle et toutes ses précisions cliniques en réponse aux questions des auditeurs.",
+    apa7Citation:
+      "Lagabrielle, C. (2026). Retranscription intégrale épurée du Cours 11 de PST123 (8 décembre 2026). Cnam Nouvelle-Aquitaine.",
+    tags: ["Transcription", "Horodatage", "Lagabrielle", "Cours 11", "Orientation", "RIASEC", "Super", "PDF"],
+  },
 ];

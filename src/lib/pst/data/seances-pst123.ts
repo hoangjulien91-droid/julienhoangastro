@@ -3261,4 +3261,383 @@ export const SEANCES_PST123: SeanceCoursItem[] = [
       },
     ],
   },
+
+  // ══════════════════════════════════════════════════════════════════════════
+  // PST123 — SÉANCE 11 : ORIENTATION PROFESSIONNELLE (PR. CHRISTINE LAGABRIELLE) & AD SÉLECTION / ÉVALUATION FORMATION
+  // ══════════════════════════════════════════════════════════════════════════
+  {
+    id: "pst123-s11",
+    moduleKey: "pst123",
+    moduleLabel: "PST123",
+    numeroSeance: 11,
+    titre: "Séance 11 — L'Orientation Professionnelle (Différentialisme & Développement), AD Sélection Professionnelle & Évaluation de Formation",
+    sousTitre: "Grands secteurs d'intervention des psychologues : Parsons, INOP, Vouillot, Anne Roe (cas Robert), RIASEC de Holland, Gottfredson, Ginzberg, Dumora, Super + supports AD Laberon (2005) & Gilibert/Gillet (2010)",
+    enseignant: "Pr. Christine LAGABRIELLE (Professeure des Universités, Psychologie du travail et des organisations, Cnam Nouvelle-Aquitaine)",
+    dateSeance: "8 décembre 2026",
+    format: "webconference",
+    dureeEnregistrement: "1 h 33 min 51 s (Webconférence BigBlueButton · 195 séquences + 3 PDF ressources AD)",
+    resumeExecutif: [
+      "Cadrage du bloc Lagabrielle (1/2) & Activités Distantes Sélection professionnelle : intervenant sur les grands secteurs d'intervention des psychologues (suite au découpage du Dr. Prisca Lutumba), Pr. Christine Lagabrielle traite l'orientation professionnelle en direct et renvoie en AD au diaporama Sélection professionnelle (inspiré de Sonia Laberon, De Boeck) et à l'étude Laberon, Lagabrielle & Vonthron (2005) afin d'alerter contre l'automatisme psychométrique (« on ne dégaine pas un test de personnalité pour recruter un maçon ! »).",
+      "Missions, lieux et repères historiques de l'orientation : pratique massive tout au long de la vie (bilan/VAE/inaptitude, reconversion/CEP, insertion/maintien, auto-orientation — en distinguant problème de métier vs conditions d'emploi/structure), appuyée sur Olry-Louis, Guillon & Loarer (2013) et Valérie Cohen-Scali (2021). Filiation : Frank Parsons (1909, Triade de l'appariement), lois 1919–1922 et INOP (1928 : Piéron, Fontègne, Laugier) dans un enjeu social/hygiéniste, double naissance 1956–1957 (Anne Roe différentialiste vs Donald Super développemental — opposés théoriquement, complémentaires en pratique) et 5 phases jusqu'au Life Design (Savickas, Guichard) et aux turning points (Everett Hughes).",
+      "Approches différentielles (4 familles de variables) : 1) Sociologiques / Genre (Françoise Vouillot : 1/2 devrait changer de métier pour la mixité ; la féminisation tire les salaires vers le bas ; vigilance anti-stéréotypes ; tokenisme) ; 2) Éducatives / Relations familiales précoces (Anne Roe, 1956 : clinicienne, Harvard, cas clinique de « Robert » demandant « n'importe quoi, pourvu que je travaille seul et que j'aie la paix » ; débat critique sur le déterminisme) ; 3) Psychologiques (John L. Holland — modèle hexagonal RIASEC couplant 6 types de personnalité et 6 environnements ; étude de Pr. Lagabrielle montrant que même en crise/chômage on choisit sa formation via ses intérêts) ; 4) Sociocognitives (Linda Gottfredson, années 1980 : 6 facteurs étagés, carte cognitive Prestige × Sexe, circonscription et compromis).",
+      "Approches développementales : modèle d'Eli Ginzberg (1950 : choix fantaisistes < 11 ans, provisoires 11–17 ans [intérêts → capacités → valeurs → transition], réalistes > 17 ans [exploration → cristallisation → spécification]), étude quasi-expérimentale marquante de Bernadette Dumora (Bordeaux : à bulletin identique ~9/20 sous le prénom mixte « Dominique », le garçon favorisé passe en 2nde générale et le garçon populaire part en lycée professionnel), et modèle de Donald Super (1957–1980 : 4 stades Exploration → Établissement → Maintien → Désengagement réactivés lors de Life Events, critique de la linéarité, maturité vocationnelle, adaptabilité de carrière et Arc-en-ciel du cours de la vie).",
+      "Synthèse des supports AD — Sélection professionnelle (Diaporama 9 slides & Laberon, Lagabrielle, Vonthron 2005) : double visée diagnostic/pronostic (Karnas, 2002), 4 piliers légaux (pertinence L. 1221-6, non-discrimination L. 1132-1, transparence, confidentialité), procédure Sonia Laberon en 5 phases (Analyse → Stratégie → Évaluation → Sélection → Concrétisation/Intégration Lacaze & Perrot 2010), hiérarchie métrologique (aptitudes/Facteur G .45–.54, mises en situation .37–.54, entretien structuré .33–.63 vs graphologie .00–.09) et constat empirique accablant sur 327 recruteurs vs 318 bilans de compétences (82,8 % de graphologie pour cadres dont 76,3 % de recruteurs formés en psychologie !).",
+      "Prolongement ressource jointe — Évaluation de formation (Gilibert & Gillet, 2010) : 80 % des entreprises se limitent aux happy sheets alors qu'Alliger & Janak (1994) prouvent une indépendance quasi totale entre satisfaction, apprentissage (r = 0,07) et transfert (r = 0,05) ; comparaison Kirkpatrick, CIRO/ROI, Kraiger et synthèse Beech & Leather (2006 : à chaud / à froid, avant/après + groupe témoin) ; et pont magistral avec M. Valls (Cours 10) sur le risque de biais dispositionnalisant (erreur fondamentale) et d'effet internalisant sans pouvoir prédictif.",
+    ],
+    modalitesExamen: {
+      session1Date: "Janvier / Février 2027 (épreuve écrite PST123 de 3 heures)",
+      session2Date: "Avril 2027",
+      duree: "3 heures (coordination en cours entre Lutumba, Lucy, Valls et Lagabrielle)",
+      format: "Format précis à confirmer par l'équipe pédagogique — piste logique évoquée en séance (01:30:53) : 3 petites questions par grande thématique",
+      optionsAuChoix: [
+        "Thématique 1 pressentie : Début du cours / outils d'investigation (Dr. Prisca Lutumba).",
+        "Thématique 2 pressentie : Identité professionnelle / petite étude de cas (M. Éric Lucy).",
+        "Thématique 3 pressentie : Grands secteurs d'intervention (orientation, sélection, formation, emploi) à visée pratique solidement fondée sur la théorie (Pr. Lagabrielle / M. Valls).",
+      ],
+      recommandationsNotation:
+        "Pr. Lagabrielle précise qu'elle va se coordonner rapidement avec ses collègues (l'année précédente comptait 3 questions). Quel que soit le sujet sur les secteurs, articuler rigoureusement cadres théoriques (auteurs, modèles, validité empirique) et vigilance clinique/déontologique de terrain.",
+    },
+    consignesOralesProf: [
+      {
+        titre: "AD pour vendredi 11 décembre — Inventaire des Préoccupations de Carrière (Dupont, Gingras & Tétreau)",
+        typeTravail: "exercice_ad",
+        consigneExacte:
+          "Passer personnellement l'Inventaire des Préoccupations de Carrière (Dupont, Gingras & Tétreau, issu du modèle développemental de Donald Super) déposé sur l'ENF/Moodle afin de repérer sa propre position dans les stades et préoccupations de carrière, et en débattre collectivement lors de la webconférence du vendredi 11 décembre (Cours 12).",
+        echeance: "Vendredi 11 décembre 2026 (Séance 12 — Pr. Lagabrielle)",
+        modaliteRendu: "Auto-passation personnelle + restitution et discussion en séance 12.",
+        recommandationsProf:
+          "Profiter de la situation concrète de formation/reconversion au Cnam pour éprouver de l'intérieur un outil issu de l'approche développementale de Super.",
+      },
+      {
+        titre: "AD Sélection professionnelle — Diaporama 9 slides (Laberon) & Article Laberon, Lagabrielle & Vonthron (2005)",
+        typeTravail: "lecture",
+        consigneExacte:
+          "Étudier le diaporama déposé sur l'ENF (« Sélection professionnelle », inspiré de l'ouvrage de référence de Sonia Laberon, De Boeck) ainsi que l'article de Laberon, Lagabrielle & Vonthron (2005, PTO, 11, 3–14) comparant les pratiques d'évaluation en recrutement et en bilan de compétences.",
+        echeance: "En autonomie (Activités Distantes — Décembre 2026)",
+        modaliteRendu: "Assimilation des 5 phases du recrutement, du cadre légal (L. 1221-6, L. 1132-1) et des validités métrologiques (Tab. 1.2).",
+        recommandationsProf:
+          "Rester précautionneux face aux outils : ne jamais généraliser aveuglément un test de personnalité ou des méthodes sans validité (graphologie) dans un moment crucial pour la personne qui cherche un emploi.",
+      },
+      {
+        titre: "Ressource complémentaire secteur Formation — Gilibert & Gillet (2010)",
+        typeTravail: "lecture",
+        consigneExacte:
+          "Lire la revue de question de Daniel Gilibert & Isabelle Gillet (2010, Pratiques Psychologiques, 16, 217–238) sur les modèles conceptuels individuels et sociaux en évaluation de formation (Kirkpatrick, CIRO/ROI, Kraiger, Beech & Leather, erreur fondamentale et effet internalisant).",
+        echeance: "En autonomie pour l'examen PST123",
+        modaliteRendu: "Fichage et mise en lien avec les biais d'évaluation vus avec M. Francis Valls (Cours 10).",
+        recommandationsProf:
+          "Relier systématiquement l'évaluation de formation aux enjeux psychosociaux (éviter la vision dispositionnalisante et intégrer les points de vue pluriels des acteurs).",
+      },
+    ],
+    syntheseSections: [
+      {
+        numero: "1",
+        titre: "Secteur de l'Orientation Professionnelle : Missions, Ouvrages Clés & Repères Historiques (1909–2026)",
+        points: [
+          {
+            titre: "Missions diversifiées, lieux d'exercice & nuance clinique majeure",
+            contenu:
+              "Alors que les recherches sur le recrutement reculent numériquement dans les congrès AIPTLF au profit de la santé au travail, l'orientation professionnelle mobilise un très grand nombre de psychologues (associations, cabinets privés, France Travail, missions locales ; plus rarement en service RH interne). Elle couvre 4 missions tout au long de la vie : (1) bilan & évaluation (BC, VAE, formation, aptitude/inaptitude), (2) reconversion & mobilité (reclassement, CEP), (3) insertion & maintien (CLD, usure, handicap, déqualification), (4) aide à l'auto-orientation. Nuance clinique clé : une demande de reconversion chez une personne en souffrance révèle souvent que ce sont les conditions d'emploi ou la structure qui posent problème, et non le métier lui-même.",
+            auteurs: ["Isabelle Olry-Louis, Vincent Guillon & Even Loarer (2013)", "Valérie Cohen-Scali (2021)", "Pr. Christine Lagabrielle"],
+            conceptsCles: ["Orientation tout au long de la vie", "CEP / Bilan / VAE", "Conditions d'emploi vs changement de métier", "Compétence à s'orienter"],
+          },
+          {
+            titre: "De Frank Parsons (1909) et l'INOP (1928) aux 5 phases jusqu'au Life Design",
+            contenu:
+              "Frank Parsons (1909) fonde le modèle de l'appariement avec la Triade de Parsons : (1) connaissance de soi, (2) connaissance du monde professionnel, (3) raisonnement éclairé. En France, les lois de 1919–1922 puis l'INOP (1928 : Piéron, Fontègne, Laugier) lient l'orientation à un enjeu social, économique et hygiéniste (rendement, sécurité, cadrage social, lutte contre la crise de l'apprentissage). Dans les années 1950 naissent parallèlement deux paradigmes — Anne Roe (1956, différentialiste) et Donald Super (1957, développemental) — opposés théoriquement mais complémentaires en pratique (réponse à Céline). Les pratiques évoluent en 5 phases : (1) diffusion d'informations → (2) expertise psychométrique/bilan → (3) counseling (Carl Rogers) → (4) ADVP (Québec) → (5) Life Design / récit de soi (Mark Savickas, Jean Guichard) face aux conjonctures négatives depuis 1990 (plans sociaux, carrières horizontales/en spirale/en étoile et turning points d'Everett Hughes).",
+            auteurs: ["Frank Parsons (1909)", "Henri Piéron, Julien Fontègne & Henri Laugier (1928)", "Carl Rogers", "Mark Savickas & Jean Guichard", "Everett Hughes"],
+            conceptsCles: ["Triade de Parsons", "INOP (1928) & hygiénisme", "ADVP", "Life Design / Récit de soi", "Turning points"],
+          },
+        ],
+      },
+      {
+        numero: "2",
+        titre: "Les Approches Différentielles de l'Orientation : 4 Familles de Variables (Vouillot, Roe, Holland, Gottfredson)",
+        points: [
+          {
+            titre: "Variables sociologiques (Françoise Vouillot) & Tokenisme",
+            contenu:
+              "Pour atteindre une mixité professionnelle parfaite, 1 personne sur 2 devrait changer de métier. Françoise Vouillot démontre que les orientations sexuées masquent de profondes inégalités sociales et salariales : dès qu'une profession se féminise, ses salaires tendent à baisser. Exigence lexicale : dire « métiers majoritairement occupés par des femmes » (et non « métiers de femmes »). Pr. Lagabrielle met aussi en garde contre le tokenisme : biais stratégique consistant à exhiber 3 femmes alibis dans une grande école masculine pour prétendre que la filière est ouverte à tous.",
+            auteurs: ["Françoise Vouillot"],
+            conceptsCles: ["Orientation sexuée", "Dévalorisation salariale", "Tokenisme", "Vigilance anti-stéréotypes"],
+          },
+          {
+            titre: "Variables éducatives — Anne Roe (1956) & Cas clinique de « Robert »",
+            contenu:
+              "Psychologue clinicienne et professeure à Harvard, Anne Roe relie choix de métier, premières satisfactions/frustrations, besoins et attitudes parentales (enfants acceptés vs évités) qui canalisent l'énergie psychique. Cas de « Robert » (20 ans) : 3 frères aînés brillants ; naissance imprévue et déception des parents qui voulaient une fille → sentiment d'être de trop et manque d'amour → quitte école et foyer à 16 ans comme manœuvre → au chômage, dit à l'officier de placement : « N'importe quoi, pourvu que je travaille seul et que j'aie la paix ! ». Débat en salle (Mansour, Céline, Fabienne, David) : risque de déterminisme et frontière très fine entre héritage sociologique/culturel et vécu subjectif intrafamilial.",
+            auteurs: ["Anne Roe (1956)"],
+            conceptsCles: ["Relations familiales précoces", "Enfants acceptés vs évités", "Cas clinique de Robert", "Déterminisme vs vécu subjectif"],
+          },
+          {
+            titre: "Variables psychologiques (Holland — RIASEC) & sociocognitives (Gottfredson)",
+            contenu:
+              "Dans une perspective adéquationniste, John L. Holland couple 6 types de personnalité (intérêts professionnels) à 6 environnements de travail (hexagone RIASEC : Réaliste, Investigateur, Artistique, Social [psychologue praticien S/I], Entreprenant, Conventionnel), mesurés par l'Inventaire des Préférences Vocationnelles. L'étude de Pr. Lagabrielle (avec une doctorante) confirme que même en situation de crise/chômage, les personnes en reconversion continuent majoritairement à choisir leur formation selon leurs intérêts RIASEC. Dans les années 1980, Linda Gottfredson articule 6 facteurs (sexe, classe sociale, niveau intellectuel + intérêts, compétences, valeurs) dans une carte cognitive des professions (Prestige × Sexe) guidant la circonscription (élimination progressive des métiers incompatibles avec l'image de soi) et le compromis.",
+            auteurs: ["John L. Holland", "Linda Gottfredson (1981)"],
+            conceptsCles: ["Modèle hexagonal RIASEC", "Congruence personne-environnement", "Carte cognitive Prestige × Sexe", "Circonscription & Compromis"],
+          },
+        ],
+      },
+      {
+        numero: "3",
+        titre: "Les Approches Développementales : Eli Ginzberg, Étude Bernadette Dumora & Donald Super",
+        points: [
+          {
+            titre: "Eli Ginzberg (1950) & Étude quasi-expérimentale de Bernadette Dumora",
+            contenu:
+              "Eli Ginzberg modélise la genèse continue du choix de métier en 3 périodes : (1) Choix fantaisistes (< 11 ans : plaisir immédiat à 4–5 ans [Jacques Martin], lien choix-conséquence à 9–10 ans, évasion grandiose à 10–11 ans) ; (2) Choix provisoires (11–17 ans : intérêts → capacités au collège → valeurs → transition à 17 ans, cible historique de l'ADVP) ; (3) Choix réalistes (> 17 ans : exploration → cristallisation → spécification). Pr. Lagabrielle illustre le poids précoce du milieu social par l'étude quasi-expérimentale de Bernadette Dumora (Université de Bordeaux) : à bulletin scolaire strictement identique (~9/20) en fin de 3e sous le prénom mixte « Dominique », le garçon de parents cadres/médecins passe en seconde générale tandis que le garçon de milieu populaire est orienté en lycée professionnel.",
+            auteurs: ["Eli Ginzberg (1950)", "Bernadette Dumora"],
+            conceptsCles: ["Choix fantaisistes / provisoires / réalistes", "Étude quasi-expérimentale « Dominique »", "Inégalités sociales d'orientation"],
+          },
+          {
+            titre: "Donald Super (1957–1980) : Stades, Critique de la linéarité, Maturité, Adaptabilité & Arc-en-ciel",
+            contenu:
+              "Donald Super structure le développement vocationnel en 4 grands stades (× 3 sous-stades) : Exploration → Établissement → Maintien → Désengagement, réactivés tout au long de la vie lors d'événements marquants (Life Events). Critique contemporaine majeure : le modèle initial est trop linéaire ; aujourd'hui, un sujet peut s'établir, se désengager vite et revenir plusieurs fois en exploration. Deux concepts centraux — maturité vocationnelle (préparation à la décision) et adaptabilité de carrière (faire face aux exigences changeantes en équilibrant ses rôles) — s'articulent dans l'Arc-en-ciel du cours de la vie (Life-Career Rainbow). L'AD pour le Cours 12 consiste à remplir l'Inventaire des Préoccupations de Carrière (Dupont, Gingras & Tétreau).",
+            auteurs: ["Donald Super (1957, 1980)", "Dupont, Gingras & Tétreau"],
+            conceptsCles: ["4 stades de carrière & Life Events", "Critique de la linéarité", "Maturité vocationnelle & Adaptabilité", "Arc-en-ciel du cours de la vie"],
+          },
+        ],
+      },
+      {
+        numero: "4",
+        titre: "Activités Distantes — Sélection Professionnelle (Diaporama Lagabrielle / Laberon & Étude 2005)",
+        points: [
+          {
+            titre: "Définition (Karnas), Cadre légal (Code du travail) & Procédure en 5 phases (Sonia Laberon)",
+            contenu:
+              "Le psychologue en recrutement (souvent en cabinet ou libéral) est garant de la rigueur métrologique et de l'équité. Pour Karnas (2002), la sélection combine diagnostic (critères évalués pour eux-mêmes) et pronostic (adaptation au poste et potentialités). Quatre obligations légales s'imposent : pertinence (art. L. 1221-6), non-discrimination (art. L. 1132-1), transparence préalable et confidentialité. Sonia Laberon (De Boeck) modélise 5 phases : (1) Analyse du besoin et du poste (PAQ de McCormick, incidents critiques de Flanagan 1954, OptimHom d'Ernoult 2001) → prédicteurs (Peretti) ; (2) Stratégie/sourcing ; (3) Évaluation ; (4) Sélection/embauche ; (5) Concrétisation et Intégration (Lacaze & Perrot, 2010 — phase souvent négligée mais décisive).",
+            auteurs: ["Sonia Laberon (De Boeck)", "Guy Karnas (2002)", "John C. Flanagan (1954)", "Delphine Lacaze & Serge Perrot (2010)"],
+            conceptsCles: ["Diagnostic vs Pronostic", "Art. L. 1221-6 & L. 1132-1", "Procédure en 5 phases", "Analyse du poste (PAQ / Incidents critiques)"],
+          },
+          {
+            titre: "Qualités métrologiques (Tab. 1.2) & Alerte empirique (Laberon, Lagabrielle & Vonthron, 2005)",
+            contenu:
+              "Les méta-analyses synthétisées par Laberon (Tab. 1.2) établissent la supériorité prédictive des tests d'aptitudes/Facteur G (.45–.54), des mises en situation/assessment centers (.37–.54) et de l'entretien structuré (.33–.63, Balicco 1997), contre une validité faible des entretiens non structurés et références (.10–.38) et nulle de la graphologie (.00–.09). Or l'étude comparative de Laberon, Lagabrielle & Vonthron (2005, PTO — 327 recruteurs vs 318 bilans de compétences) révèle que malgré des finalités opposées (Lemoine, 2002 : réciprocité vs expertise dissymétrique), les praticiens sur-utilisent les mêmes outils génériques : 93,4 % de tests de personnalité en BC, 95,1 % de références, et 82,8 % de graphologie pour les cadres (dont 76,3 % chez les recruteurs formés en psychologie !), tandis que les mises en situation restent rares en BC (17,9 %).",
+            auteurs: ["Sonia Laberon, Christine Lagabrielle & Anne-Marie Vonthron (2005)", "Christian Balicco (1997)", "Claude Lemoine (2002)"],
+            conceptsCles: ["Fidélité inter-évaluateurs & Validité prédictive", "Sur-utilisation des tests de personnalité", "Scandale empirique de la graphologie (82,8 %)", "Relation de réciprocité vs expertise"],
+          },
+        ],
+      },
+      {
+        numero: "5",
+        titre: "Ressource Jointe — Évaluation de Formation (Gilibert & Gillet, 2010) & Pont Psychosocial",
+        points: [
+          {
+            titre: "Limites des happy sheets & 4 grands modèles d'évaluation (Kirkpatrick, CIRO, Kraiger, Beech & Leather)",
+            contenu:
+              "80 % des entreprises évaluant une formation se limitent à la satisfaction à chaud (happy sheets) et 2,5 % au ROI. Pourtant, Alliger & Janak (1994) montrent que les 4 niveaux de Kirkpatrick (Réaction, Apprentissage, Comportement, Résultats) sont quasi indépendants : la satisfaction ne prédit ni l'apprentissage (r = 0,07) ni le transfert (r = 0,05), alors qu'Arthur et al. (2003) montrent que l'apprentissage est le niveau le plus sensible. Les modèles suivants enrichissent le cadre : CIRO (Warr, Bird & Rackham, 1970 : Contexte, Input, Réactions, Output) + ROI (Hamblin/Phillips, coût horaire fragile ×37) ; Kraiger, Ford & Salas (1993 : acquis cognitifs, conatifs, affectifs) ; et synthèse intégrative de Beech & Leather (2006 : 5 niveaux articulant mesures à chaud et à froid, avant/après et groupe témoin, Spector 2006).",
+            auteurs: ["Daniel Gilibert & Isabelle Gillet (2010)", "Donald L. Kirkpatrick (1959, 2007)", "Alliger & Janak (1994)", "Kurt Kraiger et al. (1993)", "Beech & Leather (2006)"],
+            conceptsCles: ["Happy sheets (r = 0,07)", "Modèle Kirkpatrick (4 niveaux)", "CIRO & ROI", "Mesures à chaud vs à froid"],
+          },
+          {
+            titre: "Discussion psychosociale (Erreur fondamentale, Effet internalisant & Évaluation circulaire) — Pont avec M. Valls",
+            contenu:
+              "En écho direct au Cours 10 de M. Francis Valls, Gilibert & Gillet (2010) dénoncent la dérive dispositionnalisante (erreur fondamentale d'attribution) des évaluations centrées uniquement sur les variables individuelles du stagiaire (motivation, SEP, personnalité), qui occultent l'environnement organisationnel (Castra, 1994/2003 ; Hertenstein, 2001). Les formations exercent surtout un effet internalisant (Beauvois & Le Poultier, 1986 ; Dubois, 1988) qui augmente satisfaction et sentiment de contrôle sans prédire réussite aux examens ni insertion (Gilibert et al., 2008). Solution : reconnaître la pluralité des buts des acteurs (stagiaires, commanditaires, prestataires — Michalski & Cousins, 2001) par une évaluation circulaire (Dejean, 2002) médiatisée par un psychologue du travail extérieur.",
+            auteurs: ["Daniel Gilibert & Isabelle Gillet (2010)", "Denis Castra (1994, 2003)", "Jean-Léon Beauvois & François Le Poultier (1986)", "Michalski & Cousins (2001)", "Dejean (2002)"],
+            conceptsCles: ["Vision dispositionnalisante / Erreur fondamentale", "Effet internalisant sans pouvoir prédictif", "Pluralité des enjeux d'acteurs", "Évaluation circulaire"],
+          },
+        ],
+      },
+    ],
+    tableauxComparatifs: [
+      {
+        titre: "Modèle Typologique Hexagonal RIASEC (John L. Holland — Perspective Adéquationniste)",
+        description: "Couplage de 6 types de personnalité (intérêts professionnels) à 6 environnements de travail congruents (Cours 11, 00:50:19 → 01:03:39).",
+        colonnes: ["Type RIASEC", "Activités privilégiées & Aptitudes", "Traits / Valeurs & Aversions / Exemples"],
+        lignes: [
+          {
+            axe: "R — Réaliste",
+            valeurs: [
+              "Manipulation d'objets, d'outils et de machines ; aptitudes manuelles, mécaniques et techniques.",
+              "Sens pratique, persévérance (valeurs argent/statut). Évite le Social (pôle opposé). Ex. technicien, artisan, maçon.",
+            ],
+          },
+          {
+            axe: "I — Investigateur",
+            valeurs: [
+              "Goût pour la recherche physique, biologique ou culturelle ; analyse scientifique, mathématiques.",
+              "Érudit, curieux, sens critique, indépendant. Évite persuasif, social, répétitif. Ex. chercheur, scientifique.",
+            ],
+          },
+          {
+            axe: "A — Artistique",
+            valeurs: [
+              "Activités libres, non systématiques, créatives (musique, écriture, langage, création).",
+              "Expressif, original, intuitif, non conformiste. Évite l'ordonné / Réaliste (y serait malheureux).",
+            ],
+          },
+          {
+            axe: "S — Social",
+            valeurs: [
+              "Travailler avec autrui dans une visée éducative, d'aide ou curative ; relations interpersonnelles.",
+              "Serviable, empathique, généreux, idéaliste, coopératif. Évite le Réaliste. Ex. psychologue praticien (S/I), enseignant.",
+            ],
+          },
+          {
+            axe: "E — Entreprenant",
+            valeurs: [
+              "Interaction avec autrui orientée vers le gain économique : persuader, convaincre, diriger, manager.",
+              "Charismatique, sociable, ambitieux, extraverti, optimiste. Aversion pour le purement analytique. Ex. commercial, manager.",
+            ],
+          },
+          {
+            axe: "C — Conventionnel",
+            valeurs: [
+              "Manipulation structurée de données, dossiers, classification, chiffres et bureautique.",
+              "Conformiste, ordonné, consciencieux, efficace, rigoureux. Moins tourné vers l'expression libre. Ex. comptable, administratif.",
+            ],
+          },
+        ],
+      },
+      {
+        titre: "Qualités Métrologiques en Sélection (Laberon, Tab. 1.2) vs Réalité Empirique (Laberon et al., 2005)",
+        description: "Confrontation des validités scientifiques prédictives et des pratiques réelles observées auprès de 327 recruteurs et 318 bilans de compétences.",
+        colonnes: ["Méthode d'évaluation", "Fidélité & Validité prédictive (Tab. 1.2)", "Constat empirique & préconisation clinique"],
+        lignes: [
+          {
+            axe: "Tests d'aptitudes / Facteur G",
+            valeurs: [
+              "Fidélité très élevée (.61–.98) · Validité très élevée (.45–.54).",
+              "Excellents prédicteurs quel que soit le poste (Salgado, 2001) ; utilisés à 84 % en BC et 82,7 % chez les recruteurs psy.",
+            ],
+          },
+          {
+            axe: "Mises en situation / Assessment centers",
+            valeurs: [
+              "Fidélité élevée (.60–.99) · Validité élevée (.37–.54).",
+              "Parmi les plus valides, mais méthodologie lourde : très rares en BC (17,9 %) et ciblées surtout sur les ouvriers (67,9 %).",
+            ],
+          },
+          {
+            axe: "Entretien structuré vs non structuré",
+            valeurs: [
+              "Structuré : .33–.63 (Balicco, 1997) vs Non structuré : .10–.38.",
+              "Outil universel (100 % recrutement / 97,2 % BC) : plus il est structuré et ancré dans l'analyse du poste, plus sa validité monte.",
+            ],
+          },
+          {
+            axe: "Questionnaires de personnalité",
+            valeurs: [
+              "Fidélité élevée (.51–.91) · Validité modérée (.11–.40).",
+              "Sur-utilisés (93,4 % BC ; 73,9 % cadres vs 45,6 % ouvriers) : à associer à d'autres outils, jamais en réflexe mécanique (« pas pour un maçon ! »).",
+            ],
+          },
+          {
+            axe: "Références & Graphologie / Projectifs",
+            valeurs: [
+              "Références : faible (.10–.26) · Graphologie : très faible / nulle (.00–.09).",
+              "Scandale déontologique : 95,1 % de références et 82,8 % de graphologie pour les cadres (dont 76,3 % de recruteurs psy !) malgré validité nulle.",
+            ],
+          },
+        ],
+      },
+    ],
+    rectificationsExamen: [
+      {
+        titre: "Ne pas opposer de façon absolue approches différentielles et développementales",
+        erreurCourante:
+          "Présenter les approches différentielles (Roe, Holland) et développementales (Ginzberg, Super) comme deux camps irréconciliables s'excluant mutuellement.",
+        rectificationAttendue:
+          "Nuancer avec Pr. Lagabrielle (réponse à Céline, 00:24:08) : elles s'opposent sur le plan théorique (différences individuelles/adaptation vs processus temporel par stades), mais fournissent des informations très complémentaires dans la pratique d'orientation.",
+        contexte: "PST123 Cours 11 — Repères historiques Roe (1956) vs Super (1957)",
+      },
+      {
+        titre: "Critiquer la linéarité initiale du modèle de Donald Super",
+        erreurCourante:
+          "Décrire les 4 stades de Super (Exploration → Établissement → Maintien → Désengagement) comme un escalator chronologique irréversible lié à l'âge.",
+        rectificationAttendue:
+          "Souligner la critique contemporaine : face aux carrières atypiques (horizontales, en spirale, en étoile) et aux turning points (Hughes), un adulte peut s'établir, se désengager vite et revenir plusieurs fois en exploration (recyclage des stades et Life Events).",
+        contexte: "PST123 Cours 11 — Modèle de Donald Super (01:25:28 → 01:29:00)",
+      },
+      {
+        titre: "Bannir l'automatisme psychométrique et la graphologie en recrutement",
+        erreurCourante:
+          "Croire que faire passer systématiquement un test de personnalité ou une analyse graphologique professionnalise un recrutement.",
+        rectificationAttendue:
+          "Appuyer la critique sur Laberon, Lagabrielle & Vonthron (2005) et Tab. 1.2 : choisir des méthodes à haute validité prédictive adaptées à l'analyse préalable du poste (tests d'aptitudes, entretien structuré, mises en situation), dans le respect de L. 1221-6 et L. 1132-1.",
+        contexte: "PST123 Cours 11 — Ouverture (00:02:49) & AD Sélection professionnelle",
+      },
+      {
+        titre: "Dépasser les happy sheets et éviter le biais dispositionnalisant en évaluation de formation",
+        erreurCourante:
+          "Évaluer l'efficacité d'une formation uniquement par la satisfaction des stagiaires à la sortie ou mesurer uniquement leur motivation individuelle.",
+        rectificationAttendue:
+          "Citer Alliger & Janak (1994 : r = 0,07 satisfaction/apprentissage) et Beech & Leather (2006 : mesures à chaud et à froid, avant/après + groupe témoin), tout en évitant l'erreur fondamentale et l'effet internalisant dénoncés par Gilibert & Gillet (2010).",
+        contexte: "PST123 Cours 11 — Ressource Gilibert & Gillet (2010) en pont avec M. Valls",
+      },
+    ],
+    transcriptionIntegraleVerbatim: `— TRANSCRIPTION SÉLECTIVE DES VERBATIMS D'OR & REPÈRES HORODATÉS (1h33m51s · 195 séquences) —
+
+[1. Alerte Clinique sur les Outils de Sélection & Secteur de l'Orientation]
+[00:02:49] PR. CHRISTINE LAGABRIELLE : « On entend beaucoup les psychologues praticiens dire qu'il faut personnaliser la relation et l'investigation psychologique, et puis l'étude a montré qu'on utilisait, quel que soit le champ, des méthodes qu'on connaissait et qui n'étaient pas forcément les plus adaptées. Je ne suis pas sûre qu'un test de personnalité soit la première chose à dégainer si on veut recruter un maçon, par exemple. Il faut être précautionneux dans ces moments cruciaux pour les personnes qui cherchent un emploi. »
+[00:15:58] PR. CHRISTINE LAGABRIELLE : « Parfois, ce n'est pas l'emploi qui est problématique, mais les conditions d'emploi ou la structure dans laquelle se déploie cet emploi : en recevant des personnes en souffrance qui veulent changer de métier, on se rend compte que c'est plutôt un changement de structure ou d'entreprise qu'il faudrait plutôt qu'un changement de métier. »
+
+[2. Repères Historiques, Complémentarité Paradigmatique & Turning Points]
+[00:17:26] PR. CHRISTINE LAGABRIELLE : « Frank Parsons en 1909, c'est le nom que vous devez connaître parce que c'est le père de la psychologie de l'orientation, avec le fameux modèle de l'appariement et sa triade : connaissance de soi, connaissance du monde professionnel et raisonnement éclairé. »
+[00:24:08] PR. CHRISTINE LAGABRIELLE (réponse à Céline) : « Est-ce que les approches différentialiste (Roe) et développementale (Super) s'opposent ou sont complémentaires ? On peut répondre les deux : théoriquement elles s'opposent, mais dans la pratique elles apportent des informations très complémentaires — un test d'un côté, l'inventaire des préoccupations de carrière de l'autre. »
+[00:35:14] PR. CHRISTINE LAGABRIELLE : « Aujourd'hui on parle de carrières horizontales, en spirale, en étoile, ou avec des turning points — des bifurcations à angle droit, dont Everett Hughes a parlé. »
+
+[3. Approches Différentielles : Vouillot, Tokenisme, Cas « Robert » (Roe), RIASEC & Gottfredson]
+[00:37:41] PR. CHRISTINE LAGABRIELLE : « Quand des femmes investissent une profession, on voit cette profession baisser en salaire. Et si on ne veut pas transmettre du stéréotype, il ne faut pas dire "métiers de femmes", mais "métiers majoritairement occupés par des femmes". »
+[00:41:33] PR. CHRISTINE LAGABRIELLE (cas de « Robert », Anne Roe) : « Devant l'officier de placement, Robert a cette expression spontanée : "N'importe quoi, pourvu que je travaille seul et que j'aie la paix." La préférence de Robert serait-elle reliée à la relation qu'il a eue avec ses parents ? »
+[00:49:20] PR. CHRISTINE LAGABRIELLE : « Le tokenisme, c'est quand il y a trois femmes dans une grande école où il n'y a que des hommes et qu'on dit : "Vous voyez, c'est ouvert à tous !" Il faut se méfier des petites minorités utilisées stratégiquement pour faire croire à un principe qui n'existe pas. »
+[00:50:19] PR. CHRISTINE LAGABRIELLE : « Avec une thésarde, on avait testé si les personnes en situation de crise ou de chômage qui se reconvertissent choisissent leur formation selon le contexte ou selon leurs intérêts RIASEC : nous avions montré qu'elles continuaient majoritairement à choisir via leurs intérêts. »
+
+[4. Approches Développementales (Dumora, Super) & Éclairage Examen PST123]
+[01:22:39] PR. CHRISTINE LAGABRIELLE (étude Bernadette Dumora) : « Même bulletin scolaire limite à neuf et quelques en fin de troisième, on changeait juste le sexe ("Dominique") et la profession des parents : le garçon de milieu social favorisé passait en seconde générale, alors que le garçon de milieu populaire avec les mêmes résultats était orienté vers le lycée professionnel. »
+[01:26:37] PR. CHRISTINE LAGABRIELLE : « Le modèle initial de Super est une perspective complètement linéaire ; or aujourd'hui on remet en question cette linéarité : je peux être en exploration, essayer de m'établir, revenir dans l'exploration et me désengager très vite. »
+[01:31:51] PR. CHRISTINE LAGABRIELLE (réponse à Céline sur l'examen PST123, 3h) : « Je dois me coordonner avec Prisca, Éric et Francis, donc je n'ai pas encore la réponse définitive. Ce qui aurait le plus de sens serait trois petites questions par thématique : une sur les débuts du cours / outils, une sur l'identité professionnelle (peut-être une petite étude de cas), et une sur les secteurs d'intervention à visée pratique fondée sur la théorie. »`,
+    bibliographieCitee: [
+      {
+        titre: "Synthèse Académique Bento — PST123 Cours 11 (Pr. Christine Lagabrielle)",
+        auteur: "Pr. Christine Lagabrielle & Auditeurs Cnam (Plateforme PST)",
+        annee: "8 décembre 2026",
+        remarque:
+          "Synthèse Bento haute rigueur en 5 pages équilibrées : orientation professionnelle (missions, Parsons, INOP, 5 phases, Vouillot, Roe/Robert, Holland RIASEC, Gottfredson, Ginzberg, Dumora, Super, débats en salle), AD Sélection professionnelle (diaporama Laberon + étude 2005) et ressource Évaluation de formation (Gilibert & Gillet, 2010).",
+        url: "/docs/PST123_Cours_11_Synthese_Lagabrielle.pdf",
+      },
+      {
+        titre: "Transcription Intégrale Nettoyée & Horodatée — PST123 Cours 11 (Pr. Christine Lagabrielle)",
+        auteur: "Pr. Christine Lagabrielle & Auditeurs Cnam",
+        annee: "8 décembre 2026",
+        remarque:
+          "Retranscription intégrale épurée des 195 séquences SRT (1h33m51s, 14 pages) structurée en 5 chapitres chronologiques.",
+        url: "/docs/PST123_Cours_11_Transcription_Complete_Nettoyee.pdf",
+      },
+      {
+        titre: "Psychologie du conseil en orientation",
+        auteur: "Isabelle Olry-Louis, Vincent Guillon & Even Loarer (dir.)",
+        annee: "2013 (De Boeck)",
+        remarque:
+          "1er ouvrage de référence recommandé en séance : très pratique par publics (salariés faiblement qualifiés, handicap, VAE/portfolio, transitions adolescentes).",
+      },
+      {
+        titre: "Psychologie de l'orientation tout au long de la vie : défis contemporains et nouvelles perspectives",
+        auteur: "Valérie Cohen-Scali (dir., Cnam INETOP)",
+        annee: "2021 (Dunod)",
+        remarque:
+          "2e manuel recommandé en séance : créativité, sens de la vie et du travail, compétence à s'orienter, développement humain durable.",
+      },
+      {
+        titre: "Psychologie et recrutement : modèles, pratiques et normativités",
+        auteur: "Sonia Laberon (dir.)",
+        annee: "De Boeck (Support AD Diaporama 9 slides)",
+        remarque:
+          "Ouvrage de référence ayant inspiré le diaporama officiel Sélection professionnelle (procédure en 5 phases, cadre légal, tableau 1.2 des qualités métrologiques).",
+      },
+      {
+        titre: "Examen des pratiques d'évaluation en recrutement et en bilan de compétences",
+        auteur: "Sonia Laberon, Christine Lagabrielle & Anne-Marie Vonthron",
+        annee: "2005 (Psychologie du Travail et des Organisations, 11, 3–14)",
+        remarque:
+          "Article AD officiel comparant 327 recruteurs et 318 bilans de compétences : alerte contre la généralisation des tests de personnalité et l'usage massif de la graphologie chez les cadres.",
+      },
+      {
+        titre: "Revue des modèles en évaluation de formation : approches conceptuelles individuelles et sociales",
+        auteur: "Daniel Gilibert & Isabelle Gillet",
+        annee: "2010 (Pratiques Psychologiques, 16, 217–238)",
+        remarque:
+          "Ressource jointe : critique des happy sheets (Alliger & Janak, 1994), modèles Kirkpatrick/CIRO/Kraiger/Beech & Leather et mise en garde psychosociale contre l'erreur fondamentale et l'effet internalisant.",
+      },
+    ],
+  },
 ];

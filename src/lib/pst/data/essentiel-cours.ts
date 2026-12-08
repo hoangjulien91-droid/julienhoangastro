@@ -2180,6 +2180,78 @@ export const ESSENTIEL_COURS_DATA: EssentielCoursCard[] = [
     piegeExamen:
       "Contre-sens sanctionnés chez M. Valls : 1) Utiliser « exclusion » ou « inemployable » comme attributs intrinsèques de la personne (oublier la désaffiliation et la transitivité) ; 2) Croire qu'un candidat « interne » sera forcément plus adapté au poste ; 3) Expliquer Milgram ou Kitty Genovese par la « méchanceté » ou la « lâcheté » (tomber dans l'erreur fondamentale d'attribution) ; 4) Figer les 4 cadrans d'Eymard-Duvernay ou opposer rigidement approche sujet et approche systémique (leurs frontières sont poreuses).",
   },
+  {
+    id: "pst123-s11",
+    unitId: "pst123",
+    seanceId: "pst123-s11",
+    coursNum: 11,
+    badge: "PST123 · Cours 11 (08/12/2026 · Pr. C. Lagabrielle)",
+    titre: "Orientation Professionnelle (Différentialisme & Développement), AD Sélection Professionnelle & Évaluation de Formation",
+    filConducteur:
+      "Qu'il intervienne en orientation professionnelle, en sélection (AD Laberon) ou en évaluation de formation (Gilibert & Gillet), le psychologue du travail articule des modèles historiquement situés (du modèle adéquationniste de Parsons aux approches différentielles, développementales et au Life Design) sans jamais dégainer mécaniquement un outil psychométrique décontextualisé.",
+    ceQuIlFautSavoir: [
+      "Champ et histoire de l'orientation professionnelle : missions diversifiées tout au long de la vie (bilan/VAE/inaptitude, reconversion/CEP, insertion/maintien, auto-orientation — où une demande de reconversion cache souvent un problème de conditions d'emploi/structure), manuels de référence (Olry-Louis, Guillon & Loarer, 2013 ; Cohen-Scali, 2021), jalons fondateurs (Frank Parsons 1909 et sa Triade de l'appariement ; lois 1919–1922 et INOP 1928 [Piéron, Fontègne, Laugier] dans un enjeu social/hygiéniste ; double naissance 1956–1957 d'Anne Roe différentialiste vs Donald Super développemental — opposés théoriquement mais complémentaires en pratique) et 5 phases des pratiques jusqu'au Life Design (Savickas, Guichard) et aux turning points (Hughes).",
+      "Approches différentielles (4 familles de variables) : 1) Sociologiques / Genre (Françoise Vouillot : 1 personne sur 2 devrait changer de métier pour la mixité ; la féminisation baisse les salaires ; vigilance anti-stéréotypes ; biais du tokenisme) ; 2) Éducatives / Relations familiales précoces (Anne Roe, 1956 : clinicienne, Harvard, cas clinique de « Robert » demandant « n'importe quoi, pourvu que je travaille seul et que j'aie la paix » ; débat critique sur le déterminisme) ; 3) Psychologiques (John L. Holland — modèle typologique hexagonal RIASEC couplant 6 personnalités et 6 environnements ; étude de Pr. Lagabrielle prouvant que même en crise/chômage on choisit sa formation via ses intérêts) ; 4) Sociocognitives (Linda Gottfredson, années 1980 : 6 facteurs étagés, carte cognitive Prestige × Sexe, circonscription et compromis).",
+      "Approches développementales : Eli Ginzberg (1950 : 3 périodes — choix fantaisistes < 11 ans, provisoires 11–17 ans [intérêts → capacités → valeurs → transition], réalistes > 17 ans [exploration → cristallisation → spécification]), étude quasi-expérimentale de Bernadette Dumora (Bordeaux : même bulletin ~9/20, prénom mixte « Dominique », seul le milieu social fait basculer le garçon de la 2nde générale au lycée pro) et Donald Super (1957–1980 : 4 stades Exploration → Établissement → Maintien → Désengagement réactivés par des Life Events, critique de la linéarité, maturité vocationnelle, adaptabilité de carrière et Arc-en-ciel du cours de la vie).",
+      "Activités Distantes Sélection professionnelle & Ressource Évaluation de formation : diaporama Lagabrielle (Karnas 2002 diagnostic/pronostic ; Code du travail L. 1221-6 pertinence, L. 1132-1 non-discrimination, transparence, confidentialité ; procédure Sonia Laberon en 5 phases jusqu'à l'intégration Lacaze & Perrot 2010 ; qualités métrologiques : Facteur G .45–.54, mises en situation .37–.54, entretien structuré .33–.63 vs graphologie .00–.09) + étude Laberon, Lagabrielle & Vonthron (2005 : 82,8 % de graphologie pour cadres dont 76,3 % de recruteurs psy ; « on ne dégaine pas un test de personnalité pour recruter un maçon ! ») + Gilibert & Gillet (2010 : 80 % limités aux happy sheets alors que r = 0,07 avec l'apprentissage [Alliger & Janak 1994] ; Kirkpatrick, CIRO/ROI, Kraiger, Beech & Leather à chaud/à froid ; alerte contre l'erreur fondamentale et l'effet internalisant en pont direct avec M. Valls).",
+    ],
+    ceQuIlFautRetenir: [
+      "Formule d'or de Pr. Lagabrielle : « On ne dégaine pas un test de personnalité comme première chose pour recruter un maçon » — toujours contextualiser les outils selon la validité prédictive (Laberon et al., 2005).",
+      "Réponse clé à Céline (différentialisme vs développement) : les approches de Roe (1956) et Super (1957) s'opposent théoriquement (traits/adaptation vs stades), mais sont complémentaires en pratique (tests d'intérêts + inventaire de préoccupations de carrière).",
+      "Preuves empiriques incontournables en copie : étude quasi-expérimentale de Bernadette Dumora (« Dominique » en conseil de classe de 3e), étude de Pr. Lagabrielle sur la persistance des intérêts RIASEC en reconversion, enquête Laberon/Lagabrielle/Vonthron (2005) et méta-analyse Alliger & Janak (1994 : r = 0,07 entre satisfaction et apprentissage).",
+      "Éclairage examen PST123 (3h00) & AD du 11/12 : passation de l'Inventaire des Préoccupations de Carrière (Dupont, Gingras & Tétreau) pour le Cours 12 ; format d'examen à confirmer après coordination entre Lutumba, Lucy, Valls et Lagabrielle (piste logique : 3 petites questions par grande thématique — outils, identité/cas, secteurs).",
+    ],
+    auteursCles: [
+      {
+        nom: "Frank Parsons (1909) & Henri Piéron (INOP, 1928)",
+        apport: "Modèle de l'appariement et Triade de Parsons ; création de l'INOP (avec Fontègne et Laugier) dans un contexte social et hygiéniste.",
+      },
+      {
+        nom: "Anne Roe (1956) & Françoise Vouillot",
+        apport: "Relations familiales précoces et cas clinique de « Robert » (approche différentialiste) ; inégalités sexuées d'orientation, baisse salariale et vigilance anti-stéréotypes.",
+      },
+      {
+        nom: "John L. Holland (RIASEC) & Linda Gottfredson (1981)",
+        apport: "Hexagone des 6 types de personnalité / 6 environnements (Inventaire des Préférences Vocationnelles) ; carte cognitive Prestige × Sexe, circonscription et compromis.",
+      },
+      {
+        nom: "Eli Ginzberg (1950), Bernadette Dumora & Donald Super (1957–1980)",
+        apport: "3 périodes de choix (fantaisistes, provisoires, réalistes) ; preuve quasi-expérimentale des biais sociaux en 3e (« Dominique ») ; 4 stades de carrière, maturité, adaptabilité et Arc-en-ciel du cours de la vie.",
+      },
+      {
+        nom: "Sonia Laberon, Christine Lagabrielle & Anne-Marie Vonthron (2005)",
+        apport: "Procédure de recrutement en 5 phases, validité métrologique des méthodes (Tab. 1.2) et comparaison empirique critique des outils en recrutement (327) vs bilan de compétences (318).",
+      },
+      {
+        nom: "Daniel Gilibert & Isabelle Gillet (2010)",
+        apport: "Revue critique des modèles d'évaluation de formation (Kirkpatrick, CIRO/ROI, Kraiger, Beech & Leather) et dénonciation psychosociale de l'erreur fondamentale et de l'effet internalisant.",
+      },
+    ],
+    conceptsCles: [
+      {
+        terme: "Triade de Parsons (1909) & Appariement",
+        definitionCourte: "Mise en correspondance raisonnée entre (1) connaissance de soi, (2) connaissance du monde professionnel et (3) raisonnement éclairé.",
+      },
+      {
+        terme: "Hexagone RIASEC (Holland) & Circonscription (Gottfredson)",
+        definitionCourte: "Couplage de 6 profils d'intérêts (Réaliste, Investigateur, Artistique, Social, Entreprenant, Conventionnel) à 6 milieux ; élimination progressive des métiers incompatibles avec l'image de soi.",
+      },
+      {
+        terme: "Maturité vocationnelle, Adaptabilité & Arc-en-ciel (Super)",
+        definitionCourte: "Préparation au choix, capacité d'ajustement aux exigences changeantes et articulation des rôles sociaux tout au long des stades non linéaires et Life Events.",
+      },
+      {
+        terme: "Validité prédictive en sélection (Laberon / Balicco)",
+        definitionCourte: "Supériorité métrologique des tests d'aptitudes (.45–.54), mises en situation (.37–.54) et entretiens structurés (.33–.63) face aux entretiens non structurés, références et graphologie (.00–.09).",
+      },
+      {
+        terme: "Évaluation à chaud / à froid & Effet internalisant (Gilibert & Gillet)",
+        definitionCourte: "Dépassement des happy sheets (r = 0,07) via un suivi avant/après + groupe témoin (Beech & Leather) en évitant la psychologisation dispositionnalisante des stagiaires.",
+      },
+    ],
+    piegeExamen:
+      "Contre-sens sanctionnés : 1) Opposer de façon absolue approches différentielles et développementales (elles sont complémentaires en pratique) ; 2) Appliquer le modèle de Donald Super de manière strictement linéaire sans évoquer les boucles, retours en exploration et turning points (Hughes) ; 3) Dégainer tests de personnalité ou graphologie pour tout recrutement au mépris de la validité prédictive contextualisée ; 4) Évaluer une formation par les seuls questionnaires de satisfaction (happy sheets) sans mesurer apprentissages, transfert à froid ni contexte organisationnel.",
+  },
 
   // ══════════════════════════════════════════════════════════════════════════
   // PST120 — SYNTHÈSE GLOBALE UE
