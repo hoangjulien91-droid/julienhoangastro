@@ -1482,6 +1482,74 @@ export const ESSENTIEL_COURS_DATA: EssentielCoursCard[] = [
     piegeExamen:
       "Pièges éliminatoires (Bloc 1h00 Mme Marot) : 1) Confondre le dialogue clinique avec un espace d'expression de ressentis ou un consensus mou (il porte sur un objet concret résistant et s'appuie sur la conflictualité centrifuge) ; 2) Dire que le clinicien cherche un « contenu latent » (confusion psychanalyse / clinique de l'activité) ; 3) Réduire l'effet psychique à une simple « prise de conscience » au lieu d'un développement ; 4) Utiliser « individu » dans une copie Clot au lieu de « professionnel » ou « opérateur ».",
   },
+  {
+    id: "pst108-s11",
+    unitId: "pst108",
+    seanceId: "pst108-s11",
+    coursNum: 11,
+    badge: "PST108 · Cours 11 (09/12/2026 · É. Lucy)",
+    titre: "Reconnaissance (Honneth, Phatique & Visagéité), Ateliers Searle / Habermas, Examen 1h00 & Marché Linguistique (Bourdieu)",
+    filConducteur:
+      "Expérimenter et « bricoler » librement les 4 grandes grilles du performatif (« Dire, c'est faire ») sur des corpus réels de travail : reconnaissance et visagéité (Honneth, Malinowski, Deleuze & Guattari), actes directs/indirects (Austin/Searle), agir communicationnel et entente transcendantale (Habermas) et marché linguistique (Bourdieu : champ, valeur fiduciaire, illusio, obsequium).",
+    ceQuIlFautSavoir: [
+      "Axel Honneth, Phatique & Visagéité : le performatif dit « reconnais-moi, je te reconnais » ; des dispositifs d'invisibilité figurative (regard qui passe à travers : le noble et le serviteur, le garçon de café distingué de Sartre/Valls) engendrent une invisibilité effective. Connaître (Erkennen) ≠ reconnaître (Anerkennen), qui est une allégorie d'action morale instituant le sujet dès l'enfance. Ce jeu repose sur le phatique (Bronisław Malinowski, 1925), l'hexis (Bourdieu) et la visagéité (Deleuze & Guattari, Mille Plateaux, p. 210 — illustrée par les troubles du spectre autistique, les 3 bonjours du directeur de Cécile, le ghosting et le SAMU social).",
+      "Atelier Clinique n°1 (Searle & Actes indirects) : sur la Charte de bonne conduite (Cécile), au-delà du promissif, il s'agit d'un déclaratif général managérial contenant des sous-directifs. Sur le Verbatim M. Z / Mme C (Mylène, nov. 2020), toujours distinguer acte direct et acte indirect : « Cette période est dure, autant que la dernière fois » (assertif direct + déclaratif masqué), énoncé 37 rupture conventionnelle (affrontement de deux déclaratifs + reconnaissance juridique), énoncé 38 « Ah d'accord » (expressif direct de sidération mais piège déclaratif retournable juridiquement). Figure littéraire du Support écrit : la prétérition.",
+      "Atelier Clinique n°2 (Habermas) & Entente transcendantale : sur la Brochure diffusée en salle de repas (Jennifer), les 4 actions (stratégique, normative, dramatique, téléologique) et les 3 niveaux (agir communicationnel, monde vécu, monde commun) + sincérité dans l'action (Elizabeth Anscombe). Clarification décisive sur l'entente (La Pensée postmétaphysique) : ce n'est pas un consensus conscient sur un point précis, mais une dimension transcendantale qui nous embarque dès qu'on entre dans le langage.",
+      "Pierre Bourdieu & Marché linguistique : (Disposition + Capital) × Champ = Habitus (La Révolution Manet). Le discours croise habitus linguistique (technique + social) et marché (formation des prix) ; le performatif fixe la valeur fiduciaire (comme un billet de banque ou le bitcoin : Urbi et Orbi, Hollande, stagiaire vs manager ouvrant la réunion) grâce à la croyance doxique, l'illusio (ludus, fiction du jeu) et l'obsequium (Spinoza, 1660 ; Homo academicus, 1984 ; rites d'institution). Illustrations : Le Goût des autres (Bacri) et l'article d'É. Lucy sur les conditions performatives de l'insulte.",
+    ],
+    ceQuIlFautRetenir: [
+      "Format officiel confirmé pour la sous-épreuve d'examen 1h00 Lucy (01:26:59–01:33:16) : une situation langagière équivalente (dialogue ou charte) avec LIBERTÉ TOTALE de grille (1 seule des 4 grilles — Austin/Searle, Honneth, Habermas ou Bourdieu — suffit déjà très bien ; croisement possible ; Cassin bonus ; Chomsky hors programme).",
+      "Méthode Searle sur un verbatim : ne jamais regrouper les assertifs/directifs par paquets ; classer énoncé par énoncé dans l'ordre du dialogue (tableau de Cécile : direction d'ajustement, sincérité, satisfaction, direct vs indirect) puis dégager les enjeux de statut.",
+      "Clarification capitale sur les 3 registres d'Honneth (juridique, affectif, social) : inutile de plaquer les 3 de force ; repérer ce qui domine et assumer le « bricolage » conceptuel clinique.",
+      "Adage bourdieusien central (Support p. 6) : « Ce sont les conditions sociales qui confèrent du pouvoir aux mots, et non une forme linguistique » — toujours commencer par identifier dans quel champ et de quelle place parle le locuteur.",
+    ],
+    auteursCles: [
+      {
+        nom: "Axel Honneth, Bronisław Malinowski (1925) & Gilles Deleuze / Félix Guattari (1980)",
+        apport: "Invisibilité figurative/effective, connaître ≠ reconnaître et allégorie morale (Honneth) ; fonction phatique (Malinowski) ; traits de visagéité indexant les signifiants (Mille Plateaux, p. 210).",
+      },
+      {
+        nom: "John L. Austin (1962) & John R. Searle (1973, 1979)",
+        apport: "Performatif, 3 actes simultanés, 5 catégories illocutoires, actes de langage indirects (« vous me marchez sur le pied ») et figure de la prétérition.",
+      },
+      {
+        nom: "Jürgen Habermas (1981, 1988) & Elizabeth Anscombe (1957)",
+        apport: "3 niveaux (agir comm., monde vécu, monde commun), 4 actions (stratégique, normative, dramatique, téléologique), entente transcendantale (La Pensée postmétaphysique) et sincérité dans l'action (L'Intention).",
+      },
+      {
+        nom: "Pierre Bourdieu (1977, 1982, 1984) & Baruch Spinoza (1660)",
+        apport: "(Disposition + Capital) × Champ = Habitus, marché linguistique, valeur fiduciaire, croyance doxique, illusio, obsequium (Tractatus Politicus), rites d'institution et Homo academicus.",
+      },
+      {
+        nom: "M. Éric Lucy (Cnam)",
+        apport: "Applications cliniques : Discussions et reconnaissance en SAMU social et Conditions sociales de l'efficacité performative de l'insulte (retourner l'insulte vers l'entente habermassienne).",
+      },
+    ],
+    conceptsCles: [
+      {
+        terme: "Phatique (Malinowski) & Visagéité (Deleuze/Guattari)",
+        definitionCourte: "Gestes, regards, salutations et traits du visage sans contenu informatif propre qui indexent le sens des mots et instituent la reconnaissance morale (défi clinique dans les TSA).",
+      },
+      {
+        terme: "Actes directs vs indirects & Affrontement de déclaratifs (Searle)",
+        definitionCourte: "Écart entre sens littéral (expressif « Ah d'accord » ou assertif Covid) et portée pragmatique/juridique masquée (déclaratif d'accord ou licenciement déguisé dans le verbatim M. Z/Mme C).",
+      },
+      {
+        terme: "Entente transcendantale & Validité consensuelle (Habermas)",
+        definitionCourte: "Dimension qui préexiste et dépasse nos intentions conscientes : dès qu'on entre dans le langage, la raison inhérente à la communication nous engage dans le pari de l'entente.",
+      },
+      {
+        terme: "Marché linguistique & Valeur fiduciaire (Bourdieu)",
+        definitionCourte: "Système de formation des prix symboliques où une parole (Urbi et Orbi, ouverture de réunion) ne vaut comme monnaie que parce que la place du locuteur dans le champ est collectivement accréditée.",
+      },
+      {
+        terme: "Illusio (doxique) & Obsequium (Spinoza / Bourdieu)",
+        definitionCourte: "Adhésion originaire allant de soi à la fiction des règles du jeu (illusio) et obéissance rituelle indiscutée aux institutions (obsequium) qui fondent l'efficacité des actes performatifs.",
+      },
+    ],
+    piegeExamen:
+      "Contre-sens sanctionnés (Bloc 1h00 Lucy) : 1) Croire qu'il faut plaquer les 3 registres d'Honneth ou les 4 grilles de force (liberté totale, 1 grille solide suffit) ; 2) Regrouper un verbatim Searle par catégories au lieu de le suivre énoncé par énoncé ; 3) Réduire l'entente d'Habermas à un consensus conscient négocié ; 4) Expliquer la force d'un performatif par la seule grammaire en oubliant les conditions sociales du champ, l'illusio et l'obsequium (Bourdieu).",
+  },
 
   // ══════════════════════════════════════════════════════════════════════════
   // PST123 — SYNTHÈSE GLOBALE UE & SÉANCE 1

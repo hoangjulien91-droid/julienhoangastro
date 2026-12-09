@@ -4083,4 +4083,44 @@ export const PST108_OFFICIAL_RESOURCES: Pst108OfficialResource[] = [
       "Marot, V. (2026). Retranscription complète nettoyée du Cours 10 de PST108 (27 novembre 2026). Cnam.",
     tags: ["Marot", "Transcription intégrale", "Cours 10", "Dialogisme", "Duboscq & Clot", "PDF"],
   },
+  {
+    id: "res-lucy-cours-11-synthese-honneth-bourdieu",
+    category: "article_prof",
+    categoryLabel: "Synthèse académique de cours (PDF)",
+    prof: "M. Éric LUCY",
+    title: "PST108 — Cours 11 (09/12/2026) — Synthèse Académique : Honneth (Visagéité/Phatique), Ateliers Searle/Habermas, Examen 1h00 & Bourdieu",
+    authors: "M. Éric Lucy (Synthèse structurée CNAM · Bloc 1h00 #3/5)",
+    year: "Décembre 2026",
+    sourceOrPublisher: "Cnam Nouvelle-Aquitaine / PST108",
+    localFile: "Downloads/PST108_Cours_11_Synthese_Lucy.pdf",
+    url: "/docs/PST108_Cours_11_Synthese_Lucy.pdf",
+    platformNotice: "Synthèse académique Bento enrichie du Support écrit 6 p. & AD Phrases célèbres (5 pages, PDF)",
+    description:
+      "Synthèse académique Bento complète en 5 pages de la 3e webconférence du bloc 1h00 de M. Éric Lucy (9 décembre 2026, 2h09) : Axel Honneth (invisibilité figurative/effective, connaître ≠ reconnaître, phatique de Malinowski, visagéité de Deleuze & Guattari, TSA, cas Cécile, SAMU social), atelier Searle (Charte + tableau complet du Verbatim M. Z / Mme C direct vs indirect, prétérition), atelier Habermas (Brochure + clarification sur l'entente transcendantale et Anscombe), cadrage officiel et matrice des 4 grilles pour la sous-épreuve de 1h00, Pierre Bourdieu (marché linguistique, valeur fiduciaire, illusio, obsequium de Spinoza, Homo academicus, Le Goût des autres, performatif de l'insulte) et guide AD du 6 janvier 2027 (Phrases célèbres + podcasts Radio France).",
+    keyTakeaway:
+      "Indispensable pour la sous-épreuve 1h00 Lucy : fixe la liberté totale de choix parmi les 4 grilles, la méthode chronologique Searle sur un verbatim et toute l'armature bourdieusienne du marché linguistique.",
+    apa7Citation:
+      "Lucy, É. (2026). Cours 11 PST108 : Reconnaissance (Honneth, visagéité), ateliers Searle/Habermas, format d'examen 1h00 et marché linguistique (Bourdieu) (Synthèse Bento). Cnam Nouvelle-Aquitaine.",
+    tags: ["Lucy", "Cours 11", "Honneth", "Visagéité", "Phatique", "Searle", "Habermas", "Entente", "Bourdieu", "Illusio", "Obsequium", "Examen 1h00", "Synthèse PDF"],
+  },
+  {
+    id: "res-lucy-cours-11-transcription-honneth-bourdieu",
+    category: "etude_cas",
+    categoryLabel: "Transcription intégrale nettoyée (PDF)",
+    prof: "M. Éric LUCY",
+    title: "PST108 — Cours 11 (09/12/2026) — Transcription Intégrale Nettoyée & Horodatée (2h09m45s)",
+    authors: "M. Éric Lucy & Auditeurs Cnam",
+    year: "Décembre 2026",
+    sourceOrPublisher: "Cnam Nouvelle-Aquitaine / PST108",
+    localFile: "Downloads/PST108_Cours_11_Transcription_Complete_Nettoyee.pdf",
+    url: "/docs/PST108_Cours_11_Transcription_Complete_Nettoyee.pdf",
+    platformNotice: "Transcription intégrale nettoyée (21 pages, 294 séquences SRT, PDF)",
+    description:
+      "Retranscription intégrale et nettoyée des 294 séquences SRT de la webconférence du mercredi 9 décembre 2026 (2h09m45s, 21 pages) structurée en 6 chapitres chronologiques incluant l'intégralité des échanges en direct avec Cécile, Djamila, Mylène, Jennifer et Bettina sur Honneth, le verbatim M. Z / Mme C, la brochure, le format de l'examen 1h00 et le marché linguistique de Bourdieu.",
+    keyTakeaway:
+      "Archive horodatée intégrale de la 3e séance du bloc 1h00 Lucy, avec tous les exemples oraux (3 bonjours, garçon de café, Urbi et Orbi, stagiaire vs manager, Le Goût des autres, insulte).",
+    apa7Citation:
+      "Lucy, É. (2026). Retranscription complète nettoyée du Cours 11 de PST108 (9 décembre 2026). Cnam Nouvelle-Aquitaine.",
+    tags: ["Lucy", "Transcription intégrale", "Cours 11", "Honneth", "Searle", "Habermas", "Bourdieu", "PDF"],
+  },
 ];

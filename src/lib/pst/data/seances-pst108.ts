@@ -3707,4 +3707,331 @@ Distinction cardinale d’examen : Acte locutoire (le fait matériel et syntaxiq
       },
     ],
   },
+
+  // ══════════════════════════════════════════════════════════════════════════
+  // PST108 — SÉANCE 11 : HONNETH (VISAGÉITÉ/PHATIQUE), ATELIERS SEARLE/HABERMAS, EXAMEN 1H00 & BOURDIEU (M. ÉRIC LUCY)
+  // ══════════════════════════════════════════════════════════════════════════
+  {
+    id: "pst108-s11",
+    moduleKey: "pst108",
+    moduleLabel: "PST108",
+    numeroSeance: 11,
+    titre: "Séance 11 — Reconnaissance (Honneth, Phatique & Visagéité), Ateliers Searle / Habermas, Examen 1h00 & Marché Linguistique (Bourdieu)",
+    sousTitre: "3e séance du bloc 1h00 M. Éric Lucy (3/5) : invisibilité figurative/effective, Deleuze & Guattari, correction Charte & Verbatim M. Z / Mme C, entente transcendantale, champ/illusio/obsequium & AD Phrases célèbres",
+    enseignant: "M. Éric LUCY (Université Bordeaux 2 / IRTS / Cnam)",
+    dateSeance: "Mercredi 9 décembre 2026 (18h00 – 20h10, Webconférence BigBlueButton)",
+    format: "webconference",
+    dureeEnregistrement: "2 h 09 min 45 s (294 séquences SRT + Support écrit 6 p. + Verbatim + Phrases célèbres)",
+    resumeExecutif: [
+      "Approfondissement d'Axel Honneth, du phatique (Malinowski, 1925) et de la visagéité (Deleuze & Guattari, Mille Plateaux, p. 210) : le performatif = « reconnais-moi, je te reconnais » ; les dispositifs d'invisibilité figurative (noble/serviteur, garçon de café distingué de Sartre/Valls) engendrent l'invisibilité effective. Connaître (Erkennen) ≠ reconnaître (Anerkennen, allégorie d'action morale instituant le sujet dès l'enfance), illustré par les TSA, les 3 bonjours du directeur de Cécile, le ghosting et le SAMU social.",
+      "Réponse méthodologique à Djamila sur les 3 registres d'Honneth (juridique/Hegel, affectif/Hegel, social/Kant) : nul besoin de plaquer les 3 registres ni de faire une exégèse philosophique ; l'enjeu clinique consiste à « bricoler » et s'expérimenter avec quelques outils pour produire du sens sur une situation langagière.",
+      "Atelier Clinique n°1 (Austin / Searle) — Charte (Cécile) & Verbatim M. Z / Mme C (Mylène) : la charte est un déclaratif général managérial contenant des sous-directifs ; dans l'entretien M. Z / Mme C (nov. 2020), double lecture systématique direct vs indirect (« Cette période est dure, autant que la dernière fois » = assertif direct + déclaratif masqué ; énoncé 37 rupture conventionnelle = affrontement de deux déclaratifs + reconnaissance juridique ; énoncé 38 « Ah d'accord » = expressif direct de sidération mais piège déclaratif retournable juridiquement). Rappel du Support écrit : prétérition.",
+      "Atelier Clinique n°2 (Habermas) — Brochure diffusée en salle de repas (Jennifer) & Entente transcendantale : application des 4 actions (stratégique, normative, dramatique, téléologique) et des 3 niveaux (agir communicationnel, monde vécu, monde commun) + Elizabeth Anscombe (sincérité dans le destin de l'action). Rectification capitale : chez Habermas (La Pensée postmétaphysique), l'entente n'est pas un consensus conscient mais une transcendance qui nous embarque dès que nous entrons dans le langage.",
+      "Cadrage officiel confirmé de la sous-épreuve d'examen 1h00 Lucy (01:25:38–01:33:16) : une situation langagière équivalente (dialogue ou charte) avec liberté totale dans le choix d'une ou plusieurs des 4 grilles (Austin/Searle, Honneth, Habermas, Bourdieu — Cassin bonus, Chomsky exclu). Pour Searle, classer énoncé par énoncé dans l'ordre du dialogue (tableau de Cécile), jamais par paquets.",
+      "Pierre Bourdieu & Marché linguistique (Support pp. 4–6) : (Disposition + Capital) × Champ = Habitus (La Révolution Manet). Le discours unit habitus linguistique (technique + social) et marché ; le performatif fixe la valeur fiduciaire (billet de banque/bitcoin : Urbi et Orbi, Hollande, stagiaire vs manager ouvrant la réunion) grâce à la croyance doxique, l'illusio (ludus) et l'obsequium (Spinoza, 1660 ; Homo academicus, 1984). Prolongements : Le Goût des autres (Bacri) et l'article d'Éric Lucy sur les conditions performatives de l'insulte + nouveau fichier AD Phrases célèbres (6 janvier 2027).",
+    ],
+    modalitesExamen: {
+      session1Date: "Mardi 9 février 2027 (18h00–21h00 — Centre Cnam de Dax · 3 × 1h00)",
+      session2Date: "Avril 2027",
+      duree: "1h00 dédiée au bloc M. Éric Lucy (au sein de l'épreuve PST108 de 3h00)",
+      format: "Analyse clinique d'une situation langagière inédite mais équivalente (dialogue professionnel ou charte/brochure) dans le paradigme « Dire, c'est faire »",
+      optionsAuChoix: [
+        "Choix LIBRE d'une grille principale (déjà très suffisant) ou croisement de deux grilles parmi : 1) Austin & Searle (actes illocutoires, direct/indirect) ; 2) Axel Honneth (reconnaissance, invisibilité figurative/effective) ; 3) Jürgen Habermas (agir communicationnel, 4 actions, entente) ; 4) Pierre Bourdieu (marché linguistique, champ, valeur fiduciaire, illusio, obsequium).",
+        "Bonus possible : Barbara Cassin (perlocutoire / performatif). Hors programme confirmé : Chomsky.",
+      ],
+      recommandationsNotation:
+        "M. Lucy évalue la capacité à « bricoler » rigoureusement une analyse clinique du performatif à partir d'un corpus : suivre le verbatim énoncé par énoncé (si Searle), distinguer direct/indirect, et relier les mots aux statuts, places et conditions sociales du champ.",
+    },
+    consignesOralesProf: [
+      {
+        titre: "Activité Distante libre du 6 janvier 2027 — Poursuite des exercices & nouveau dossier « Phrases célèbres »",
+        typeTravail: "exercice_ad",
+        consigneExacte:
+          "Poursuivre librement les exercices du 24/11 (brochure, verbatim M. Z / Mme C énoncé par énoncé avec le tableau de Cécile, rapport éducatif de Jérémy), disséquer les 10 énoncés du nouveau document « Phrases célèbres.docx » (De Gaulle, Churchill, Fontenoy, Chirac 1995, Macron, Trump, Mélenchon, manager/assistant, Bartleby, Austin) ou déposer dans le forum une situation personnelle (ex. scène d'insulte au travail) analysée au prisme de Bourdieu.",
+        echeance: "Pour les 2 dernières webconférences de M. Lucy (11 et 13 janvier 2027)",
+        modaliteRendu: "Dépôt volontaire dans le forum Moodle pour discussion en direct.",
+        recommandationsProf:
+          "« Il faut s'expérimenter, bricoler ! » Tester une grille (en particulier Bourdieu ou Searle énoncé par énoncé) pour s'entraîner dans les conditions exactes de la sous-épreuve de 1h00.",
+      },
+      {
+        titre: "Lectures & Vidéos recommandées sur Pierre Bourdieu & l'Insulte",
+        typeTravail: "lecture",
+        consigneExacte:
+          "Consulter dans les documents ressources Moodle : 1) Vidéo Apostrophes (B. Pivot) & interview Homo academicus (1984) sur « Ce que parler veut dire » ; 2) Article « L'économie des échanges linguistiques » (Bourdieu, 1977, Langue française n° 34) et chap. « Les rites d'institution » ; 3) Texte sur le film « Le Goût des autres » ; 4) Article d'Éric Lucy « Les conditions sociales de l'efficacité performative de l'insulte » (et « Discussions et reconnaissance en SAMU social »).",
+        echeance: "Vacances de décembre / début janvier 2027",
+        modaliteRendu: "Préparation de la prolongation sur Bourdieu et les rites d'institution en janvier.",
+        recommandationsProf:
+          "Inutile de tout lire intégralement : piocher dans la table des matières de Ce que parler veut dire (200 p.) ou explorer la notion d'entente chez Habermas (La Pensée postmétaphysique) via les synthèses.",
+      },
+    ],
+    syntheseSections: [
+      {
+        numero: "1",
+        titre: "Axel Honneth : Invisibilité Figurative/Effective, Phatique (Malinowski) & Visagéité (Deleuze & Guattari)",
+        points: [
+          {
+            titre: "Invisibilité figurative → effective, Connaître ≠ Reconnaître & Allégorie morale",
+            contenu:
+              "Le performatif dans le langage signifie « reconnais-moi, je te reconnais ». Axel Honneth (Invisibilité : sur l'épistémologie de la reconnaissance, 2005 ; La Société du mépris, 2006) montre comment des dispositifs d'invisibilité figurative (un regard qui passe à travers l'autre, tel le noble devant le serviteur) produisent une invisibilité effective vécue. M. Lucy nuance avec le garçon de café (distingué de Sartre/Valls) : tantôt son invisibilité figurative est mutuellement acceptée pour qu'il travaille tranquillement, tantôt elle le blesse et il multiplie les signes pour exister. Connaître (Erkennen) ≠ reconnaître (Anerkennen, pp. 45–52) : la reconnaissance est une allégorie d'action morale (Kant : limiter son égocentrisme) apprise dès la petite enfance (tour de parole, emphase parentale) dont le manque engendre des traumas durables (quête de célébrité).",
+            auteurs: ["Axel Honneth (2005, 2006)", "Emmanuel Kant", "G.W.F. Hegel"],
+            conceptsCles: ["Invisibilité figurative vs effective", "Connaître ≠ Reconnaître", "Allégorie d'action morale", "3 registres (juridique, affectif, social)"],
+          },
+          {
+            titre: "Dimension phatique (Malinowski), Visagéité (Deleuze & Guattari) & Terrains cliniques",
+            contenu:
+              "Le geste de reconnaissance s'appuie sur le phatique (Bronisław Malinowski, 1925 : discours et rituels sans contenu informatif qui instaurent le lien), l'hexis corporelle (Bourdieu) et la visagéité (Deleuze & Guattari, Mille Plateaux, 1980, p. 210 — cité dans le Support écrit p. 4 : les traits signifiants sont indexés sur des traits de visagéité, sans lesquels le sens resterait indéterminé). Illustrations cliniques : troubles du spectre autistique (difficulté à articuler proposition littérale, phatique et visage ; vulnérabilité à l'ironie ; cartes d'émotions), passage du nom à la fonction, cas vécu de Cécile (directeur disant « bonjour » 3 fois = performatif indirect de non-reconnaissance), ghosting sur les réseaux sociaux, et article d'É. Lucy sur le SAMU social.",
+            auteurs: ["Bronisław Malinowski (1925)", "Gilles Deleuze & Félix Guattari (1980)", "M. Éric Lucy"],
+            conceptsCles: ["Fonction phatique", "Visagéité & Hexis", "Clinique TSA", "Cas Cécile (3 bonjours) & Ghosting"],
+          },
+        ],
+      },
+      {
+        numero: "2",
+        titre: "Atelier Clinique n°1 (Austin / Searle) : Charte (Cécile) & Verbatim M. Z / Mme C (Mylène)",
+        points: [
+          {
+            titre: "3 actes simultanés, Actes indirects, Prétérition & Charte de bonne conduite",
+            contenu:
+              "Rappel du Support écrit (pp. 1–2) : Searle (1973) décompose le langage en acte d'énonciation, acte propositionnel et acte illocutoire (5 catégories : assertifs, directifs, promissifs, expressifs, déclaratifs). Dans Sens et expression (1979), l'acte de langage indirect montre qu'un énoncé peut dire ce qu'il dit ET autre chose (« Monsieur, vous me marchez sur le pied » = assertif direct + directif indirect ; figure littéraire : la prétérition). Sur la Charte de bonne conduite (analysée par Cécile), au-delà d'une lecture promissive (contrat social), c'est la direction qui l'émet : il s'agit d'un déclaratif général managérial renfermant une cascade de sous-directifs (au poids monétaire/fiduciaire indiscutable chez Bourdieu).",
+            auteurs: ["John L. Austin (1962)", "John R. Searle (1973, 1979)"],
+            conceptsCles: ["Actes directs vs indirects", "Prétérition", "Déclaratif général à sous-directifs"],
+          },
+          {
+            titre: "Dissection en direct du Verbatim M. Z (n+2) / Mme C (Salariée) — Énoncés clés 1 à 38",
+            contenu:
+              "Partage d'écran sur l'entretien de nov. 2020 (salariée isolée en télétravail après conflit n+1 et épuisement) : « Bonjour Mme C / Bonjour M. Z » (phatique / déclaratif de place) ; « On va dans mon bureau / Bien, entrez » (directifs de subordination) ; « Il faut, on respecte les distances » (directif sanitaire direct + expressif indirect annonçant la rudesse de l'échange) ; « Cette période est dure, autant que la dernière fois » (assertif direct sur le Covid + déclaratif masqué préparant la rupture) ; Énoncé 37 « Seriez-vous favorable à une rupture conventionnelle ? » (déclaratif masqué « je vous licencie » qui se heurte au statut légal de la salariée → affrontement de deux déclaratifs + reconnaissance juridique chez Honneth) ; Énoncé 38 « Ah d'accord » (expressif direct de sidération, mais piège juridique indirect requalifiable en déclaratif d'accord par le directeur avant qu'elle ne se ressaisisse).",
+            auteurs: ["John R. Searle", "Axel Honneth", "M. Éric Lucy"],
+            conceptsCles: ["Verbatim M. Z / Mme C", "Affrontement de deux déclaratifs (§37)", "Piège expressif → déclaratif (§38)", "Reconnaissance juridique"],
+          },
+        ],
+      },
+      {
+        numero: "3",
+        titre: "Atelier Clinique n°2 (Habermas) : Brochure (Jennifer) & Entente Transcendantale + Format Examen 1h00",
+        points: [
+          {
+            titre: "3 niveaux, 4 actions sur la Brochure & Clarification sur l'« Entente » transcendantale",
+            contenu:
+              "Le Support écrit (pp. 2–4) rappelle les 3 niveaux d'Habermas (agir communicationnel, monde vécu, monde commun), l'apport d'Elizabeth Anscombe (L'Intention, 1957 : la sincérité se mesure dans le destin de l'action) et la validité consensuelle. Jennifer analyse la brochure (distribuée par un directeur « sympathique » dans la salle de repas) selon les 4 actions : stratégique (dessins humoristiques, possessif « notre charte »), normative (respect, collaboration, communication efficace), dramatique (personnages enjoués occultant émotions négatives et désaccords) et téléologique (cohésion et performance). En réponse à Jennifer, M. Lucy précise que chez Habermas (La Pensée postmétaphysique, 1988/1993), l'entente n'est pas un consensus négocié consciemment mais une transcendance qui nous embarque bon gré mal gré dès que nous entrons dans une situation langagière.",
+            auteurs: ["Jürgen Habermas (1981, 1988)", "Elizabeth Anscombe (1957)"],
+            conceptsCles: ["3 niveaux & 4 actions", "Entente transcendantale", "Dé-transcendantalisation", "Validité consensuelle"],
+          },
+          {
+            titre: "Règles officielles de l'examen 1h00 (Lucy) & Orientation entre les 4 grilles",
+            contenu:
+              "Sujet : une situation langagière équivalente (dialogue ou document). Liberté totale de grille : 1 seule grille bien maîtrisée suffit (ou croisement libre de 2 grilles) parmi Austin/Searle (logique d'action, ajustement, direct/indirect — à classer énoncé par énoncé dans l'ordre du dialogue avec le tableau de Cécile), Honneth (reconnaissance/mépris), Habermas (normes/entente) et Bourdieu (pouvoir/domination). Barbara Cassin est un bonus ; Chomsky est hors programme.",
+            auteurs: ["M. Éric Lucy"],
+            conceptsCles: ["Sous-épreuve 1h00 Lucy", "Liberté totale de grille", "Classement chronologique énoncé par énoncé"],
+          },
+        ],
+      },
+      {
+        numero: "4",
+        titre: "Pierre Bourdieu : Marché Linguistique, Valeur Fiduciaire, Illusio, Obsequium & Performatif de l'Insulte",
+        points: [
+          {
+            titre: "Théorie des champs, Habitus linguistique & Valeur fiduciaire (billet de banque / Bitcoin)",
+            contenu:
+              "Équation de référence : (Disposition + Capital) × Champ = Habitus (La Révolution Manet, Collège de France). Le discours (Ce que parler veut dire, Libération 1982 ; L'économie des échanges linguistiques, 1977) naît de la rencontre entre un habitus linguistique (compétence inséparablement technique et sociale) et un marché (formation des prix). Le premier geste analytique consiste toujours à identifier dans quel champ et de quelle place parle l'agent (plusieurs champs coexistent dans une entreprise). Un performatif possède une valeur fiduciaire (comme un billet de banque ou le bitcoin : Urbi et Orbi du Pape, Hollande démonétisant la parole présidentielle, stagiaire ouvrant ironiquement la réunion vs manager obligé d'assumer son prix mais désarmé si l'équipe quitte la salle, comptable accusé de falsifier l'expertise de l'ingénieur).",
+            auteurs: ["Pierre Bourdieu (1977, 1982)"],
+            conceptsCles: ["(Disposition + Capital) × Champ = Habitus", "Marché linguistique", "Valeur fiduciaire & Démonétisation", "Coexistence des champs"],
+          },
+          {
+            titre: "Illusio (doxique), Obsequium (Spinoza / Homo academicus), « Le Goût des autres » & Insulte",
+            contenu:
+              "Les organisations reposent sur un consentement organisé par : (1) l'illusio (latin ludus, jeu : adhésion originaire et croyance doxique — qui va de soi sans démonstration — dans la fiction des règles du jeu, dépassant l'opposition intérêt économique vs désintéressement) ; (2) l'obsequium (emprunté à Spinoza, Tractatus Politicus, 1660, au-delà de Molière : obéissance rituelle indiscutée aux institutions, aux médailles, à la « saine lenteur » universitaire de Homo academicus [1984], au « bon sens » et à la rentabilité) qui fonde la délégation symbolique et les rites d'institution. Illustrations : Le Goût des autres (les comédiens démonétisent le capital économique de Bacri dans leur champ culturel) et l'article d'Éric Lucy sur l'efficacité performative de l'insulte (retourner l'insulte vers l'entente habermassienne).",
+            auteurs: ["Pierre Bourdieu (1979, 1984, 1994)", "Baruch Spinoza (1660)", "M. Éric Lucy"],
+            conceptsCles: ["Illusio & Croyance doxique", "Obsequium & Rites d'institution", "Homo academicus", "Le Goût des autres & Insulte performative"],
+          },
+        ],
+      },
+    ],
+    tableauxComparatifs: [
+      {
+        titre: "Dissection Clinique du Verbatim M. Z / Mme C (Atelier Searle · Direct vs Indirect)",
+        description: "Double lecture commentée en direct par M. Éric Lucy à partir du travail de Mylène (00:52:58 → 01:10:47).",
+        colonnes: ["Énoncé du verbatim", "Acte DIRECT (Searle)", "Acte INDIRECT & Enjeu clinique / juridique"],
+        lignes: [
+          {
+            axe: "§1–2 : « Bonjour Mme C / Bonjour M. Z »",
+            valeurs: [
+              "Déclaratif de place / salutation rituelle.",
+              "Dimension phatique (Malinowski) et reconnaissance minimale de la présence et du statut d'autrui (Honneth).",
+            ],
+          },
+          {
+            axe: "§7 : « Il faut, on respecte les distances »",
+            valeurs: [
+              "Directif (cadre sanitaire Covid, monde → mots).",
+              "Expressif / avertissement indirect annonçant la rudesse et la distance relationnelle (babélisation / visagéité).",
+            ],
+          },
+          {
+            axe: "§9 : « Cette période est dure. Autant que la dernière fois »",
+            valeurs: [
+              "Assertif (mots → monde : description du 2e confinement).",
+              "Déclaratif masqué préparant l'annonce de rupture en réactivant les difficultés passées (« on n'est pas là pour rien »).",
+            ],
+          },
+          {
+            axe: "§37 : « Seriez-vous favorable à une rupture conventionnelle ? »",
+            valeurs: [
+              "Question / Déclaratif masqué (monde → mots).",
+              "Signifie « je vous licencie », mais provoque un affrontement de deux déclaratifs + reconnaissance juridique (Honneth) car le droit exige son accord.",
+            ],
+          },
+          {
+            axe: "§38 : « Ah d'accord » (ton bas, bouche entrouverte)",
+            valeurs: [
+              "Expressif (direction ∅ : sidération, déploration psychique).",
+              "Piège juridique indirect : requalifiable en déclaratif d'accord par le directeur (« vous avez dit d'accord ! ») avant qu'elle ne se ressaisisse.",
+            ],
+          },
+        ],
+      },
+      {
+        titre: "Matrice de Choix des 4 Grilles d'Examen PST108 (Sous-épreuve 1h00 M. Éric Lucy)",
+        description: "Comment sélectionner librement la ou les grilles selon « ce qui nous intéresse » dans la situation d'examen (01:26:59 & 01:57:43).",
+        colonnes: ["Grille théorique", "Question centrale visée", "Concepts opératoires clés pour la copie"],
+        lignes: [
+          {
+            axe: "1. Austin & Searle (+ Vanderveken)",
+            valeurs: [
+              "Logique d'action du langage sur le monde, ajustement mots ↔ monde, écart direct/indirect.",
+              "5 actes illocutoires, direction d'ajustement, sincérité/satisfaction, actes indirects, prétérition (classement énoncé par énoncé).",
+            ],
+          },
+          {
+            axe: "2. Axel Honneth (+ Malinowski, Deleuze)",
+            valeurs: [
+              "Reconnaissance morale, mépris social, visibilité et invisibilité au travail.",
+              "Invisibilité figurative/effective, connaître ≠ reconnaître, 3 registres (sans forcer les 3), phatique, visagéité.",
+            ],
+          },
+          {
+            axe: "3. Jürgen Habermas (+ Anscombe)",
+            valeurs: [
+              "Raison communicationnelle, normes collectives, sincérité de l'action et pari de l'entente.",
+              "3 niveaux (agir comm., monde vécu, monde commun), 4 actions (stratégique, normative, dramatique, téléologique), entente transcendantale.",
+            ],
+          },
+          {
+            axe: "4. Pierre Bourdieu (+ Spinoza)",
+            valeurs: [
+              "Rapports de pouvoir, domination symbolique, légitimité de la place et prix de la parole.",
+              "(Disposition + Capital) × Champ = Habitus, marché linguistique, valeur fiduciaire, illusio (doxique), obsequium, rites d'institution.",
+            ],
+          },
+        ],
+      },
+    ],
+    rectificationsExamen: [
+      {
+        titre: "Ne pas plaquer de force les 3 registres d'Honneth ou les 4 grilles en bloc",
+        erreurCourante:
+          "Croire qu'une bonne copie PST108 doit cocher mécaniquement les 3 registres d'Honneth (juridique, affectif, social) ou appliquer les 4 auteurs sur le même corpus.",
+        rectificationAttendue:
+          "Liberté totale confirmée par M. Lucy : choisir une grille pertinente (déjà très suffisant) ou en croiser deux, et repérer dans le discours quel registre ou concept éclaire effectivement l'enjeu clinique (« bricoler » avec rigueur).",
+        contexte: "PST108 Cours 11 — Réponses à Djamila & Bettina (00:34:00 & 01:28:20)",
+      },
+      {
+        titre: "Classer un verbatim Searle énoncé par énoncé, jamais par paquets thématiques",
+        erreurCourante:
+          "Extraire tous les assertifs ensemble puis tous les directifs ensemble hors de leur enchaînement dialogique.",
+        rectificationAttendue:
+          "Suivre le verbatim énoncé par énoncé dans l'ordre chronologique (avec le tableau de Cécile : catégorie, ajustement, sincérité, satisfaction, direct vs indirect), puis produire un commentaire clinique sur les rapports de statut.",
+        contexte: "PST108 Cours 11 — Méthode Searle sur le verbatim M. Z / Mme C (01:30:14)",
+      },
+      {
+        titre: "Ne pas réduire l'« entente » d'Habermas à un consensus conscient négocié",
+        erreurCourante:
+          "Affirmer qu'il n'y a aucune « entente » habermassienne dès qu'une brochure managériale n'a pas fait l'objet d'un vote ou d'un consensus explicite.",
+        rectificationAttendue:
+          "Rappeler la dimension transcendantale de l'entente chez Habermas (La Pensée postmétaphysique) : elle nous préexiste et s'opère bon gré mal gré dès qu'on accepte d'entrer dans le langage (validité consensuelle ≠ compromis).",
+        contexte: "PST108 Cours 11 — Réponse à Jennifer sur la brochure (01:20:00 → 01:24:34)",
+      },
+      {
+        titre: "Ne pas chercher la force du performatif dans la seule grammaire (Bourdieu)",
+        erreurCourante:
+          "Expliquer qu'une phrase comme « Je déclare la réunion ouverte » ou « La République, c'est moi ! » agit par la seule vertu linguistique de ses mots.",
+        rectificationAttendue:
+          "Avec Bourdieu (Support p. 6), démontrer que ce sont les conditions sociales du champ, la valeur fiduciaire attachée à la place du locuteur, l'illusio et l'obsequium qui confèrent (ou retirent) tout pouvoir aux mots.",
+        contexte: "PST108 Cours 11 — Marché linguistique, stagiaire vs manager (01:48:52 → 01:57:08)",
+      },
+    ],
+    transcriptionIntegraleVerbatim: `— TRANSCRIPTION SÉLECTIVE DES VERBATIMS D'OR & REPÈRES HORODATÉS (2h09m45s · 294 séquences SRT) —
+
+[1. Honneth, Phatique, Visagéité & Art du « Bricolage » Clinique]
+[00:13:51] M. ÉRIC LUCY : « Il y a une différence fondamentale chez Honneth entre connaître et reconnaître : la dimension performative, c'est du reconnaître — tout faire pour montrer moralement à l'autre qu'on lui accorde une existence, dès la petite enfance. »
+[00:20:07] M. ÉRIC LUCY : « Deleuze et Guattari écrivent dans Mille Plateaux que les unités signifiantes du langage resteraient indéterminées si l'auditeur ne guidait ses choix sur le visage de celui qui parle : un chef, une mère, un policier parlent une langue indexée sur des traits de visagéité spécifiques. »
+[00:24:30] M. ÉRIC LUCY (cas vécu de Cécile) : « Un directeur d'agence qui vous dit "bonjour" trois fois dans la même matinée ne peut pas ne pas vous connaître : il produit un performatif indirect qui signifie "aujourd'hui, je ne veux pas vous reconnaître comme sujet, seulement comme fonction". »
+[00:36:19] M. ÉRIC LUCY (réponse à Djamila) : « Quand vous dites "je n'ai pas assez de billes", bienvenue au club ! L'idée n'est pas de faire l'exégèse philosophique d'Honneth, mais d'attraper quelques outils et de bricoler pour produire du sens sur des situations réelles. »
+
+[2. Ateliers Cliniques Searle (Verbatim M. Z / Mme C) & Habermas (Entente Transcendantale)]
+[01:02:28] M. ÉRIC LUCY (énoncé 37 — rupture conventionnelle) : « Sous couvert de demande polie, c'est un déclaratif masqué ("je vous licencie"), mais qui déclenche un affrontement de deux déclaratifs : son statut juridique oblige l'employeur à obtenir le déclaratif d'accord de la salariée — il y a là une forte valeur de reconnaissance juridique. »
+[01:06:34] M. ÉRIC LUCY (énoncé 38 — « Ah d'accord ») : « Directement, c'est un expressif de sidération (ton bas, bouche entrouverte) ; mais sur le plan du droit, indirectement, elle s'engage dans un déclaratif que le directeur peut reprendre contre elle en disant : "Mais vous l'avez déclaré, vous avez dit d'accord !" »
+[01:21:34] M. ÉRIC LUCY (réponse à Jennifer sur Habermas) : « L'entente chez Habermas n'est pas une organisation consciente où l'on décide de se mettre d'accord sur un point : c'est une dimension transcendantale qui nous dépasse — dès qu'on accepte d'entrer dans des situations langagières, quoi qu'il arrive, on est embarqué dans le pari de l'entente. »
+
+[3. Cadrage Officiel de la Sous-épreuve 1h00 Lucy]
+[01:28:20] M. ÉRIC LUCY : « À l'examen, je proposerai une situation langagière équivalente (dialogue ou charte) et je vous laisse totalement libres de la grille de lecture : Austin/Searle, Honneth, Habermas ou Bourdieu. Déjà une seule grille bien maniée, c'est pas mal ! »
+[01:31:02] M. ÉRIC LUCY : « Avec Searle, on ne met pas tous les assertifs ensemble et tous les directifs ensemble : on prend le verbatim énoncé par énoncé dans l'ordre, en discutant le statut des personnes et le jeu entre direct et indirect. »
+
+[4. Pierre Bourdieu : Valeur Fiduciaire, Illusio, Obsequium & Insulte]
+[01:49:50] M. ÉRIC LUCY : « Le stagiaire qui dit "je déclare la réunion ouverte", son discours n'a aucune valeur fiduciaire. Pour le manager, c'est comme un billet de banque ou le bitcoin : ça vaut parce que tout le monde accepte les règles du jeu. Si toute l'équipe répond "non, on s'en va", son performatif est démonétisé et tout s'effondre. »
+[01:58:36] M. ÉRIC LUCY : « Quel auteur choisir selon le support ? Ça dépend de ce qui nous intéresse : les enjeux de pouvoir et de domination, c'est le marché linguistique de Bourdieu ; la logique d'action des mots sur le monde et le direct/indirect, c'est Austin et Searle. »
+[02:07:40] M. ÉRIC LUCY (article sur l'insulte) : « Le propre de l'insulte, c'est du performatif pur : elle ne vaut que si elle atteint l'autre selon des conditions sociales précises. Tout l'enjeu clinique consiste à retourner ce performatif de l'insulte vers une valeur habermassienne d'entente plutôt que vers le mépris. »`,
+    bibliographieCitee: [
+      {
+        titre: "Synthèse Académique Bento — PST108 Cours 11 (M. Éric Lucy · Bloc 1h00 #3/5)",
+        auteur: "M. Éric Lucy & Auditeurs Cnam (Plateforme PST)",
+        annee: "9 décembre 2026",
+        remarque:
+          "Document PDF Bento complet en 5 pages : Axel Honneth (phatique Malinowski, visagéité Deleuze & Guattari, TSA, cas Cécile), atelier Searle (Charte & tableau Verbatim M. Z/Mme C), atelier Habermas (Brochure & entente transcendantale), matrice des 4 grilles pour l'examen 1h00, Pierre Bourdieu (marché linguistique, valeur fiduciaire, illusio, obsequium, Le Goût des autres, insulte) et AD Phrases célèbres.",
+        url: "/docs/PST108_Cours_11_Synthese_Lucy.pdf",
+      },
+      {
+        titre: "Transcription Intégrale Nettoyée & Horodatée — PST108 Cours 11 (M. Éric Lucy)",
+        auteur: "M. Éric Lucy & Auditeurs Cnam",
+        annee: "9 décembre 2026",
+        remarque:
+          "Retranscription intégrale épurée des 294 séquences SRT (2h09m45s, 21 pages) structurée en 6 chapitres chronologiques.",
+        url: "/docs/PST108_Cours_11_Transcription_Complete_Nettoyee.pdf",
+      },
+      {
+        titre: "Support du cours 3 du 17 novembre 2026 PST108 (6 pages)",
+        auteur: "M. Éric Lucy (Cnam Nouvelle-Aquitaine)",
+        annee: "Novembre–Décembre 2026",
+        remarque:
+          "Support écrit officiel commenté en direct le 09/12 : Performatif (Austin), Illocutoire & Prétérition (Searle), Agir communicationnel & Anscombe (Habermas), Visagéité (Deleuze & Guattari) et Marché linguistique / Illusio / Obsequium (Bourdieu & Spinoza).",
+      },
+      {
+        titre: "Mille Plateaux (Capitalisme et schizophrénie 2, p. 210 — Traits de visagéité)",
+        auteur: "Gilles Deleuze & Félix Guattari",
+        annee: "1980 (Éditions de Minuit)",
+        remarque:
+          "Référence majeure du Cours 11 sur l'indexation des signifiants linguistiques sur les traits de visagéité, articulée à la fonction phatique (Malinowski, 1925) et à la clinique des TSA.",
+      },
+      {
+        titre: "La Pensée postmétaphysique & Théorie de l'agir communicationnel",
+        auteur: "Jürgen Habermas (avec Elizabeth Anscombe, L'Intention, 1957)",
+        annee: "1981 / 1988 (trad. 1993)",
+        remarque:
+          "Dé-transcendantalisation du règne de l'intelligible, résistance rusée de la raison communicationnelle, entente transcendantale et sincérité mesurée dans le destin de l'action.",
+      },
+      {
+        titre: "Ce que parler veut dire / L'économie des échanges linguistiques / Homo academicus / Manet, une révolution symbolique",
+        auteur: "Pierre Bourdieu (avec Baruch Spinoza, Tractatus Politicus, 1660)",
+        annee: "1977 / 1982 / 1984 / 2013",
+        remarque:
+          "Équation des champs, habitus linguistique technique et social, valeur fiduciaire, croyance doxique, illusio (ludus), obsequium (Spinoza) et rites d'institution.",
+      },
+      {
+        titre: "Discussions et reconnaissance en SAMU social · Conditions sociales de l'efficacité performative de l'insulte",
+        auteur: "Éric Lucy",
+        annee: "Textes ressources Moodle PST108",
+        remarque:
+          "Deux applications cliniques de terrain de l'enseignant : accueil performatif au SAMU social (Honneth) et retournement de l'insulte vers l'entente (Bourdieu / Habermas).",
+      },
+    ],
+  },
 ];
