@@ -1550,6 +1550,74 @@ export const ESSENTIEL_COURS_DATA: EssentielCoursCard[] = [
     piegeExamen:
       "Contre-sens sanctionnés (Bloc 1h00 Lucy) : 1) Croire qu'il faut plaquer les 3 registres d'Honneth ou les 4 grilles de force (liberté totale, 1 grille solide suffit) ; 2) Regrouper un verbatim Searle par catégories au lieu de le suivre énoncé par énoncé ; 3) Réduire l'entente d'Habermas à un consensus conscient négocié ; 4) Expliquer la force d'un performatif par la seule grammaire en oubliant les conditions sociales du champ, l'illusio et l'obsequium (Bourdieu).",
   },
+  {
+    id: "pst108-s12",
+    unitId: "pst108",
+    seanceId: "pst108-s12",
+    coursNum: 12,
+    badge: "PST108 · Cours 12 (10/12/2026 · V. Marot · Clôture 5/5)",
+    titre: "Dispositifs d'Entretien en Clinique de l'Activité (2/2) : Scheller (2001, La Poste) & Instruction au Sosie (Clot, 1995b, Le Trompettiste)",
+    filConducteur:
+      "Passer de la théorie dialogique (Cours 10) à deux démonstrations cliniques opérationnelles — l'autoconfrontation croisée à La Poste (Scheller, 2001) et l'instruction au sosie du trompettiste (Clot, 1995b) — pour prouver comment la mise à l'épreuve par le dialogue déplace les attributions causales, crée des « résidus transformationnels » et ouvre une Zone de Développement Potentiel (ZDP).",
+    ceQuIlFautSavoir: [
+      "Culture des revues & Méthode de copie : Un même auteur adapte son écriture selon la revue (ex. Travailler, revue de psychodynamique du travail, plus pédagogique et moins jargonneuse que Le Travail humain). En copie d'examen (1h00 Marot), appliquer la gymnastique « 1) Penser → 2) Réfléchir → 3) Écrire » et toujours relier Contexte + Auteur + Concept & sens + Illustration issue des textes (rouleurs de La Poste, trompettiste).",
+      "Étude de cas n°1 — Livia Scheller (2001, Travailler n°6, pp. 71–88) : Face à une commande de La Poste sur l'inaptitude et le recrutement, les cliniciens « retournent la chaussette » (image en négatif) pour analyser la genèse subjective et collective de l'aptitude (posture dialogique / Bakhtine, clinique de l'activité / dispute professionnelle, genre collectif vs style individuel). Dispositif en 3 phases (filmage + choix conjoint → autoconfrontation simple → autoconfrontation croisée titulaire Mme J. / jeune rouleur M. C.).",
+      "Les 4 résultats & 4 fonctions du dialogue chez Scheller : (1) Mémoire collective (astuce des baguettes/réglettes retournées avec codage couleur rose/bleu/jaune/vert) ; (2) Résistance & transformation (double lecture : résistance du réel + résistance dialogique en dispute) ; (3) Résidus transformationnels (excédents durables : postes de facteurs de secteur + scénario négocié aux 35h accepté par la direction) ; (4) Développement collectif. Le chercheur « attrape au vol » l'implicite (pp. 77–78) pour créer du frottement — tout en gardant la lucidité de terrain (« dans le meilleur des cas ! »).",
+      "Étude de cas n°2 — L'Instruction au Sosie (Clot, 1995b, Société française n°53) : Méthode créée par Ivar Oddone (usine Fiat / Turin, années 1970) et déplacée par Clot au Cnam (appuis Henri Wallon sur les aptitudes et Lev Vygotski sur la conscience comme « contact social avec soi-même »). Le psychologue incarne TOUJOURS le sosie (avec intention clinique), tutoie le sujet et explore 4 domaines (tâche, pairs, hiérarchie, organisations formelles & informelles), suivi de la retranscription/analyse écrite par le professionnel (7 étapes vécues par Mme Marot au Cnam : pause d'1 mois et demi, black-out / angle mort).",
+    ],
+    ceQuIlFautRetenir: [
+      "Consigne exacte de l'instruction au sosie (à citer mot pour mot) : « Suppose que je sois ton sosie et que demain je me retrouve en situation de devoir te remplacer dans ton travail. Quelles sont les instructions que tu voudrais me transmettre afin que personne ne s'avise de la substitution ? » — privilégier le « comment » sur le « pourquoi » et le tutoiement réciproque (« je parle de moi en disant tu »).",
+      "Les 7 moments de la vignette du trompettiste doublure (Clot, 1995b) : (1) Situation initiale (doutes/insuffisances) → (2) Instruction au sosie (contraste confiance du collègue vs jugement négatif) → (3) Travail de l'écrit (minimisation & utopie de la perfection) → ★ (4) POINT DE BASCULE : changement de sens & suspension de l'attribution causale → (5) Reprise de la question du sosie sur le matériel → (6) Acceptation d'essayer l'instrument d'un collègue → (7) Expérimentation : disparition des difficultés techniques et retour de l'« excitation d'enfant ».",
+      "Équivalence terminologique confirmée par Mme Marot : « Zone de développement potentiel » (ZDP, traduction Clot), « zone proximale de développement » (ZPD) et « zone de proche développement » désignent exactement le MÊME concept vygotskien.",
+      "Comparatif terrain : l'instruction au sosie (audio seul, souple, faisable en individuel) diffère de l'autoconfrontation croisée vidéo (très coûteuse, exige un climat sécurisé sinon la phase collective échoue) et du bilan de compétences classique (trop conscient/solitaire : sans tiers dialogique, « on ne va pas là où il faudrait aller »).",
+    ],
+    auteursCles: [
+      {
+        nom: "Livia Scheller (2001)",
+        apport: "« L'expérience du travail dans le cadre dialogique » (Travailler n°6, pp. 71–88) : retournement inaptitude → aptitude à La Poste, baguettes retournées, résistance du rouleur M. C. et résidus transformationnels.",
+      },
+      {
+        nom: "Yves Clot (1995b)",
+        apport: "« L'échange avec un “sosie” pour penser l'expérience : un essai » (Société française n°53, pp. 51–55) : double triade vivante, vignette du trompettiste doublure, compétence-sens ↔ compétence-efficience et ZDP.",
+      },
+      {
+        nom: "Ivar Oddone (années 1970, Fiat / Turin)",
+        apport: "Créateur de la méthode d'instruction au sosie en séminaires de formation ouvrière et du découpage en 4 domaines d'expérience professionnelle.",
+      },
+      {
+        nom: "Henri Wallon & André Leroi-Gourhan (cités par Clot, 1995b)",
+        apport: "Wallon : l'usage d'aptitudes éminentes dépend des conflits intérieurs et du destin de vie ; Leroi-Gourhan : « On n'emprunte souvent que ce qu'on se disposait à inventer ».",
+      },
+      {
+        nom: "Mikhaïl Bakhtine (1984) & Lev Vygotski (1930, 1934)",
+        apport: "Bakhtine : polyphonie, exotopie (l'autre reste en dehors de moi) et autorialité ; Vygotski : 3 principes de méthode (processus, genèse, formes fossilisées), conscience comme contact social avec soi-même et ZDP = ZPD.",
+      },
+    ],
+    conceptsCles: [
+      {
+        terme: "Retournement de la commande (inaptitude → aptitude)",
+        definitionCourte: "Geste clinique consistant à « retourner la chaussette » : passer d'une logique « problème » (facteurs d'inaptitude) à l'étude de la genèse subjective et collective de l'aptitude au métier.",
+      },
+      {
+        terme: "Résidus transformationnels (Scheller, 2001)",
+        definitionCourte: "Excédents faisant trace dans l'après-coup d'un dispositif dialogique : nouvelles pratiques et réorganisations durables (postes de facteurs de secteur, scénario collectif des 35h).",
+      },
+      {
+        terme: "Instruction au sosie & Tutoiement (« tu »)",
+        definitionCourte: "Dispositif dialogique en deux temps (oral avec le psychologue-sosie sur 4 domaines + retranscription/analyse écrite) où parler de soi en disant « tu » rend son expérience étrangère et élaborable.",
+      },
+      {
+        terme: "Suspension de l'attribution causale (point de bascule)",
+        definitionCourte: "Moment critique où le trompettiste cesse d'imputer ses difficultés à ses seules insuffisances personnelles, libérant une disponibilité psychique pour envisager d'autres facteurs (le matériel).",
+      },
+      {
+        terme: "Zone de Développement Potentiel (ZDP = ZPD)",
+        definitionCourte: "Espace d'ouverture et de transit (Vygotski / Clot) suscité par le passage interpsychique → intrapsychique → interpsychique qui rend possibles de nouvelles solutions d'action.",
+      },
+    ],
+    piegeExamen:
+      "Contre-sens sanctionnés (Clôture Bloc 1h00 Marot) : 1) Croire que le sosie est un collègue pendant que le psy observe (le sosie est TOUJOURS le psychologue/chercheur) ; 2) Confondre l'« autoconfrontation » au sens large dans Clot 1995b (confrontation à soi par le sosie et l'écrit) avec l'autoconfrontation vidéo croisée ; 3) Idéaliser la transformation organisationnelle en oubliant les conditions de sécurisation du climat (« dans le meilleur des cas ») ; 4) Réciter des concepts sans illustration textuelle précise (rouleurs, baguettes, trompettiste).",
+  },
 
   // ══════════════════════════════════════════════════════════════════════════
   // PST123 — SYNTHÈSE GLOBALE UE & SÉANCE 1

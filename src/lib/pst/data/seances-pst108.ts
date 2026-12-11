@@ -4034,4 +4034,377 @@ Distinction cardinale d’examen : Acte locutoire (le fait matériel et syntaxiq
       },
     ],
   },
+  {
+    id: "pst108-s12",
+    moduleKey: "pst108",
+    moduleLabel: "PST108 — Psychologie du langage et clinique du dialogue",
+    numeroSeance: 12,
+    titre: "Dispositifs d'Entretien en Clinique de l'Activité (2/2) : Scheller (2001) & Instruction au Sosie (Clot, 1995b)",
+    sousTitre:
+      "Clôture du bloc 1h00 Mme Marot (5/5 · 17h) : culture des revues & méthode de copie, autoconfrontation croisée à La Poste (inaptitude → aptitude, réglettes retournées, résidus transformationnels), instruction au sosie (Oddone, 4 domaines, « tu », témoignage Cnam) et vignette du trompettiste (7 moments & ZDP)",
+    enseignant: "Mme Véronique MAROT (Psychologue du travail, chargée d'enseignement Cnam)",
+    dateSeance: "Jeudi 10 décembre 2026 (19h00 – 21h00, Salle 5 - Michel Valton)",
+    format: "presentiel",
+    dureeEnregistrement: "1 h 22 min 00 s (98 séquences SRT utiles)",
+    resumeExecutif: [
+      "Culture des revues scientifiques & méthode d'examen : Un même auteur adapte son discours à la revue où il publie (Travailler, revue de psychodynamique du travail plus pédagogique sans jargon, vs Le Travail humain). Pour la copie d'examen (1h00 Marot), suivre la gymnastique « 1) Penser → 2) Réfléchir → 3) Écrire » en articulant systématiquement Contexte + Auteur + Concept & sens + Illustration issue des textes.",
+      "Étude de cas n°1 — Livia Scheller (2001, Travailler n°6, pp. 71–88) à La Poste : Face à une commande sur le recrutement et la hausse de l'inaptitude, les cliniciens « retournent la chaussette » (image en négatif) pour explorer la genèse subjective et collective de l'aptitude au métier autour de 3 concepts (posture dialogique / Bakhtine, clinique de l'activité / dispute professionnelle & « sujet », genre collectif vs style individuel) et 3 phases (filmage + choix conjoint → autoconfrontation simple → autoconfrontation croisée factrice titulaire Mme J. / jeune rouleur M. C.).",
+      "Les 4 résultats & 4 fonctions du dialogue chez Scheller (2001) : (1) Mémoire collective (astuce des baguettes/réglettes retournées avec codage couleur rose/bleu/jaune/vert) ; (2) Résistance & transformation (double lecture : résistance du réel + résistance dialogique en dispute professionnelle ; épreuves génératrices de ressources en deçà de la souffrance) ; (3) Résidus transformationnels (postes de facteurs de secteur & scénario négocié aux 35h accepté par la direction) ; (4) Développement collectif. Pages 77–78 : le chercheur « attrape au vol » l'implicite pour créer du frottement.",
+      "Lucidité clinique de terrain : Viser la transformation de l'organisation du travail est l'horizon du psychologue, mais Mme Marot rappelle (« Parenthèse : dans le meilleur des cas ! ») que sur le terrain réel, certaines résistances restent verrouillées et qu'un climat dégradé peut rendre impossible toute phase collective.",
+      "Étude de cas n°2 — L'Instruction au Sosie (Yves Clot, 1995b, Société française n°53, pp. 51–55) : Créée par Ivar Oddone à l'usine Fiat (Turin, années 1970) et déplacée par Clot au Cnam (appuis Henri Wallon sur les aptitudes et Lev Vygotski sur la conscience comme « contact social avec soi-même »). Le psychologue est TOUJOURS le sosie (intention clinique), formule la consigne canonique en tutoyant le professionnel (« je parle de moi en disant tu ») et explore 4 domaines (tâche, pairs, hiérarchie, organisations formelles & informelles), suivis de la retranscription et analyse écrite par le professionnel.",
+      "Témoignage clinique vécu & comparatif terrain : Mme Marot détaille les 7 étapes vécues au Cnam (pause d'un mois et demi avant réécoute, angle mort / black-out, « carabistouilles ») et compare l'instruction au sosie (audio seul, souple, faisable en individuel) à l'autoconfrontation croisée vidéo (coûteuse, surtout recherche / grandes entreprises budgétées) et au bilan de compétences classique (trop conscient/solitaire, privé de l'extériorité du tiers dialogique).",
+      "Vignette clinique du trompettiste doublure (Clot, 1995b) & ZDP : Décomposition en 7 moments du développement, avec un point de bascule décisif — la suspension de l'attribution causale (« mes difficultés viennent de mes insuffisances ») — qui libère la reprise de la question du sosie sur le matériel, l'essai d'une trompette plus soufflante et le retour de l'« excitation d'enfant ». Confirmation par Mme Marot de l'équivalence stricte : Zone de développement potentiel (ZDP) = Zone proximale de développement (ZPD) = Zone de proche développement (Vygotski).",
+    ],
+    modalitesExamen: {
+      session1Date: "Février 2027 (épreuve globale 3h00 = 3 × 1h00 — Bloc Marot complet 5/5)",
+      session2Date: "Session 2 selon calendrier officiel Cnam",
+      duree: "1 heure pour la sous-épreuve Mme Véronique Marot (au sein des 3 heures PST108)",
+      format: "Questions ciblées articulant concepts théoriques (C1, C6, C8, C10, C12) et illustrations cliniques issues des textes",
+      optionsAuChoix: [
+        "Appliquer systématiquement la chaîne « Contexte + Auteur + Concept & sens + Illustration concrète » (rouleurs/baguettes de Scheller 2001, panneaux BTP de Duboscq & Clot 2010, trompettiste de Clot 1995b, atelier Flins / Miossec & Simonet 2019).",
+        "Maîtriser la consigne exacte, les 4 domaines et le fonctionnement psychique de l'instruction au sosie ainsi que les 3 phases et 4 effets/résultats de l'autoconfrontation croisée.",
+      ],
+      recommandationsNotation:
+        "Mme Marot valorise explicitement les copies qui citent des exemples précis tirés des articles de la bibliographie officielle (« les rouleurs de La Poste », « le trompettiste ») et qui font preuve de lucidité clinique sur les limites de terrain (sécurisation du climat, « dans le meilleur des cas »).",
+    },
+    consignesOralesProf: [
+      {
+        titre: "Clôture du bloc d'enseignement Mme Marot (17h terminées) & Synthèses Moodle",
+        typeTravail: "lecture",
+        consigneExacte:
+          "Mme Marot clôt ses 5 séances (17h complètes) et indique qu'elle mettra à disposition ses synthèses d'articles sur l'espace cours afin d'aider à la révision des textes denses (notamment Clot 1995b, « très, très compliqué » sur les fonctions du langage).",
+        echeance: "Avant l'examen de février 2027",
+        modaliteRendu: "Révision autonome à partir des synthèses et des articles officiels",
+        recommandationsProf:
+          "Relire impérativement les dialogues des pages 77–78 de Scheller (2001) pour observer les relances du chercheur, ainsi que le cheminement complet du trompettiste dans Clot (1995b).",
+      },
+      {
+        titre: "Bibliographie officielle & Plan du cours PST108 Mme Marot (2026–2027)",
+        typeTravail: "lecture",
+        consigneExacte:
+          "Consolider l'ensemble du parcours des 5 séances (C1 Freud/Golse/Piaget/Vygotski → AD Miossec & Simonet 2019 → C6 Modèles communication/Abric → C8 Palo Alto/Entretiens/Bakhtine → C10 Duboscq & Clot 2010 → C12 Scheller 2001 & Clot 1995b) en s'appuyant sur la bibliographie officielle PST108 2026–2027.",
+        echeance: "Février 2027 (Épreuve PST108 — 3h00)",
+        modaliteRendu: "Préparation directe de la sous-épreuve 1h00 Mme Marot",
+        recommandationsProf:
+          "Ne jamais isoler un concept de son auteur ni de son terrain d'application ; adopter la gymnastique « Penser → Réfléchir → Écrire ».",
+      },
+    ],
+    syntheseSections: [
+      {
+        numero: "1",
+        titre: "Culture des revues scientifiques, lecture ciblée & méthode de copie d'examen",
+        points: [
+          {
+            titre: "L'« effet revue » et l'adaptation de l'adresse éditoriale",
+            contenu:
+              "Un même auteur abordant un même sujet dans deux revues différentes (ex. Travailler, revue de psychodynamique du travail, vs Le Travail humain) adapte ses règles de publication et son niveau de pédagogie. Dans Travailler, Scheller (2001) s'adresse hors cercle fermé de la clinique de l'activité : son exposé y est volontairement plus accessible et moins jargonneux.",
+            auteurs: ["Livia Scheller (2001)"],
+            conceptsCles: ["Stratégie éditoriale", "Revue Travailler", "Le Travail humain"],
+          },
+          {
+            titre: "Relativité de la fiche de lecture orientée",
+            contenu:
+              "Une fiche de lecture cible un objectif précis ; un même article lu avec deux grilles d'intention différentes livrera des matériaux radicalement distincts. Mme Marot assume cibler ce qui éclaire les fonctions du dialogue.",
+            conceptsCles: ["Fiche de lecture orientée", "Culture scientifique"],
+          },
+          {
+            titre: "La gymnastique rédactionnelle exigée par Mme Marot (Examen 1h00)",
+            contenu:
+              "Triple séquence mentale : « 1) Penser → 2) Réfléchir → 3) Écrire ». Chaque concept mobilisé doit déployer 4 maillons : Contexte + Auteur + Concept & son sens + Illustration concrète (prioritairement tirée des textes étudiés — ex. les rouleurs de La Poste chez Scheller ou le trompettiste chez Clot — ou de votre propre pratique).",
+            conceptsCles: ["Chaîne Auteur–Concept–Sens–Illustration", "Exemples textuels"],
+          },
+        ],
+      },
+      {
+        numero: "2",
+        titre: "Étude de cas n° 1 — Livia Scheller (2001) : Retournement de la commande & Dispositif à La Poste",
+        points: [
+          {
+            titre: "Retournement clinique de la commande (« comme une chaussette » / image en négatif)",
+            contenu:
+              "Face à la commande de La Poste formulée en termes de problème (difficultés de recrutement, turnover, hausse de l'inaptitude), les cliniciens de l'activité renversent l'objet : plutôt que d'analyser les facteurs d'inaptitude chez des agents « inaptes », explorer la genèse subjective et collective de l'aptitude au métier (en appui sur les 3 principes de Vygotski 1930 : processus vs objets, explication vs description, formes fossilisées).",
+            auteurs: ["Livia Scheller (2001)", "Lev Vygotski (1930)"],
+            conceptsCles: ["Retournement inaptitude → aptitude", "Demande → Source d'action"],
+          },
+          {
+            titre: "Les 3 concepts centraux : Posture dialogique, Clinique de l'activité & Genre/Style",
+            contenu:
+              "1) Posture dialogique (Mikhaïl Bakhtine, 1984, p. 100) : le dialogue est à la fois outil méthodologique et espace d'interaction ; l'autre doit rester en dehors de moi pour enrichir ce que je ne vois pas. 2) Clinique de l'activité : tensions individu/collectif (qualité de la dispute professionnelle) et reconnaissance de l'autorialité des sujets. 3) Genre (collectif : règles implicites intégrées qu'on n'énonce plus) vs Style (individuel : appropriation singulière face aux contraintes).",
+            auteurs: ["Mikhaïl Bakhtine (1984)", "Yves Clot & Daniel Faïta (2000)"],
+            conceptsCles: ["Posture dialogique", "Autorialité", "Dispute professionnelle", "Genre et Style"],
+          },
+          {
+            titre: "Protocole d'autoconfrontation en 3 phases à La Poste",
+            contenu:
+              "Phase 1 : Observation et filmage des séquences réelles (tri au casier, gestes, décisions) + sous-étape clé du choix conjoint de la séquence avec le collectif volontaire. Phase 2 : Autoconfrontation simple (chaque agent visionne ses images avec le chercheur qui introduit des points de frottement). Phase 3 : Autoconfrontation croisée entre deux pairs — la factrice titulaire Mme J. (22 ans d'ancienneté) et le jeune rouleur M. C. (3 mois, tournant sur tous les quartiers) — pour co-construire une compréhension.",
+            auteurs: ["Livia Scheller (2001)"],
+            conceptsCles: ["Autoconfrontation simple", "Autoconfrontation croisée", "Rouleur vs Titulaire"],
+          },
+        ],
+      },
+      {
+        numero: "3",
+        titre: "Les 4 résultats cliniques & 4 fonctions du dialogue chez Scheller (2001, pp. 77–85)",
+        points: [
+          {
+            titre: "Résultats 1 & 2 — Mémoire collective (baguettes retournées) & Résistance/Transformation",
+            contenu:
+              "1) Mémoire collective : la relance du chercheur (p. 77) fait ressurgir chez Mme J. son invention d'autrefois pour aider les rouleurs : retourner les baguettes/réglettes d'étiquettes au-dessus des cases le vendredi soir avec codage couleur (rose, bleu, jaune, vert) — un côté titulaire, un côté rouleur. 2) Résistance & transformation (double lecture de Mme Marot) : résistance du réel (obstacle qui force l'inventivité) + résistance dialogique entre deux pairs en désaccord (M. C. lève le sourcil puis conteste l'initiation solitaire) ; les épreuves du travail (en deçà de la souffrance) produisent des ressources.",
+            auteurs: ["Livia Scheller (2001)", "Yves Clot"],
+            conceptsCles: ["Baguettes / réglettes retournées", "Résistance & épreuve", "Mémoire collective"],
+          },
+          {
+            titre: "Résultats 3 & 4 — Résidus transformationnels & Développement collectif",
+            contenu:
+              "3) Résidus transformationnels : loin d'un déchet, le résidu (p. 84) est un excédent faisant trace dans l'après-coup — création des postes de facteurs de secteur (suivi des jeunes rouleurs) et scénario collectif négocié lors du passage aux 35 heures (2 nouveaux quartiers, maintien d'un samedi sur deux, défense du titulaire contre la polyvalence). 4) Développement collectif : enraye l'individualisation et la compétition interne, convertit des ajustements isolés en solutions collectives.",
+            auteurs: ["Livia Scheller (2001)"],
+            conceptsCles: ["Résidus transformationnels", "Facteur de secteur", "Développement collectif"],
+          },
+          {
+            titre: "Les 4 fonctions du dialogue (pp. 77–78) & Lucidité clinique de Mme Marot",
+            contenu:
+              "Approfondissement en 4 fonctions : (1) Révélation des tensions prescrit/réel (le chercheur « attrape au vol » l'implicite ou le haussement de sourcil pour mettre de la dispute) ; (2) Moteur de transformation ; (3) Polyphonie bakhtinienne (chaque professionnel apporte une voix unique) ; (4) Impact organisationnel durable. Lucidité clinique (« Parenthèse : dans le meilleur des cas ! ») : sur le terrain réel, toute résistance ne devient pas automatiquement levier de transformation.",
+            auteurs: ["Livia Scheller (2001)", "Mikhaïl Bakhtine"],
+            conceptsCles: ["Relance clinique (« attraper au vol »)", "Polyphonie", "Limites de terrain"],
+          },
+        ],
+      },
+      {
+        numero: "4",
+        titre: "Étude de cas n° 2 — L'Instruction au Sosie (Oddone / Clot, 1995b) & Témoignage vécu",
+        points: [
+          {
+            titre: "Genèse Fiat/Turin (Ivar Oddone) & Appuis théoriques (Wallon, Vygotski)",
+            contenu:
+              "Méthode créée dans les années 1970 par Ivar Oddone (université de Turin) en formation ouvrière à l'usine Fiat, puis déplacée par Yves Clot (1995b, Société française n°53, pp. 51–55) au Cnam pour analyser activité et subjectivité. Appui Henri Wallon : l'usage d'aptitudes même éminentes dépend du destin de vie (passion, scrupules, conflits intérieurs). Appui Lev Vygotski : la conscience est « l'expérience vécue de l'expérience vécue », un contact social avec soi-même.",
+            auteurs: ["Yves Clot (1995b)", "Ivar Oddone", "Henri Wallon", "Lev Vygotski"],
+            conceptsCles: ["Instruction au sosie", "Aptitudes (Wallon)", "Contact social avec soi-même"],
+          },
+          {
+            titre: "Consigne exacte, rôle du psychologue-sosie, 4 domaines & mécanique du « tu »",
+            contenu:
+              "Le sosie est TOUJOURS le psychologue/chercheur (porteur d'une intention clinique). Consigne exacte : « Suppose que je sois ton sosie et que demain je me retrouve en situation de devoir te remplacer dans ton travail. Quelles sont les instructions que tu voudrais me transmettre afin que personne ne s'avise de la substitution ? » Exploration de 4 domaines : (1) Tâche, (2) Pairs, (3) Hiérarchie, (4) Organisations formelles et informelles — en privilégiant le « comment ». Le tutoiement réciproque (« je parle de moi en disant tu ») abaisse les frontières symboliques et indexe une seconde triade vivante rendant l'expérience étrangère.",
+            auteurs: ["Yves Clot (1995b)", "Ivar Oddone"],
+            conceptsCles: ["4 domaines d'Oddone", "Tutoiement (« tu »)", "Double triade vivante"],
+          },
+          {
+            titre: "Double confrontation (oral + écrit) & Témoignage vécu de Mme Marot au Cnam",
+            contenu:
+              "Temps 1 : confrontation à soi (sans affrontement) via le sosie. Temps 2 : le professionnel récupère son enregistrement, le retranscrit et l'analyse par écrit. Mme Marot détaille les 7 confrontations vécues en formation Cnam (choix situation → « tu »/questions → retour à chaud → silence en notant les retours de la promo → réécoute → retranscription → analyse) : un angle mort a déclenché un black-out (« j'ai raconté des carabistouilles ») puis une pause d'un mois et demi avant de pouvoir reprendre la réécoute et élaborer cet angle mort.",
+            auteurs: ["Mme Véronique Marot", "Yves Clot (1995b)"],
+            conceptsCles: ["Double confrontation", "Angle mort / Black-out", "Retranscription"],
+          },
+        ],
+      },
+      {
+        numero: "5",
+        titre: "Vignette du trompettiste doublure (Clot, 1995b), ZDP = ZPD & Comparatif terrain",
+        points: [
+          {
+            titre: "Activité réelle de la doublure & Les 7 moments du développement",
+            contenu:
+              "Premier prix du CNSM de Paris assurant la doublure du premier trompette (prolongement de l'autre sans que le public perçoive le relais) : son activité articule maîtrise instrumentale, attention corporelle (sentir la respiration haute), anticipation, coopération et engagement subjectif. 7 moments : (1) Situation initiale (doutes/insuffisances) → (2) Instruction au sosie (contraste confiance du collègue vs jugement négatif) → (3) Travail de l'écrit (minimisation & utopie de la perfection) → ★ (4) Point de bascule (changement de sens & suspension de l'attribution causale) → (5) Reprise de la question du sosie sur le matériel → (6) Ouverture au collègue → (7) Expérimentation : disparition des difficultés techniques et retour de l'« excitation d'enfant ».",
+            auteurs: ["Yves Clot (1995b)"],
+            conceptsCles: ["Vignette du trompettiste", "Utopie de la perfection", "Suspension de l'attribution causale"],
+          },
+          {
+            titre: "Zone de Développement Potentiel (ZDP = ZPD) & Compétence-sens ↔ Compétence-efficience",
+            contenu:
+              "Mme Marot confirme l'équivalence stricte : « zone de développement potentiel » (Clot), « zone proximale de développement » et « zone de proche développement » désignent exactement le même concept vygotskien. Circuit interpsychique → intrapsychique → interpsychique. Leroi-Gourhan cité par Clot : « On n'emprunte souvent que ce qu'on se disposait à inventer » (avant le changement de sens, la trompette plus soufflante était impensable). Les mots déplacent les obstacles (« naissance de la pensée dans le mot »).",
+            auteurs: ["Lev Vygotski (1934)", "Yves Clot (1995b)", "André Leroi-Gourhan"],
+            conceptsCles: ["ZDP = ZPD", "Compétence-sens ↔ Compétence-efficience", "Naissance de la pensée dans le mot"],
+          },
+          {
+            titre: "Faisabilité terrain : Sosie vs Autoconfrontation vidéo vs Bilan de compétences",
+            contenu:
+              "L'instruction au sosie (audio seul, souple, faisable en entretien individuel avec un paragraphe explicatif) contraste avec l'autoconfrontation croisée vidéo (très coûteuse : équipement, salles, budgets recherche/grandes entreprises ; exposante car elle fait sortir les écarts aux règles → climat sécurisé indispensable sinon la phase collective échoue) et avec le bilan de compétences classique (trop conscient/solitaire : sans tiers dialogique, « on ne va pas là où il faudrait aller »).",
+            auteurs: ["Mme Véronique Marot"],
+            conceptsCles: ["Faisabilité terrain", "Sécurisation du climat", "Tiers dialogique"],
+          },
+        ],
+      },
+    ],
+    tableauxComparatifs: [
+      {
+        titre: "Comparatif clinique terrain des dispositifs d'analyse de l'activité (Cours 12 — Mme Marot)",
+        colonnes: ["Dispositif", "Médiation & Rôle du tiers", "Faisabilité & Coût", "Condition critique / Limite"],
+        lignes: [
+          {
+            axe: "Instruction au sosie (Oddone / Clot 1995b)",
+            valeurs: [
+              "Médiation langagière + tutoiement par le psychologue-sosie, suivie de la retranscription et analyse écrite par le sujet.",
+              "Souple et peu coûteux (audio seul) ; utilisable en entretien individuel (avec un paragraphe explicatif préalable).",
+              "Volontariat explicite requis ; Clot (1995b) parle d'« autoconfrontation » au sens large (à soi par le sosie/écrit, sans vidéo).",
+            ],
+          },
+          {
+            axe: "Autoconfrontation croisée (Clot et al., Scheller 2001)",
+            valeurs: [
+              "Traces vidéo filmées + confrontation entre deux pairs (ex. titulaire Mme J. / rouleur M. C.) puis élargissement au collectif.",
+              "Très coûteux (équipement vidéo, salles adaptées, temps libéré) : surtout recherche ou grandes entreprises budgétées.",
+              "Exposition forte (révéler des écarts aux règles) : si le climat est dégradé, la phase collective est impossible → sécurisation impérative.",
+            ],
+          },
+          {
+            axe: "Bilan de compétences classique",
+            valeurs: [
+              "Entretien individuel réflexif, conscient et analytique centré sur le parcours et les compétences déclarées.",
+              "Dispositif courant et standardisé centré sur la personne seule.",
+              "Seul face à son expérience, « on ne va pas là où il faudrait aller » ; sans l'extériorité du tiers dialogique, les angles morts restent intacts.",
+            ],
+          },
+        ],
+      },
+      {
+        titre: "Les 7 moments du développement dans la vignette du trompettiste (Clot, 1995b)",
+        colonnes: ["Moment clinique", "Matériau recueilli / Événement", "Effet développemental & Concept"],
+        lignes: [
+          {
+            axe: "1. Situation initiale",
+            valeurs: [
+              "Doutes persistants sur ses capacités instrumentales ; difficultés attribuées à ses propres insuffisances.",
+              "Fermeture causale interne ; angoisse de l'efficacité et « fantôme des mauvais moments de stress ».",
+            ],
+          },
+          {
+            axe: "2. Instruction au sosie (oral)",
+            valeurs: [
+              "La confiance explicite du collègue (« je suis rassuré que tu sois là ») contraste avec son jugement négatif sur lui-même.",
+              "Dissonance interpsychique créée par l'adresse au psychologue-sosie (tutoiement, double triade vivante).",
+            ],
+          },
+          {
+            axe: "3. Travail de l'écrit",
+            valeurs: [
+              "En retranscrivant et relisant, il découvre qu'il minimise ses capacités et questionne son rapport à la perfection.",
+              "Passage à l'intrapsychique : dévoilement de « l'utopie de la perfection » comme frein subjectif.",
+            ],
+          },
+          {
+            axe: "★ 4. Changement de sens (Point de bascule)",
+            valeurs: [
+              "Suspension de l'explication automatique (« c'est de ma faute ») ; ouverture à de nouveaux facteurs déjà entendus sans être entendus.",
+              "Causalité vacante : entrée de l'activité dans une zone critique / Zone de Développement Potentiel (ZDP).",
+            ],
+          },
+          {
+            axe: "5. Reprise de la question sur le matériel",
+            valeurs: [
+              "Réactivation après-coup de la question du sosie sur la trompette et l'embouchure, qu'il avait d'abord écartée.",
+              "Choc en retour du commentaire écrit sur une piste technique jusqu'ici impensable.",
+            ],
+          },
+          {
+            axe: "6. Nouveau déplacement (collègue)",
+            valeurs: [
+              "Acceptation de la proposition d'un collègue d'essayer un instrument plus « soufflant », refusée depuis plus de 2 ans.",
+              "Retour à l'interpsychique ; citation de Leroi-Gourhan : « On n'emprunte souvent que ce qu'on se disposait à inventer ».",
+            ],
+          },
+          {
+            axe: "7. Expérimentation & renouveau",
+            valeurs: [
+              "Essai d'une heure : disparition immédiate des difficultés techniques et résurgence de son « excitation d'enfant ».",
+              "Alternance compétence-sens ↔ compétence-efficience ; « naissance de la pensée dans le mot » (Vygotski).",
+            ],
+          },
+        ],
+      },
+    ],
+    rectificationsExamen: [
+      {
+        titre: "Rôle du sosie : toujours le psychologue, jamais un collègue",
+        erreurCourante: "Croire que dans l'instruction au sosie, le sosie est un collègue pendant que le psychologue observe de l'extérieur.",
+        rectificationAttendue:
+          "Faux ! Mme Marot rectifie explicitement en séance : le sosie est TOUJOURS le psychologue / chercheur, parce qu'il intervient avec une intention clinique et méthodologique précise.",
+        contexte: "Échange Q&R avec une auditrice à 01:02:14–01:03:25 (Instruction au sosie, Clot 1995b).",
+      },
+      {
+        titre: "Polysémie du mot « autoconfrontation » dans Clot (1995b)",
+        erreurCourante: "Confondre le mot « autoconfrontation » employé par Clot (1995b) avec le dispositif vidéo d'autoconfrontation croisée.",
+        rectificationAttendue:
+          "Vigilance terminologique : dans Clot (1995b), l'instruction au sosie est qualifiée d'autoconfrontation au sens large (confrontation à soi en deux temps : par le sosie puis par l'écrit/retranscription), sans équipement vidéo.",
+        contexte: "Mise en garde terminologique de Mme Marot à 01:07:26 (comparaison Clot 1995b vs Scheller 2001).",
+      },
+      {
+        titre: "Équivalence stricte ZDP = ZPD = Zone de proche développement",
+        erreurCourante: "Penser que « Zone de développement potentiel » (ZDP) et « Zone proximale de développement » (ZPD) sont deux concepts distincts.",
+        rectificationAttendue:
+          "Mme Marot confirme qu'il s'agit exactement du MÊME concept vygotskien (« zone de développement potentiel », « zone proximale de développement » ou « zone de proche développement » selon les traductions).",
+        contexte: "Conclusion du cours à 01:19:40–01:21:18 (réponse à une question d'auditeur sur Vygotski / Clot 1995b).",
+      },
+      {
+        titre: "Lucidité clinique sur la transformation organisationnelle",
+        erreurCourante: "Affirmer de façon idéalisée que toute résistance ou tout dispositif dialogique aboutit forcément à réorganiser le travail.",
+        rectificationAttendue:
+          "Nuancer avec lucidité (« Parenthèse : dans le meilleur des cas ! ») : la transformation organisationnelle est la visée, mais sur le terrain des résistances verrouillées ou un climat non sécurisé peuvent bloquer la phase collective.",
+        contexte: "Commentaires cliniques de Mme Marot à 00:31:36–00:33:34 et 01:06:01–01:07:26.",
+      },
+      {
+        titre: "Chaîne rédactionnelle obligatoire en copie d'examen 1h00",
+        erreurCourante: "Définir des concepts (genre, style, résidus, ZDP) de manière abstraite sans illustration concrète.",
+        rectificationAttendue:
+          "Toujours appliquer la formule de Mme Marot : Contexte + Auteur + Concept & sens + Illustration issue des textes (ex. les baguettes/réglettes retournées des facteurs de La Poste chez Scheller ; le changement de trompette chez Clot 1995b).",
+        contexte: "Conseil explicite de correction d'examen à 00:21:39–00:23:04.",
+      },
+    ],
+    transcriptionIntegraleVerbatim: `[1. Culture des revues & Retournement clinique de la commande (Scheller, 2001)]
+[00:00:02] MME MAROT : « C'est une revue de psychodynamique du travail [Travailler]. Parfois, vous allez pouvoir retrouver un même auteur avec un même sujet d'article, mais publié dans des revues différentes. Du coup, vous allez trouver une façon d'aborder la problématique qui va être adressée différemment, tout simplement à cause de la revue dans laquelle il a été publié. »
+[00:03:26] MME MAROT : « Le commanditaire dit : "Nous, on a un problème, il faut recruter, les gens ne restent pas, il y a un problème de compétence", il raisonne problème. Le clinicien de l'activité, lui, retourne ça, regarde ça vraiment comme on retournerait — excusez-moi l'image — une chaussette. En fait, comment ça se construit, la compétence ? C'est vraiment une image en négatif, c'est peut-être plus joli que la chaussette. »
+
+[2. Conseils d'examen & Résistance comme levier de transformation]
+[00:21:39] MME MAROT : « Dans les écrits de l'examen, j'aime bien qu'on me donne des exemples issus des textes : dans tel article, il y a l'exemple de tel type de professionnel, par exemple les rouleurs de La Poste... Un, de penser ; deux, de réfléchir ; trois, d'écrire. C'est une gymnastique à prendre : dès qu'il y a un concept, il y a son contexte avec son auteur, le concept, le sens que ça a, et une illustration. »
+[00:29:06] MME MAROT : « Si on ne se confronte pas à quelque chose qui résiste, jamais il n'y aura transformation. Donc par le dispositif dialogique, on instaure quelque chose qui va faire résistance... Quand c'est facile, quand toutes les choses glissent, en fait, on n'est pas actif. Les épreuves du travail — sans aller jusqu'aux épreuves qui vont générer de la souffrance — permettent beaucoup de ressources. »
+[00:31:36] MME MAROT : « Les discussions dans les dispositifs dialogiques laissent des traces durables sous forme de nouvelles pratiques, de nouvelles organisations du travail. Parenthèse : dans le meilleur des cas ! Parfois, dans l'activité du psychologue, on se heurte à une résistance qui est tout sauf un levier de transformation — on ne le voit pas toujours. »
+
+[3. L'art de la relance clinique dans Scheller (pp. 77–78)]
+[00:38:44] MME MAROT : « Le chercheur va tout le temps essayer d'attraper ce qui est dit par le professionnel, mais qui est dit sans être conscient, tellement c'est évident. Le chercheur, lui, il va attraper ça au vol, de façon à pouvoir mettre de la dispute. Et donc là, c'est un frottement : on peut faire autrement, il y a des façons de faire différentes. »
+
+[4. Instruction au sosie : Consigne, tutoiement « tu » & Témoignage vécu de Mme Marot]
+[00:54:35] MME MAROT : « Je parle de moi en disant "tu" à quelqu'un qui me dit "tu" et qui va se faire passer pour moi. Ça, en fait, c'est ce qui va mettre au travail notre expérience. Le but premier de l'instruction au sosie, c'est d'élaborer l'expérience du travail. »
+[00:56:04] MME MAROT : « Moi personnellement [au Cnam], quand j'ai commencé à écouter, je me suis arrêtée. Je l'ai laissé poser et j'ai attendu un mois et demi pour pouvoir m'y remettre. Et quand j'ai réécouté certaines choses, j'ai dit : "C'est pas vrai, j'ai pas dit ça !" Si, j'ai dit ça, c'est enregistré ! [...] Pour moi, il y avait un angle mort, ça a été un black-out, et donc j'ai raconté des carabistouilles. Pouvoir élaborer ensuite sur ces angles morts, c'est bien ce qu'on cherche à faire. »
+[01:04:36] MME MAROT : « En étant seul face à sa propre expérience, on ne va pas là où il faudrait aller. Alors qu'en utilisant ces dispositifs dialogiques, par le truchement d'un tiers — que ce soit le psychologue qui fait le sosie ou les collègues en formation — on passe par quelque chose qui est extérieur à nous et qui va aller là où on ne va pas naturellement, puisque l'on n'est que soi et que l'on n'est pas l'autre. »
+
+[5. Vignette du trompettiste, Point de bascule & Équivalence ZDP = ZPD]
+[01:19:40] MME MAROT : « Il y a vraiment un moment clé de cette suspension de l'explication : "mes difficultés viennent de mes insuffisances", et là, hop, il bascule vers "peut-être qu'il y a d'autres explications". Et là, c'est vraiment le point de bascule. [...] On peut le voir écrit "zone de développement potentiel", "zone proximale de développement", "zone de proche développement" : tout ça, c'est la même chose. »`,
+    bibliographieCitee: [
+      {
+        titre: "Synthèse Académique Bento — PST108 Cours 12 (Mme Véronique Marot · Clôture Bloc 1h00 5/5)",
+        auteur: "Mme Véronique Marot (Plateforme PST)",
+        annee: "10 décembre 2026",
+        remarque:
+          "Document PDF Bento complet en 4 pages équilibrées : culture des revues & méthode de copie, étude de cas Livia Scheller (2001, La Poste), étude de cas instruction au sosie (Oddone / Clot 1995b), témoignage vécu Cnam, comparatif terrain, frise des 7 moments du trompettiste, ZDP = ZPD et panorama intégral du bloc 1h00 Mme Marot (C1–C12).",
+        url: "/docs/PST108_Cours_12_Synthese_Marot.pdf",
+      },
+      {
+        titre: "Transcription Intégrale Nettoyée & Horodatée — PST108 Cours 12 (Mme Véronique Marot)",
+        auteur: "Mme Véronique Marot & Auditeurs Cnam",
+        annee: "10 décembre 2026",
+        remarque:
+          "Retranscription intégrale épurée des 98 séquences SRT utiles (1h22m00s, 8 pages) structurée en 5 chapitres chronologiques.",
+        url: "/docs/PST108_Cours_12_Transcription_Complete_Nettoyee.pdf",
+      },
+      {
+        titre: "L'expérience du travail dans le cadre dialogique",
+        auteur: "Livia Scheller",
+        annee: "2001 (Travailler, n° 6, pp. 71–88)",
+        remarque:
+          "Article central de la première partie du cours : retournement inaptitude → aptitude à La Poste, 3 principes de Vygotski (1930), autoconfrontation croisée titulaire Mme J. / rouleur M. C. (pp. 77–84), baguettes retournées, résistance et résidus transformationnels (facteurs de secteur & 35h).",
+      },
+      {
+        titre: "L'échange avec un « sosie » pour penser l'expérience : un essai",
+        auteur: "Yves Clot",
+        annee: "1995b (Société française, n° 53, pp. 51–55)",
+        remarque:
+          "Article central de la seconde partie du cours : méthode d'Ivar Oddone (Fiat / Turin), 4 domaines, appuis Henri Wallon, Lev Vygotski et André Leroi-Gourhan, vignette du trompettiste doublure, compétence-sens ↔ compétence-efficience et ZDP.",
+      },
+      {
+        titre: "Plan officiel du cours PST108 (17h) & Bibliographie officielle PST108 (2026–2027)",
+        auteur: "Mme Véronique Marot (Cnam)",
+        annee: "2026–2027",
+        remarque:
+          "Documents de cadrage officiel couvrant l'ensemble des 5 séances du bloc 1h00 (ouvrages Abric, Bakhtine, Boutet, Clot, Roger, Vergnaud, Watzlawick ; chapitres Miossec & Simonet ; articles Bonnefond, Cahour & Licoppe, Clot, Duboscq & Clot, Faïta, Pham Quang, Scheller, Yvon & Clot).",
+      },
+    ],
+  },
 ];

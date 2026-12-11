@@ -4123,4 +4123,44 @@ export const PST108_OFFICIAL_RESOURCES: Pst108OfficialResource[] = [
       "Lucy, É. (2026). Retranscription complète nettoyée du Cours 11 de PST108 (9 décembre 2026). Cnam Nouvelle-Aquitaine.",
     tags: ["Lucy", "Transcription intégrale", "Cours 11", "Honneth", "Searle", "Habermas", "Bourdieu", "PDF"],
   },
+  {
+    id: "res-marot-cours-12-synthese-scheller-sosie",
+    category: "article_prof",
+    categoryLabel: "Synthèse académique de cours (PDF)",
+    prof: "Mme Véronique MAROT",
+    title: "PST108 — Cours 12 (10/12/2026) — Synthèse Académique : Scheller (2001, La Poste) & Instruction au Sosie (Clot, 1995b, Le Trompettiste)",
+    authors: "Mme Véronique Marot (Synthèse structurée CNAM · Clôture Bloc 1h00 #5/5)",
+    year: "Décembre 2026",
+    sourceOrPublisher: "Cnam / PST108",
+    localFile: "Downloads/PST108_Cours_12_Synthese_Marot.pdf",
+    url: "/docs/PST108_Cours_12_Synthese_Marot.pdf",
+    platformNotice: "Synthèse académique Bento de clôture du bloc Marot (4 pages équilibrées, PDF)",
+    description:
+      "Synthèse académique Bento complète en 4 pages de la 5e et dernière séance du bloc d'examen 1h00 de Mme Véronique Marot (10 décembre 2026, 1h22, Salle 5) : culture des revues (Travailler vs Le Travail humain), méthode de copie d'examen (Penser → Réfléchir → Écrire, Contexte + Auteur + Concept + Illustration), étude de cas Livia Scheller (2001, La Poste : retournement inaptitude → aptitude, 3 concepts, 3 phases, 4 résultats dont baguettes/réglettes retournées et résidus transformationnels, 4 fonctions du dialogue & relances pp. 77–84, lucidité clinique), étude de cas Instruction au sosie (Oddone / Fiat, Clot 1995b, Wallon, Vygotski, consigne canonique, 4 domaines, mécanique du « tu », témoignage vécu Cnam en 7 étapes, comparatif terrain), vignette du trompettiste doublure en 7 moments (suspension de l'attribution causale, ZDP = ZPD, Leroi-Gourhan) et panorama intégral du bloc 1h00 Mme Marot (C1–C12).",
+    keyTakeaway:
+      "Document de clôture indispensable pour la sous-épreuve 1h00 Mme Marot : fournit les deux études de cas cliniques phares à citer en copie (La Poste / Scheller et le trompettiste / Clot), la consigne exacte du sosie et la checklist des 5 séances.",
+    apa7Citation:
+      "Marot, V. (2026). Cours 12 PST108 : Dispositifs d'entretien en clinique de l'activité (2/2) — Livia Scheller (2001) et l'instruction au sosie (Yves Clot, 1995b) (Synthèse Bento). Cnam.",
+    tags: ["Marot", "Cours 12", "Scheller", "La Poste", "Résidus transformationnels", "Instruction au sosie", "Oddone", "Clot 1995b", "Trompettiste", "ZDP", "Synthèse PDF"],
+  },
+  {
+    id: "res-marot-cours-12-transcription-scheller-sosie",
+    category: "etude_cas",
+    categoryLabel: "Transcription intégrale nettoyée (PDF)",
+    prof: "Mme Véronique MAROT",
+    title: "PST108 — Cours 12 (10/12/2026) — Transcription Intégrale Nettoyée & Horodatée (1h22m00s)",
+    authors: "Mme Véronique Marot & Auditeurs Cnam",
+    year: "Décembre 2026",
+    sourceOrPublisher: "Cnam / PST108",
+    localFile: "Downloads/PST108_Cours_12_Transcription_Complete_Nettoyee.pdf",
+    url: "/docs/PST108_Cours_12_Transcription_Complete_Nettoyee.pdf",
+    platformNotice: "Transcription intégrale nettoyée (8 pages, 98 séquences SRT utiles, PDF)",
+    description:
+      "Retranscription intégrale et nettoyée des 98 séquences SRT utiles du cours présentiel du jeudi 10 décembre 2026 (Salle 5 - Michel Valton, 1h22m00s, 8 pages) structurée en 5 chapitres chronologiques incluant l'analyse complète de Scheller (2001), les échanges sur les baguettes/réglettes de casier, le témoignage clinique vécu de Mme Marot sur l'instruction au sosie au Cnam, les Q&R terrain et les 7 moments de la vignette du trompettiste (Clot, 1995b).",
+    keyTakeaway:
+      "Archive horodatée intégrale de la séance de clôture du bloc 1h00 Mme Marot, fidèle à chaque nuance orale et conseil d'examen.",
+    apa7Citation:
+      "Marot, V. (2026). Retranscription complète nettoyée du Cours 12 de PST108 (10 décembre 2026). Cnam.",
+    tags: ["Marot", "Transcription intégrale", "Cours 12", "Scheller", "Instruction au sosie", "Trompettiste", "PDF"],
+  },
 ];
