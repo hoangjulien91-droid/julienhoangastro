@@ -1043,4 +1043,44 @@ export const PST123_OFFICIAL_RESOURCES: Pst123OfficialResource[] = [
       "Lagabrielle, C. (2026). Retranscription intégrale épurée du Cours 11 de PST123 (8 décembre 2026). Cnam Nouvelle-Aquitaine.",
     tags: ["Transcription", "Horodatage", "Lagabrielle", "Cours 11", "Orientation", "RIASEC", "Super", "PDF"],
   },
+  {
+    id: "res-pst123-s12-synthese-pdf",
+    category: "sociologie_travail",
+    categoryLabel: "Synthèse Académique Bento (5 pages)",
+    authorFilter: "Weber / Travail",
+    title: "Synthèse Académique Bento — Séance 12 (11/12/2026) : Modèles Déterministes (Super/IPCA, Levinson, Riverin-Simard) & Dispositifs d'Orientation (ADVP, BC, Lhotellier, Récits de Vie)",
+    authors: "Pr. Christine Lagabrielle & Auditeurs Cnam (Cnam Nouvelle-Aquitaine)",
+    year: "2026",
+    sourceOrPublisher: "Webconférence BigBlueButton PST123 + 4 PDF ressources officielles",
+    localFile: "public/docs/PST123_Cours_12_Synthese_Lagabrielle.pdf",
+    url: "/docs/PST123_Cours_12_Synthese_Lagabrielle.pdf",
+    seanceNumber: "Séance 12",
+    description:
+      "Synthèse académique Bento complète en 5 pages de la 2e séance PST123 de Pr. Christine Lagabrielle (11 décembre 2026, 1h38) enrichie de ses 4 documents directement associés : confirmation de l'examen 3 questions (Dr. Prisca Lutumba), débriefing complet de l'AD IPCA (Dupont, Gingras & Tétreau 1991 ; 4 stades/12 sous-stades de Super, minicycles, cas clinique Mansour ESN, Évelyne Fouquereau), Levinson (40 hommes), Neugarten (mitan de vie), Riverin-Simard (786 adultes, 3 planètes), 3e approche (transitions/chaos) & Marcelle Gingras (2005 : Super, Gysbers, Vondracek, Patton & McMahon), approche prédictive KSAOs (Big Five, Botteman, Chomsky/Le Boterf, Facteur G/cubes de Kohs), méthode éducative ADVP (Pelletier/Bujold/Noiseux), Bilan de compétences (Lemoine) & 14 processus psychologiques (Gaudron & Croity-Belz 2005 dont Vonthron & Lagabrielle 2003), typologie des 6 entretiens, manifeste « Tenir conseil » (Alexandre Lhotellier 2004) et récits de vie (Ricœur, Clot, Bertaux, Voyer).",
+    keyTakeaway:
+      "Complète intégralement le bloc Pr. Lagabrielle en PST123 en articulant les 3 paradigmes de l'orientation, toute la « trousse à outils » opérationnelle et les 4 articles de référence à citer en copie d'examen.",
+    apa7Citation:
+      "Lagabrielle, C. (2026). Cours 12 PST123 : Modèles déterministes adultes et dispositifs d'orientation professionnelle (IPCA, Gingras, Gaudron & Croity-Belz, Lhotellier) (Synthèse Bento). Cnam Nouvelle-Aquitaine.",
+    tags: ["Lagabrielle", "Cours 12", "IPCA", "Super", "Levinson", "Riverin-Simard", "Gingras", "KSAOs", "Facteur G", "ADVP", "Bilan de compétences", "Gaudron & Croity-Belz", "Lhotellier", "Récits de vie", "Synthèse PDF"],
+  },
+  {
+    id: "res-pst123-s12-transcription-pdf",
+    category: "sociologie_travail",
+    categoryLabel: "Retranscription Intégrale Épurée (13 pages)",
+    authorFilter: "Weber / Travail",
+    title: "Retranscription Intégrale Épurée — Séance 12 (11 décembre 2026, 1h38m31s)",
+    authors: "Pr. Christine Lagabrielle & Auditeurs Cnam",
+    year: "2026",
+    sourceOrPublisher: "Webconférence BigBlueButton PST123",
+    localFile: "public/docs/PST123_Cours_12_Transcription_Complete_Nettoyee.pdf",
+    url: "/docs/PST123_Cours_12_Transcription_Complete_Nettoyee.pdf",
+    seanceNumber: "Séance 12",
+    description:
+      "Retranscription intégrale et nettoyée des 205 séquences SRT (1h38m31s, 13 pages) structurée en 5 chapitres chronologiques incluant l'annonce examen (Prisca Lutumba), le débriefing de l'IPCA et le cas Mansour (ESN), les anecdotes de terrain (Gaz de Bordeaux, André Botteman et la mobylette, photolangage, étudiante aveugle guide touristique, Conseil régional Poitou-Charentes) et le parallèle entre récits de vie et Yves Clot.",
+    keyTakeaway:
+      "Archive horodatée intégrale de la seconde séance PST123 de Pr. Lagabrielle, fidèle à chaque nuance clinique et échange avec les auditeurs.",
+    apa7Citation:
+      "Lagabrielle, C. (2026). Retranscription intégrale épurée du Cours 12 de PST123 (11 décembre 2026). Cnam Nouvelle-Aquitaine.",
+    tags: ["Transcription", "Horodatage", "Lagabrielle", "Cours 12", "IPCA", "ADVP", "Bilan de compétences", "Récits de vie", "PDF"],
+  },
 ];

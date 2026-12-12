@@ -2388,6 +2388,74 @@ export const ESSENTIEL_COURS_DATA: EssentielCoursCard[] = [
     piegeExamen:
       "Contre-sens sanctionnés : 1) Opposer de façon absolue approches différentielles et développementales (elles sont complémentaires en pratique) ; 2) Appliquer le modèle de Donald Super de manière strictement linéaire sans évoquer les boucles, retours en exploration et turning points (Hughes) ; 3) Dégainer tests de personnalité ou graphologie pour tout recrutement au mépris de la validité prédictive contextualisée ; 4) Évaluer une formation par les seuls questionnaires de satisfaction (happy sheets) sans mesurer apprentissages, transfert à froid ni contexte organisationnel.",
   },
+  {
+    id: "pst123-s12",
+    unitId: "pst123",
+    seanceId: "pst123-s12",
+    coursNum: 12,
+    badge: "PST123 · Cours 12 (11/12/2026 · Pr. C. Lagabrielle)",
+    titre: "Modèles Déterministes Adultes (Super/IPCA, Levinson, Riverin-Simard) & Dispositifs d'Orientation (KSAOs, ADVP, Bilan de Compétences, Entretiens, Récits de Vie)",
+    filConducteur:
+      "Achever les modèles de carrière (des approches déterministes par âge aux modèles transitionnels/systémiques et au chaos de carrière) et déployer la « trousse à outils » clinique et éducative du psychologue de l'orientation (prédiction KSAOs/Facteur G, ADVP, Bilan de compétences, entretiens « Tenir conseil » et récits de vie).",
+    ceQuIlFautSavoir: [
+      "Modèles déterministes adultes & AD IPCA : Élaborés dans les années 1970–1980 (indexés sur l'âge biologique), ils rompent avec l'« âge adulte étalon » figé. L'IPCA (Dupont, Gingras & Tétreau, 1991 ; adapté de l'ACCI de Super, 1988 : 60 items en 4 stades × 3 sous-stades + item 61 sur le changement → minicycles ; étalonnage N = 1 414 AFPA) s'interprète toujours cliniquement (cas Mansour en ESN anglo-saxonne : score « désengagement » = quête d'innovation/sens, non ralentissement). Compléments : Daniel Levinson (40 hommes, The Seasons of a Man's Life, alternance stabilité/transitions), Bernice Neugarten (mitan de vie 40–45 ans, frises), Danielle Riverin-Simard (786 adultes québécois, 3 temporalités, métaphore des 3 planètes) et 3e approche contemporaine (transitions, chaos de carrière, réussite subjective ; Gingras 2005 : Niles 10 facteurs, Savickas, Hall, Gysbers, Vondracek, Patton & McMahon).",
+      "Approche prédictive (KSAOs) & Méthode éducative ADVP : Dans le paradigme prédicteur–critère, distinguer tests (aptitudes cognitives : mémoire, logique, célérité perceptive, cubes de Kohs → Facteur G = prédicteur le plus robuste de la performance) et questionnaires/échelles (personnalité Big Five/OCEAN, intérêts Dewey/Claparède/Vrignaud/Bernaud & André Botteman « la mobylette », valeurs Schwartz/Perron ; compétences Chomsky/Gilbert/Le Boterf/Parlier, actualisées en situation). À l'opposé, l'ADVP (Pelletier, Bujold & Noiseux, Univ. Laval) passe d'une logique diagnostique à une logique éducative sur temps long (dès le collège vs Parcoursup) en 4 étapes avec allers-retours : Exploration (enquêtes, photolangage) → Cristallisation (tri/gril réalités) → Spécification (tamis marché/faisabilité) → Réalisation.",
+      "Bilan de compétences (Loi 1991, Claude Lemoine) & 14 processus psychologiques (Gaudron & Croity-Belz, 2005) : Dispositif en 3 phases (Préliminaire : volontariat strict, analyse demande, contrat & confidentialité ; Investigation : parcours, tests avec accord dont QMA d'Aubret, analyse conjointe ; Conclusion : synthèse écrite valorisante + axes de progrès). Gaudron & Croity-Belz (2005) synthétisent les processus liés au rapport à soi (estime de soi Lévy-Leboyer, SEP/agentivité Bandura & François, LOC/norme d'internalité Beauvois & Castra, emprise analytique Lemoine, double transaction Dubar, portefeuille Aubret) et au milieu social (Revuz, Pralong/Clot, système des activités Curie/Roques, étude Vonthron & Lagabrielle 2003 sur l'ACCI en BC, Saint-Jean/Mias, Castra & Valls, 4 stades inconscients Clavier).",
+      "Typologie des entretiens, « Tenir conseil » (Lhotellier, 2004) & Récits de vie : Maîtriser les 6 formats (non directif Rogers, semi-directif, directif/structuré le plus valide scientifiquement, conseil/CEP, explicitation Vermersch pour VAE, positionnement AFPA vs Poitou-Charentes). Alexandre Lhotellier (2004) critique la prescription experte (Piéron 1954) : « conseiller, c'est tenir conseil, délibérer pour agir » selon 3 axes (communication dialogique Bakhtine/Varela, travail du temps, travail du sens de l'histoire-récit à l'histoire-problème). Enfin, les récits de vie (Ricœur, Bertaux, Voyer pour les intermittents ; parallèle avec Yves Clot sur ce qu'on ne dit pas → plusieurs séances) suivent 6 étapes dont la frise temporelle et la mise en cohérence.",
+    ],
+    ceQuIlFautRetenir: [
+      "Confirmation Examen PST123 (00:01:01–00:02:45) : Dr. Prisca Lutumba reprend la coordination générale de l'UE ; accord de principe pour 3 questions correspondant aux 3 grandes sections du programme (métier/outils, identité, grands secteurs — confirmation officielle à venir).",
+      "Preuve empirique majeure à citer en copie : Vonthron & Lagabrielle (2003, dans Gaudron & Croity-Belz 2005, p. 109) montrent via l'ACCI avant/après bilan de compétences que les préoccupations d'exploration diminuent nettement tandis que l'établissement et le maintien deviennent prioritaires.",
+      "Formules d'or pour la copie : « Conseiller, c'est tenir conseil, délibérer pour agir, et non pas donner des conseils » (Lhotellier, 2004) ; « The career is dead — Long live the career » (Hall et al., 1996, dans Gingras 2005) ; « Dans les récits individuels, comme chez Clot pour l'activité, il y a aussi ce que je ne dis pas et ce que j'aurais voulu dire » (Pr. Lagabrielle).",
+      "Vigilance déontologique et critique : ne jamais réduire le BC à l'inculcation de la norme d'internalité (risque excluant pour les publics en échec, Beauvois 1984 / Castra 1996), vérifier le caractère volitif, restituer conjointement les tests et combiner les méthodes en « trousse à outils ».",
+    ],
+    auteursCles: [
+      {
+        nom: "Donald Super (1957–1996), Daniel Levinson (1978), Bernice Neugarten & Danielle Riverin-Simard (1984)",
+        apport: "Modèles déterministes du développement adulte : 4 stades/12 sous-stades (ACCI/IPCA), saisons de la vie (40 hommes), mitan de vie (40–45 ans, frises) et voyage interplanétaire (786 adultes, 3 temporalités).",
+      },
+      {
+        nom: "Marcelle Gingras (2005), Mark Savickas, Vondracek & Patton / McMahon (1999)",
+        apport: "Orientation tout au long de la vie (PTO, pp. 115–128) : 10 facteurs de Niles, adaptabilité (Savickas), approche contextuelle développementale (Vondracek) et théorie des systèmes (Patton & McMahon).",
+      },
+      {
+        nom: "Denis Pelletier, Charles Bujold & Gilles Noiseux (ADVP) · André Botteman & Jean-Luc Bernaud",
+        apport: "ADVP (logique éducative sur temps long en 4 étapes, Univ. Laval) ; psychométrie, intérêts professionnels (« la mobylette », Botteman) et Facteur G cognitif.",
+      },
+      {
+        nom: "Claude Lemoine (2002), Jean-Philippe Gaudron & Sylvie Croity-Belz (2005) · Anne-Marie Vonthron & Christine Lagabrielle (2003)",
+        apport: "Bilan de compétences en 3 phases et « emprise analytique » (Lemoine) ; revue des 14 processus psychologiques en jeu dans le BC (PTO, pp. 101–114) dont l'évolution des préoccupations de carrière (ACCI).",
+      },
+      {
+        nom: "Alexandre Lhotellier (2004), Pierre Vermersch, Paul Ricœur & Daniel Bertaux",
+        apport: "« Tenir conseil n'est pas donner des conseils » (critique de Piéron 1954, 3 axes) ; entretien d'explicitation (VAE) ; identité narrative et récits de vie (mise en cohérence des intermittents, Voyer).",
+      },
+    ],
+    conceptsCles: [
+      {
+        terme: "IPCA / ACCI & Minicycles (Super / Dupont, Gingras & Tétreau)",
+        definitionCourte: "Inventaire de 60 items (4 stades × 3 sous-stades) + item 61 sur le changement ; permet d'identifier les tâches développementales et les retours en exploration lors des transitions.",
+      },
+      {
+        terme: "Facteur G & Paradigme Prédicteur–Critère (KSAOs)",
+        definitionCourte: "Facteur général cognitif issu des tests d'aptitudes (logique, mémoire, célérité, Kohs), prédicteur le plus robuste de la performance pro, à distinguer des questionnaires d'intérêts/personnalité.",
+      },
+      {
+        terme: "Méthode ADVP (4 étapes éducatives)",
+        definitionCourte: "Activation du Développement Vocationnel et Personnel (Exploration, Cristallisation, Spécification, Réalisation) centrée sur l'implication du sujet sur un temps long.",
+      },
+      {
+        terme: "Emprise analytique (Lemoine) & Norme d'internalité (Beauvois/Castra)",
+        definitionCourte: "Boucle d'auto-attention rendant le bénéficiaire analyste de son BC (Lemoine) vs risque idéologique de culpabiliser les publics en échec en sur-valorisant les causes internes.",
+      },
+      {
+        terme: "Tenir conseil (Lhotellier, 2004) & Identité narrative (Ricœur)",
+        definitionCourte: "Délibération dialogique co-construisant un agir sensé (histoire-récit → histoire-problème) contre le verdict d'expert ; mise en cohérence biographique par les récits de vie.",
+      },
+    ],
+    piegeExamen:
+      "Contre-sens sanctionnés : 1) Interpréter littéralement un score IPCA sans écoute clinique (ex. lire le score de Mansour comme un « ralentissement de fin de carrière » plutôt qu'une quête d'innovation) ; 2) Confondre tests d'aptitudes (Facteur G, bonne/mauvaise réponse) et questionnaires/échelles (personnalité, intérêts, valeurs) ; 3) Confondre « tenir conseil » (délibération dialogique autonomisante, Lhotellier) et « donner des conseils » (prescription/verdict à la Piéron 1954) ; 4) Oublier la critique psychosociale de la norme d'internalité en bilan de compétences (Beauvois / Castra).",
+  },
 
   // ══════════════════════════════════════════════════════════════════════════
   // PST120 — SYNTHÈSE GLOBALE UE

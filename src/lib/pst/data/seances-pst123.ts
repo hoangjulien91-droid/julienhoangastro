@@ -3640,4 +3640,341 @@ export const SEANCES_PST123: SeanceCoursItem[] = [
       },
     ],
   },
+  {
+    id: "pst123-s12",
+    moduleKey: "pst123",
+    moduleLabel: "PST123 — Le psychologue, le travail et l'emploi",
+    numeroSeance: 12,
+    titre: "Modèles Déterministes Adultes (Super/IPCA, Levinson, Riverin-Simard) & Dispositifs d'Orientation (KSAOs, ADVP, BC, Entretiens, Récits de Vie)",
+    sousTitre:
+      "Secteur Orientation professionnelle (2/2) : cadrage examen 3 questions (Prisca Lutumba), débriefing AD IPCA, modèles déterministes vs transitions/chaos (Gingras 2005), KSAOs/Facteur G, ADVP, Bilan de compétences (Gaudron & Croity-Belz 2005), posture « Tenir conseil » (Lhotellier 2004) et récits de vie",
+    enseignant: "Pr. Christine LAGABRIELLE (Professeure de Psychologie du Travail)",
+    dateSeance: "Vendredi 11 décembre 2026 (18h00 – 19h30)",
+    format: "webconference",
+    dureeEnregistrement: "1 h 38 min 31 s (205 séquences SRT)",
+    resumeExecutif: [
+      "Organisation & confirmation examen PST123 : Dr. Prisca Lutumba reprend la coordination générale de l'UE ; accord de principe (soumis aux collègues) pour 3 questions correspondant aux 3 grandes sections du programme (métier/outils, identité, grands secteurs).",
+      "Débriefing AD IPCA & Modèles déterministes de Donald Super : Inventaire des Préoccupations de Carrière (Dupont, Gingras & Tétreau, 1991 ; adapté de l'ACCI 1988 : 60 items en 4 stades × 3 sous-stades + item 61 sur le changement → minicycles ; étalonnage AFPA N = 1 414). Mise en garde contre la lecture littérale des scores via le cas clinique en direct de Mansour (ESN anglo-saxonne : score « désengagement » traduisant une quête d'innovation/sens vers RH/QVT) et référence à Évelyne Fouquereau (transition retraite, ateliers Gaz de Bordeaux).",
+      "Levinson, Neugarten, Riverin-Simard & 3e approche (Transitions / Chaos de carrière) : Daniel Levinson (40 hommes, The Seasons of a Man's Life, alternance stabilité/transitions), Bernice Neugarten (mitan de vie 40–45 ans & frises), Danielle Riverin-Simard (786 adultes québécois, 3 temporalités présent/−5 ans/+5 ans, voyage interplanétaire) ; sortie contemporaine des âges vers les événements/transitions et le chaos vocationnel (réussite devenue subjective) — enrichi par Marcelle Gingras (2005 : 10 facteurs de Niles, Savickas, Hall, Gysbers, Vondracek, Patton & McMahon).",
+      "Dispositif 1 — Approche prédictive (Paradigme Prédicteur–Critère / KSAOs) : 4 familles de prédicteurs — Personnalité (Holland, Big Five/OCEAN, Jean-Luc Bernaud), Intérêts (Dewey/Claparède, Vrignaud/Bernaud, André Botteman & l'anecdote de la mobylette en mission locale ; valeurs Schwartz/Perron), Compétences (Chomsky 1972, Gilbert, Le Boterf, Parlier, EVECOS ; actualisées en situation ; vigilance sur soft skills/habiletés) et Aptitudes cognitives (mémoire, logique, célérité perceptive, cubes de Kohs → Facteur G = prédicteur le plus robuste ; IPV).",
+      "Dispositif 2 — Méthode ADVP (Pelletier, Bujold & Noiseux, Univ. Laval) : Passage d'une logique diagnostique à une logique éducative sur temps long (dès le collège vs urgence Parcoursup) en 4 étapes non linéaires : Exploration (enquêtes métiers, photolangage), Cristallisation (tri/gril des réalités familiales), Spécification (tamis du marché/faisabilité : cas pilote myope & étudiante aveugle guide touristique) et Réalisation.",
+      "Dispositif 3 — Bilan de Compétences (Loi 1991, Claude Lemoine) & 14 processus psychologiques (Gaudron & Croity-Belz, 2005) : 3 phases (Préliminaire : volontariat strict, analyse demande, contrat/confidentialité ; Investigation : parcours, tests avec accord dont QMA d'Aubret, analyse conjointe ; Conclusion : synthèse écrite valorisante + axes de progrès). Revue empirique complète : rapport à soi (Lévy-Leboyer, SEP/agentivité Bandura & François, norme d'internalité Beauvois/Castra, emprise analytique Lemoine, double transaction Dubar, Aubret) et milieu social (Revuz, Pralong/Clot, système des activités Curie, Vonthron & Lagabrielle 2003 sur l'ACCI, Saint-Jean/Mias, Castra & Valls, 4 stades inconscients Clavier).",
+      "Dispositif 4 — Typologie des Entretiens, « Tenir conseil » (Lhotellier, 2004) & Récits de vie : 6 formats (non directif Rogers, semi-directif, directif/structuré le plus valide scientifiquement, conseil/CEP, explicitation Vermersch pour VAE, positionnement AFPA vs Poitou-Charentes). Alexandre Lhotellier (2004) réfute la prescription experte (Piéron 1954) : « tenir conseil = délibérer pour agir » (3 axes : communication dialogique, travail du temps, travail du sens). Récits de vie en 6 étapes (Ricœur, Daniel Bertaux, Voyer pour les intermittents ; parallèle avec Yves Clot sur le non-dit → plusieurs séances) et métaphore de la « trousse à outils ».",
+    ],
+    modalitesExamen: {
+      session1Date: "Février 2027 (épreuve globale PST123 de 3h00)",
+      session2Date: "Session 2 selon calendrier officiel Cnam",
+      duree: "3 heures (piste confirmée : 3 questions sur les 3 grandes sections du programme)",
+      format: "Coordination reprise par Dr. Prisca Lutumba ; accord de principe avec Pr. Lagabrielle pour 3 questions couvrant (1) Métier & outils, (2) Identité, (3) Grands secteurs (Orientation, Sélection, Formation)",
+      optionsAuChoix: [
+        "Articuler les 3 approches de l'orientation (Différentielle · Développementale déterministe · Transitionnelle/Systémique) avec des preuves empiriques (Dumora, Vonthron & Lagabrielle 2003, Laberon 2005, Gilibert & Gillet 2010).",
+        "Confronter logique diagnostique/prescriptive (Piéron 1954, tests prédictifs KSAOs/Facteur G) et logique éducative/dialogique (ADVP, Bilan de compétences, Tenir conseil de Lhotellier, récits de vie).",
+      ],
+      recommandationsNotation:
+        "Confirmation officielle à venir par mail de Dr. Prisca Lutumba. En copie, distinguer rigoureusement tests et questionnaires, adopter une posture critique sur la norme d'internalité et ne jamais interpréter un score psychométrique de manière mécanique sans analyse clinique.",
+    },
+    consignesOralesProf: [
+      {
+        titre: "Lecture d'approfondissement : Marcelle Gingras (2005) sur l'orientation tout au long de la vie",
+        typeTravail: "lecture",
+        consigneExacte:
+          "Lire l'article déposé sur Moodle de Marcelle Gingras (2005), « L'orientation tout au long de la vie : une réalité incontournable du développement de carrière des adultes » (PTO, 11, pp. 115–128), en complément du modèle de Super, de l'Arc-en-ciel et des approches systémiques (Gysbers, Vondracek, Patton & McMahon).",
+        echeance: "Avant l'examen PST123 (Février 2027)",
+        modaliteRendu: "Lecture de consolidation du bloc Orientation",
+        recommandationsProf:
+          "Retenir les schémas de l'Arc-en-ciel de Super et la théorie des systèmes de Patton & McMahon ainsi que le passage aux approches constructivistes.",
+      },
+      {
+        titre: "Ressources complémentaires déposées : Gaudron & Croity-Belz (2005) & Lhotellier (2004)",
+        typeTravail: "lecture",
+        consigneExacte:
+          "Mobiliser les deux articles joints sur le bilan de compétences (Gaudron & Croity-Belz, 2005 — incluant l'étude Vonthron & Lagabrielle 2003) et sur la posture de conseil (Alexandre Lhotellier, 2004 — « Tenir conseil n'est pas donner des conseils »). Possibilité de demander par mail à Pr. Lagabrielle son diaporama dédié aux modèles des transitions.",
+        echeance: "Révision continue Semestre 1",
+        modaliteRendu: "Appui bibliographique pour la copie d'examen PST123",
+        recommandationsProf:
+          "Approfondir la notion de position de parole incarnée (entretien d'explicitation de Vermersch) et l'ouvrage de Daniel Bertaux sur le récit de vie.",
+      },
+    ],
+    syntheseSections: [
+      {
+        numero: "1",
+        titre: "Modèles déterministes adultes & Débriefing de l'AD IPCA (Super, Levinson, Neugarten, Riverin-Simard)",
+        points: [
+          {
+            titre: "L'IPCA (Dupont, Gingras & Tétreau, 1991) et les 4 stades / 12 sous-stades de Donald Super",
+            contenu:
+              "Issu de l'ACCI (Super, Thompson & Lindeman, 1988), l'IPCA (60 items en 4 stades × 3 sous-stades de 5 items [scores 5–25 par étape, 15–75 par stade, total 60–300 ; étalonnage N = 1 414 AFPA] + item 61 sur le changement) opérationnalise Exploration (cristallisation, spécification, actualisation), Établissement (stabilisation, consolidation, avancement), Maintien (holding, updating, innovation) et Désengagement (ralentissement, planification retraite — Évelyne Fouquereau / Gaz de Bordeaux —, vie de retraité). L'item 61 active les minicycles de reconversion ; l'Arc-en-ciel (9 rôles) rappelle l'interaction permanente avec le hors-travail.",
+            auteurs: ["Donald Super (1957–1996)", "Dupont, Gingras & Tétreau (1991)", "Évelyne Fouquereau"],
+            conceptsCles: ["IPCA / ACCI", "Modèles déterministes", "Minicycles", "Holding / Updating / Innovation", "Arc-en-ciel"],
+          },
+          {
+            titre: "Lecture clinique d'un profil IPCA : le cas en direct de Mansour (ESN anglo-saxonne)",
+            contenu:
+              "Cadre dans une grande ESN anglo-saxonne (imputabilité à la minute, périmètre réducteur, virages à 90° entre projets), Mansour obtient un score élevé en « désengagement » et souhaite glisser vers les RH / QVT. Pr. Lagabrielle illustre le danger d'une lecture mécanique : il ne s'agit pas d'un ralentissement de fin de carrière, mais d'une quête de sens, de renouvellement et d'innovation (minicycle). De même, le score total (question de Céline) reflète l'intensité globale des préoccupations de carrière.",
+            conceptsCles: ["Interprétation clinique des scores", "Cas Mansour (ESN)", "Score total de préoccupations"],
+          },
+          {
+            titre: "Levinson (1978), Neugarten, Riverin-Simard (1984) & 3e approche (Transitions / Chaos)",
+            contenu:
+              "Daniel Levinson (40 hommes de 4 professions interviewés 10–20h, The Seasons of a Man's Life + ouvrage posthume sur les femmes) modélise une alternance stabilité/transitions (22, 40–45, 65 ans) et rompt avec l'« âge adulte étalon » figé. Bernice Neugarten étudie le mitan de vie (40–45 ans) et les frises d'événements. Danielle Riverin-Simard (786 adultes québécois, 3 temporalités : présent/−5 ans/+5 ans) développe la métaphore des 3 planètes (école, travail, retraite) et les phases construites par les questions (23–27 atterrissage, 28–32 chemin prometteur, 33–37 course occupationnelle, 48–52 modification de trajectoire). Aujourd'hui émerge une 3e approche : événements/transitions comme moteur et chaos de carrière (réussite devenue subjective ; Miller & Form 1951 en précurseurs).",
+            auteurs: ["Daniel Levinson (1978)", "Bernice Neugarten", "Danielle Riverin-Simard (1984)", "Miller & Form (1951)"],
+            conceptsCles: ["Saisons de la vie", "Mitan de vie", "Voyage interplanétaire", "Approche transitionnelle", "Chaos de carrière"],
+          },
+        ],
+      },
+      {
+        numero: "2",
+        titre: "Enrichissement Ressource — Marcelle Gingras (2005) : L'orientation tout au long de la vie",
+        points: [
+          {
+            titre: "Mutations contemporaines & redéfinition de la carrière adulte",
+            contenu:
+              "Dans PTO (2005, pp. 115–128), Marcelle Gingras synthétise le « chaos vocationnel » (Riverin-Simard, 1998), l'« immaturité de la vie adulte » (Boutinet, 1998), les 10 facteurs de Niles et al. (2002 : technologie, nouveau contrat social, carrières éclatées/protéiformes, jusqu'à 7 changements d'emploi), l'adaptabilité (Savickas, 1997) et la formule de Hall et al. (1996) : « The career is dead — Long live the career » (progression d'expériences et d'apprentissages tout au long de la vie ; Watts, 2001).",
+            auteurs: ["Marcelle Gingras (2005)", "Niles et al. (2002)", "Mark Savickas (1997)", "Hall et al. (1996)", "Boutinet (1998)"],
+            conceptsCles: ["Chaos vocationnel", "Carrière protéiforme", "Adaptabilité à la carrière"],
+          },
+          {
+            titre: "Les 4 grands modèles adultes : Super, Gysbers, Vondracek & Patton–McMahon",
+            contenu:
+              "Gingras compare (1) Life-span, life-space de Super et al. (1996) ; (2) Life-career development holistique de Gysbers et al. (2000 : rôles, cadres, événements → aller au-delà de la demande explicite) ; (3) Approche contextuelle développementale de Vondracek et al. (1983, 1986 : intégration multi-niveaux, interaction dynamique, agent actif, facteur chance/probabilité) ; (4) Théorie des systèmes de Patton & McMahon (1999 : système individuel + contextuel social & sociétal + processus récurrent non linéaire, changement, chance) ouvrant sur le counseling constructiviste (Collin & Watts) et les 5 piliers européens (CEDEFOP, OCDE, AIOSP).",
+            auteurs: ["Gysbers et al. (2000)", "Vondracek et al. (1983, 1986)", "Patton & McMahon (1999)", "Collin & Watts"],
+            conceptsCles: ["Life-career development", "Approche contextuelle développementale", "Théorie des systèmes", "Facteur chance", "Constructivisme"],
+          },
+        ],
+      },
+      {
+        numero: "3",
+        titre: "Dispositifs (1 & 2) : Approche prédictive (KSAOs / Facteur G) & Méthode éducative ADVP",
+        points: [
+          {
+            titre: "Paradigme Prédicteur–Critère : Personnalité, Intérêts, Compétences & Facteur G",
+            contenu:
+              "Dans le paradigme prédicteur–critère (KSAOs : Knowledge, Skills, Abilities, Other factors), on distingue tests (intelligence/aptitudes : mémoire, logique, célérité perceptive, verbal, cubes de Kohs → Facteur G = prédicteur le plus robuste de la performance ; IPV pour commerciaux) et questionnaires/échelles : personnalité (types Holland, traits Big Five/OCEAN, Jean-Luc Bernaud — corrélations variables), intérêts (Dewey & Claparède, Vrignaud & Bernaud, André Botteman « un jeune qui répare sa mobylette a des intérêts » — très prédictifs de la satisfaction et réussite), valeurs (Schwartz, Perron). Les compétences (Chomsky 1972, Gilbert, Le Boterf, Parlier, EVECOS) s'actualisent en situation ; rester critique face aux modes lexicales (soft skills, habiletés).",
+            auteurs: ["Jean-Luc Bernaud", "Dewey & Claparède", "Pierre Vrignaud", "André Botteman", "Noam Chomsky", "Patrick Gilbert", "Guy Le Boterf"],
+            conceptsCles: ["Paradigme prédicteur–critère (KSAOs)", "Big Five (OCEAN)", "Intérêts professionnels", "Cubes de Kohs & Facteur G", "Compétence en situation"],
+          },
+          {
+            titre: "La méthode ADVP (Pelletier, Bujold & Noiseux, Univ. Laval) : 4 étapes éducatives",
+            contenu:
+              "Activation du Développement Vocationnel et Personnel : bascule d'une logique diagnostique vers une logique éducative sur temps long (dès le collège vs Parcoursup), centrée sur l'implication du sujet responsable de ses choix. 4 étapes avec allers-retours : (1) Exploration (curiosité, enquêtes métiers, photolangage) ; (2) Cristallisation (tri rationnel au gril des aptitudes et réalités familiales) ; (3) Spécification (tamis du marché et faisabilité : cas pilote myope, étudiante aveugle guide touristique) ; (4) Réalisation (plans d'action opératoires).",
+            auteurs: ["Denis Pelletier", "Charles Bujold", "Gilles Noiseux"],
+            conceptsCles: ["ADVP", "Logique éducative vs diagnostique", "Photolangage", "4 étapes ADVP"],
+          },
+        ],
+      },
+      {
+        numero: "4",
+        titre: "Dispositif (3) : Bilan de Compétences (Lemoine) & 14 Processus Psychologiques (Gaudron & Croity-Belz, 2005)",
+        points: [
+          {
+            titre: "Cadre légal (Loi 1991) et les 3 phases cliniques du Bilan de compétences",
+            contenu:
+              "Inscrit au Code du travail en 1991 (décret 1992 ; Claude Lemoine, 2002/2005), le BC rend l'adulte actif et autonome en 3 phases : (1) Préliminaire (confiance, vérification du volontariat/volitif, analyse de la demande, contrat & confidentialité stricte du compte rendu vis-à-vis de l'employeur) ; (2) Investigation (parcours autobiographique, acquis, tests/questionnaires avec accord dont QMA d'Aubret chez ECPA/EAP, enquêtes — résultats analysés conjointement pour la réflexivité) ; (3) Conclusion (synthèse écrite valorisante + axes de progrès, difficultés traitées à l'oral, projet et plan d'action).",
+            auteurs: ["Claude Lemoine (2002, 2005)", "Jacques Aubret"],
+            conceptsCles: ["Loi 1991 Bilan de compétences", "3 phases du BC", "Analyse conjointe", "Confidentialité du compte rendu"],
+          },
+          {
+            titre: "Les 14 processus psychologiques en jeu (Gaudron & Croity-Belz, 2005, PTO, pp. 101–114)",
+            contenu:
+              "Versant Rapport à soi (7) : image/estime de soi (Super, Lévy-Leboyer), SEP/agentivité (Bandura, SCCT Lent, François & Langelier), LOC et critique de la norme d'internalité (Rotter, Beauvois 1984, Michel 1993, risque excluant Castra 1996), autoconnaissance & emprise analytique (Lemoine : sujet analyste et non objet ; échelle EAAC), double transaction identitaire (Dubar 1991/1999), traitement de l'information (Wheeler & Janis, critique essentialiste Boursier), portefeuille de compétences (Aubret, 4 niveaux). Versant Milieu social (7) : rapport subjectif au travail (Revuz : Avoir/Être/Être avec/Faire & 3 opacités), signification des compétences (Pralong/Clot), système des activités & intersignification (Roques & Pailler, Curie, Malrieu), préoccupations de carrière (étude Vonthron & Lagabrielle 2003 via ACCI : baisse de l'exploration, maintien/établissement premiers), implication systémique (Saint-Jean/Mias : sens–contrôle–repères), conduites actives (Castra & Valls 1997, Ferrieux, Doutre) et 4 stades transférentiels inconscients (Clavier 2002).",
+            auteurs: ["J.-P. Gaudron & S. Croity-Belz (2005)", "A.-M. Vonthron & C. Lagabrielle (2003)", "Jean-Léon Beauvois (1984)", "Claude Dubar (1991)", "Christine Revuz (1993)", "Clavier (2002)"],
+            conceptsCles: ["Emprise analytique", "Norme d'internalité", "Double transaction identitaire", "Système des activités", "Étude Vonthron & Lagabrielle (2003)"],
+          },
+        ],
+      },
+      {
+        numero: "5",
+        titre: "Dispositif (4) : Typologie des Entretiens, « Tenir Conseil » (Lhotellier, 2004) & Récits de Vie",
+        points: [
+          {
+            titre: "Les 6 types d'entretiens en orientation et formation",
+            contenu:
+              "Distinction des 3 formats de directivité — non directif (Carl Rogers, écoute bienveillante), semi-directif (guide thématique du BC), directif/structuré (le plus valide scientifiquement pour le recueil standardisé) — et des 3 entretiens spécialisés : conseil/CEP, explicitation (Pierre Vermersch : parole incarnée, précieux pour la VAE) et positionnement (AFPA : évaluer niveau/aptitudes pour éviter l'échec en formation — échange avec Charlotte, contre-exemple Poitou-Charentes / Ségolène Royal centré sur la motivation + pré-formation, et distinction apportée par Mansour avec le positionnement réglementaire de certification).",
+            auteurs: ["Carl Rogers", "Pierre Vermersch"],
+            conceptsCles: ["Non directif / Semi-directif / Directif", "Entretien d'explicitation (VAE)", "Entretien de positionnement (AFPA)"],
+          },
+          {
+            titre: "Alexandre Lhotellier (2004) : « Tenir conseil n'est pas donner des conseils »",
+            contenu:
+              "Rupture radicale contre les mots-valises (coaching, counselling) et contre la prescription/verdict d'expert héritée du modèle médical — critique directe d'Henri Piéron (1954, p. 367 : vouloir « faire accepter un conseil utile » augmente l'impuissance de l'autre). Conseiller = « tenir conseil, délibérer pour agir » selon 3 axes : (1) Communication dialogique (Bakhtine, Varela : confrontation de points de vue et lutte pour le sens) ; (2) Travail du temps ; (3) Travail du sens (passer de l'histoire-récit à l'histoire-problème puis à la délibération éthique pour un agir sensé autonomisant). 4 chantiers de professionnalisation (« sport de combat », « Le pire n'est pas toujours sûr »).",
+            auteurs: ["Alexandre Lhotellier (2004)", "Henri Piéron (1954, critiqué)", "Mikhaïl Bakhtine", "Francisco Varela", "Bertrand de Jouvenel"],
+            conceptsCles: ["Tenir conseil vs donner des conseils", "Agir sensé", "Histoire-récit → Histoire-problème", "Communication dialogique"],
+          },
+          {
+            titre: "Les Récits de vie (Identité narrative) & Métaphore finale de la « Trousse à outils »",
+            contenu:
+              "Approche psychosociologique visant à « se faire soi en se racontant » (Paul Ricœur, Daniel Bertaux). Parallèle clinique de Pr. Lagabrielle avec Yves Clot : comme l'activité réelle inclut ce qu'on ne fait pas, un récit inclut ce qu'on ne dit pas ou n'a pas pu dire → nécessité de plusieurs entretiens. Démarche en 6 étapes : (1) Objectif & cadre/alliance → (2) Écoute & recueil des turning points, ruptures, réussites, rencontres saillantes → (3) Frise temporelle (Neugarten) → (4) Analyse (fils conducteurs, valeurs, récurrences) → (5) Mise en cohérence (essentielle pour les intermittents en emploi, Voyer) → (6) Élaboration du projet. Conclusion : tous ces dispositifs forment une « trousse à outils » à agencer sur mesure.",
+            auteurs: ["Paul Ricœur", "Yves Clot", "Daniel Bertaux", "Bernice Neugarten", "Voyer"],
+            conceptsCles: ["Récits de vie", "Identité narrative", "Frise temporelle", "Intermittence en emploi", "Trousse à outils"],
+          },
+        ],
+      },
+    ],
+    tableauxComparatifs: [
+      {
+        titre: "Les 4 grands modèles du développement de carrière adulte (Gingras, 2005 & Cours 12)",
+        colonnes: ["Modèle & Auteurs", "Concepts & Architecture clés", "Apport pour le conseil adulte"],
+        lignes: [
+          {
+            axe: "Life-span, Life-space (Super et al., 1996)",
+            valeurs: [
+              "Temps (maxicycle + minicycles), espace (9 rôles), personne ; Arc-en-ciel, adaptabilité et outil ACCI/IPCA.",
+              "Articuler travail et hors-travail ; accompagner les minicycles lors de reconversions ou licenciements.",
+            ],
+          },
+          {
+            axe: "Life-career development (Gysbers et al., 2000)",
+            valeurs: [
+              "Approche holistique (rôles, cadres, événements modulés par genre/statut) → conscience de la carrière.",
+              "Répondre aux phases critiques en allant au-delà de la demande explicite vers le besoin sous-jacent.",
+            ],
+          },
+          {
+            axe: "Contextuel développemental (Vondracek et al., 1983/1986)",
+            valeurs: [
+              "Intégration multi-niveaux, interaction dynamique personne/milieu, agent actif et facteur chance (probabilité).",
+              "Interventions multidimensionnelles alliant continuité et changement face à un milieu imprévisible.",
+            ],
+          },
+          {
+            axe: "Théorie des systèmes (Patton & McMahon, 1999)",
+            valeurs: [
+              "Contenu (système individuel + social + sociétal) × Processus (récurrence non linéaire, changement, chance).",
+              "Ouvre vers le counseling constructiviste (Collin & Watts) : co-construire du sens à partir de l'histoire de vie.",
+            ],
+          },
+        ],
+      },
+      {
+        titre: "Logique diagnostique/prédictive vs Logique éducative & dialogique en orientation",
+        colonnes: ["Axe d'analyse", "Approche prédictive (KSAOs / Piéron 1954)", "Approche éducative & dialogique (ADVP / BC / Lhotellier / Récits)"],
+        lignes: [
+          {
+            axe: "Posture du psychologue",
+            valeurs: [
+              "Expert évaluateur mesurant des prédicteurs pour pronostiquer la réussite ou « faire accepter un conseil utile ».",
+              "Tiers accompagnant qui « tient conseil » (Lhotellier) et co-analyse les matériaux avec un sujet actif et responsable.",
+            ],
+          },
+          {
+            axe: "Outils privilégiés",
+            valeurs: [
+              "Tests cognitifs (Facteur G, cubes de Kohs), Big Five, inventaires d'intérêts (Holland, Botteman), entretiens structurés.",
+              "ADVP (enquêtes, photolangage), BC (analyse conjointe, portefeuille), explicitation (Vermersch), récits de vie & frises.",
+            ],
+          },
+          {
+            axe: "Temporalité & Finalité",
+            valeurs: [
+              "Temps court d'évaluation/positionnement visant la validité prédictive ou l'adéquation homme–emploi/formation.",
+              "Temps long (dès le collège ou plusieurs séances) visant l'autonomisation, l'agir sensé et la mise en cohérence.",
+            ],
+          },
+        ],
+      },
+    ],
+    rectificationsExamen: [
+      {
+        titre: "Ne jamais interpréter un score IPCA mécaniquement (Cas Mansour)",
+        erreurCourante: "Lire un score élevé en « désengagement » à l'IPCA comme la preuve littérale d'un ralentissement de fin de carrière.",
+        rectificationAttendue:
+          "Tout score d'inventaire sert de support d'échange clinique : chez Mansour (cadre en ESN anglo-saxonne ayant « fait le tour du système »), le score traduit une quête de sens, d'innovation et un minicycle de reconversion vers les RH/QVT.",
+        contexte: "Débriefing en direct de l'AD IPCA avec Mansour à 00:21:54–00:23:44.",
+      },
+      {
+        titre: "Distinguer rigoureusement Tests et Questionnaires / Échelles",
+        erreurCourante: "Qualifier de « tests » les inventaires de personnalité (Big Five), d'intérêts (Holland/Botteman) ou de valeurs (Schwartz/Perron).",
+        rectificationAttendue:
+          "Les tests mesurent l'intelligence et les aptitudes (avec bonnes/mauvaises réponses → Facteur G, prédicteur le plus robuste) ; la personnalité, les intérêts et les valeurs se mesurent par questionnaires ou échelles (sans bonne réponse).",
+        contexte: "Rappel méthodologique de Pr. Lagabrielle à 01:00:53–01:01:53.",
+      },
+      {
+        titre: "Tenir conseil (Lhotellier) ≠ Donner des conseils (Piéron 1954)",
+        erreurCourante: "Définir le conseil en orientation comme une prescription d'expert ou une recommandation que le psychologue doit « faire accepter ».",
+        rectificationAttendue:
+          "Avec Alexandre Lhotellier (2004), réfuter le modèle médical/prescriptif de Piéron (1954) qui accroît l'impuissance de l'autre : conseiller, c'est tenir conseil — une délibération dialogique (histoire-récit → histoire-problème) fondant un agir sensé.",
+        contexte: "Ressource officielle Lhotellier (2004, pp. 1–3) articulée à l'entretien de conseil / CEP.",
+      },
+      {
+        titre: "Vigilance critique sur la norme d'internalité en Bilan de compétences",
+        erreurCourante: "Présenter l'augmentation de l'internalité en fin de bilan de compétences comme un effet univoquement positif.",
+        rectificationAttendue:
+          "Citer la critique psychosociale (Beauvois 1984 ; Michel 1993 ; Castra 1996 dans Gaudron & Croity-Belz 2005) : convaincre les publics en échec qu'ils sont seuls responsables de leur sort rend les pratiques de bilan potentiellement excluantes.",
+        contexte: "Synthèse empirique Gaudron & Croity-Belz (2005, p. 105) sur le Locus of Control et la norme d'internalité.",
+      },
+      {
+        titre: "Récits de vie : le non-dit exige plusieurs séances (parallèle Clot)",
+        erreurCourante: "Réduire le récit de vie à un entretien unique de recueil biographique passif.",
+        rectificationAttendue:
+          "Comme Yves Clot le montre pour l'activité réelle, un récit comporte ce qu'on ne dit pas ou n'a pas pu dire : plusieurs séances avec alliance, frise temporelle et relecture co-construite sont nécessaires pour élaborer une cohérence.",
+        contexte: "Exposé de Pr. Lagabrielle sur les récits de vie à 01:29:33–01:33:52.",
+      },
+    ],
+    transcriptionIntegraleVerbatim: `[1. Confirmation Examen PST123 & Interprétation clinique de l'IPCA (Cas Mansour)]
+[00:01:52] PR. LAGABRIELLE : « Avec Prisca [Lutumba], on a discuté des modalités d'évaluation qu'on va soumettre à tous les collègues et on était assez d'accord pour répartir les trois questions en fonction des trois grandes sections qu'on avait déterminées au départ. C'est elle qui vous avertira et vous donnera les éléments concrets sur l'examen. »
+[00:23:17] PR. LAGABRIELLE : « Mansour, vous n'êtes pas forcément en période de ralentissement. Vous êtes plutôt en période de recherche de sens ou d'activité nouvelle dont vous disiez : une innovation. »
+
+[2. Rupture des modèles adultes & Ouverture vers le chaos de carrière]
+[00:33:56] PR. LAGABRIELLE : « Les premiers modèles s'intéressaient au développement de l'enfance, de l'adolescence, et puis on arrivait à l'âge adulte comme un âge étalon avec une période de stabilité. Tous ces auteurs [Super, Levinson, Neugarten], l'air de rien, ont considéré l'âge adulte comme une période de mouvement, de développement, comme les deux autres périodes. »
+[00:45:14] PR. LAGABRIELLE : « Ce qui a changé avec les modèles de transition, c'est que ce n'est plus basé sur l'âge et les stades : ce sont des événements de vie et des transitions à gérer. Dans les modèles les plus récents, on parle aussi de chaos de carrière — singularité des parcours où la réussite devient plus subjective, ce n'est plus forcément l'ascension professionnelle. »
+
+[3. Intérêts professionnels (Botteman), Compétences & Facteur G]
+[00:52:57] PR. LAGABRIELLE : « André Botteman disait : il faut arrêter de dire que les jeunes n'ont pas d'intérêt pour des métiers. Si vous commencez à le questionner sur sa mobylette et le temps qu'il passe à la réparer, il y a toujours des intérêts quelque part ! Et il disait que c'était très prédictif de la satisfaction professionnelle et de la réussite professionnelle. »
+[00:54:49] PR. LAGABRIELLE : « La spécificité de la compétence, ce n'est pas quelque chose d'acquis : c'est quelque chose qui est toujours en mouvement, qui s'actualise dans une situation. On n'est pas compétent en soi, on est compétent pour quelque chose dans une situation donnée. »
+[00:59:30] PR. LAGABRIELLE : « On va distinguer un facteur G de fonctionnement cognitif. Et ça, par contre, c'est très prédictif : il y a vraiment un lien robuste entre le facteur général cognitif et la performance professionnelle. »
+
+[4. Méthode ADVP & Esprit clinique du Bilan de Compétences]
+[01:04:14] PR. LAGABRIELLE : « L'ADVP [Pelletier, Bujold, Noiseux], c'est le passage d'une logique diagnostique à une logique éducative. On met l'accent sur l'implication du sujet, et surtout une éducation sur un temps long : le temps de l'orientation n'est pas forcément le temps où on nous demande scolairement de choisir rapidement. »
+[01:16:58] PR. LAGABRIELLE : « En bilan de compétences, les résultats aux questionnaires, aux inventaires, sont analysés conjointement : ils doivent servir à la personne à réfléchir, à alimenter sa réflexivité, à être surprise parfois et donc à échanger et à travailler sur ces résultats pour avancer. »
+
+[5. Récits de vie : Parallèle Yves Clot & Métaphore de la « Trousse à outils »]
+[01:29:33] PR. LAGABRIELLE : « Autant Clot dit que dans ce que je fais, il y a aussi ce que je ne fais pas, ce que j'ai oublié de faire, ce que je voudrais faire ; autant dans les récits individuels, il y a aussi ce que je ne dis pas, ce que j'ai oublié de dire, ce que j'aurais voulu dire mais que je n'ai pas pu dire. D'où l'intérêt de plusieurs entretiens. »
+[01:36:15] PR. LAGABRIELLE : « Ce sont des méthodologies qui s'intègrent dans des dispositifs. En fait, vous avez différents outils : vous avez une trousse à outils, et vous voyez comment ça peut rentrer au mieux dans un dispositif. »`,
+    bibliographieCitee: [
+      {
+        titre: "Synthèse Académique Bento — PST123 Cours 12 (Pr. Christine Lagabrielle · Orientation 2/2)",
+        auteur: "Pr. Christine Lagabrielle & Auditeurs Cnam (Plateforme PST)",
+        annee: "11 décembre 2026",
+        remarque:
+          "Synthèse Bento complète en 5 pages croisant la webconférence (IPCA/Super, Levinson, Neugarten, Riverin-Simard, KSAOs/Facteur G, ADVP, BC, Entretiens, Récits de vie) et les 4 ressources officielles (IPCA 1991, Gingras 2005, Gaudron & Croity-Belz 2005, Lhotellier 2004).",
+        url: "/docs/PST123_Cours_12_Synthese_Lagabrielle.pdf",
+      },
+      {
+        titre: "Transcription Intégrale Nettoyée & Horodatée — PST123 Cours 12 (Pr. Christine Lagabrielle)",
+        auteur: "Pr. Christine Lagabrielle & Auditeurs Cnam",
+        annee: "11 décembre 2026",
+        remarque:
+          "Retranscription intégrale épurée des 205 séquences SRT (1h38m31s, 13 pages) structurée en 5 chapitres chronologiques.",
+        url: "/docs/PST123_Cours_12_Transcription_Complete_Nettoyee.pdf",
+      },
+      {
+        titre: "Inventaire des Préoccupations de Carrière (IPCA — 60 items + item 61 + étalonnage AFPA)",
+        auteur: "P. Dupont, M. Gingras & B. Tétreau (d'après l'ACCI de Super, Thompson & Lindeman, 1988)",
+        annee: "1991 / 1994",
+        remarque:
+          "Support de l'Activité Distante débriefée en direct : 4 stades × 3 sous-stades, grille de calcul des scores (60–300) et étalonnage sur N = 1 414 sujets AFPA.",
+      },
+      {
+        titre: "L'orientation tout au long de la vie : une réalité incontournable du développement de carrière des adultes",
+        auteur: "Marcelle Gingras",
+        annee: "2005 (Psychologie du travail et des organisations, 11, pp. 115–128)",
+        remarque:
+          "Ressource citée en cours : 10 facteurs de Niles, Savickas, Hall et comparaison des 4 grands modèles (Super, Gysbers, Vondracek, Patton & McMahon).",
+      },
+      {
+        titre: "Bilan de compétences (BC) : états des recherches sur les processus psychologiques en jeu",
+        auteur: "Jean-Philippe Gaudron & Sylvie Croity-Belz",
+        annee: "2005 (Psychologie du travail et des organisations, 11, pp. 101–114)",
+        remarque:
+          "Revue empirique des 14 processus en jeu dans le BC (rapport à soi & milieu social), incluant l'étude Vonthron & Lagabrielle (2003) sur l'ACCI, Lemoine, Dubar, Beauvois/Castra, Revuz, Pralong/Clot et Clavier.",
+      },
+      {
+        titre: "Tenir conseil n'est pas donner des conseils",
+        auteur: "Alexandre Lhotellier",
+        annee: "2004 (Revue Pour, GREP, n° 183, juin 2004, 3 p.)",
+        remarque:
+          "Texte manifeste sur la posture de conseil : critique de Piéron (1954), délibérer pour agir, 3 axes (communication dialogique, travail du temps, travail du sens) et 4 chantiers de professionnalisation.",
+      },
+    ],
+  },
 ];
